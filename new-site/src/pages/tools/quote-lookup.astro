@@ -121,6 +121,7 @@ import FullPage from '../../layouts/FullPage.astro';
         h += '<p class="ql-legend"><span class="ql-key ql-key--dot"></span> each quote <span class="ql-key ql-key--iqr"></span> middle half <span class="ql-key ql-key--med"></span> median</p>';
       }
       if (m.length < 5) h += '<p class="ql-muted">With this few quotes, read them as examples rather than a typical rate.</p>';
+      h += '<p class="ql-calc">Have a quote of your own? <a href="/calculator/">Work out its rate in the calculator →</a></p>';
       h += '</div>';
 
       var rows = m.slice().sort(function (a, b) {
@@ -190,6 +191,7 @@ import FullPage from '../../layouts/FullPage.astro';
   .ql-hint { font-size: 0.82em; color: var(--color-text-muted); margin-top: 6px; line-height: 1.45; }
   .ql-muted { color: var(--color-text-muted); }
   .ql-summary { margin: 20px 0 12px; }
+  .ql-summary .ql-calc { margin-top: 12px; font-weight: 600; }
   .ql-summary p { margin: 0 0 8px; }
   .ql-big { font-size: 1.15em; }
   .ql-big strong { color: var(--nl-blue); font-size: 1.25em; }
