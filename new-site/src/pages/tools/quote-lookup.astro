@@ -72,12 +72,13 @@ import FullPage from '../../layouts/FullPage.astro';
     function figures(q) {
       var li = function (k, v) { return '<div><dt>' + k + '</dt><dd>' + v + '</dd></div>'; };
       var timing = q.D ? 'First ' + q.D + (q.D === 1 ? ' month' : ' months') + ' deferred' : 'No months deferred';
-      if (q.D && q.b) timing += '. The payment shown starts after them';
       if (q.a) timing += '. Paid at the end of each month (in arrears)';
       var h = '<dl class="ql-fig-list">' +
         li('Amount financed, without GST', money(q.F) + ' <span class="ql-muted">(' + (q.fp ? 'printed on the quote' : 'worked out from other figures on the quote') + ')</span>') +
         li('Residual, without GST', money(q.R)) +
-        li('Finance payment, as shown on the quote', cents(q.P) + ' ' + PER[q.q]) +
+        li('Finance payment, as shown on the quote', cents(q.P) + ' ' + PER[q.q] + (q.D && !q.a ? ' <span class="ql-muted">(' + (q.b
+          ? 'paid in the ' + (q.t - q.D) + ' months after the deferral'
+          : 'averaged over all ' + q.t + ' months, including the deferred ones') + ')</span>' : '')) +
         li('Lease length', q.t + ' months') +
         li('Payment timing', timing) +
         (q.m ? li('Management fee', cents(q.m) + ' ' + PER[q.mp] + ' <span class="ql-muted">(not part of the rate)</span>') : '') +
