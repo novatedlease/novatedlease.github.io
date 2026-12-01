@@ -1084,6 +1084,11 @@ export type FieldExample = {
 
 /** Marked examples from a page other than the provider's main sample. */
 const FIELD_EXAMPLES: { id: ProviderId; field: GuideField; example: FieldExample }[] = [
+  { id: "autopia", field: "financedCovers", example: {
+    image: "/assets/images/quote-guide/autopia/field-financedCovers.webp",
+    alt: "Redacted “additional products” list on an Autopia quote, with the three products and their prices outlined",
+    caption: "From a different Autopia quote, prices removed. Add up the outlined prices.",
+  } },
   ...(["driveaway", "term", "payment", "running", "fees", "docFee", "baseValue", "residual", "mileage"] as GuideField[]).map((field) => ({
     id: "insideedge" as const,
     field,
