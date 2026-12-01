@@ -72,15 +72,16 @@ describe("provider picker", () => {
     expect(imageSizeFor(base[0].example!.image)).toEqual({ w: 490, h: 241 });
     expect(base[0].more).toContain("do not subtract twice");
     expect(price.example?.image).toContain("field-driveaway-parts.webp");
-    expect(price.more).toContain("“Capital cost for Vehicle Lease” is an ex-GST financing figure");
+    expect(price.more).toContain("Don't use “Capital cost for Vehicle Lease”");
+    expect(price.text).toContain("no × 1.1");
     expect(base[0].more).toContain("multiply their net amount by 1.10");
-    expect(imageSizeFor(price.example!.image)).toEqual({ w: 490, h: 315 });
+    expect(imageSizeFor(price.example!.image)).toEqual({ w: 490, h: 412 });
     const article = readFileSync(resolve(__dirname, "../../new-site/src/content/docs/start-here/how-to-read-orix-quote.md"), "utf8");
     expect(article).toContain("not a drive-away price printed by ORIX");
     expect(article).toContain("field-baseValue-zero.webp");
     expect(article).toContain("field-baseValue-calculation.webp");
     expect(article).toContain("ORIX is wrong to label the FBT base value as $0.00");
-    expect(article).toContain("does not explain whether it belongs in the dealer's drive-away price");
+    expect(article).toContain("field-driveaway-parts.webp");
     expect(pointersFor("orix", "docFee")[0].text).toContain("or fine print");
     expect(article).toContain("Ask ORIX for the rate definition and repayment schedule");
   });
@@ -89,9 +90,9 @@ describe("provider picker", () => {
     const clear = [
       "sgfleet", "millarx", "flare", "kooya", "maxxia", "fleetpartners", "alliance",
       "easi", "autopia", "clearlease", "customfleet", "spa", "driva", "fingo",
-      "toyotafleet", "simplygreen", "vehiclesolutions", "lendly", "leaselab", "nla", "insideedge", "statewide",
+      "toyotafleet", "simplygreen", "vehiclesolutions", "lendly", "leaselab", "nla", "insideedge", "statewide", "orix",
     ] as const;
-    const fallback = ["smartleasing", "oly", "remunerator", "paywise", "leaseexpress", "orix", "remserv", "carbon"] as const;
+    const fallback = ["smartleasing", "oly", "remunerator", "paywise", "leaseexpress", "remserv", "carbon"] as const;
     for (const id of clear) expect(showResidualDriveawayHelper(id), id).toBe(false);
     for (const id of fallback) expect(showResidualDriveawayHelper(id), id).toBe(true);
     expect(showResidualDriveawayHelper(null)).toBe(true);

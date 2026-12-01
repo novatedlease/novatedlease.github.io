@@ -66,6 +66,9 @@ const DRIVEAWAY_QUOTE_METHOD = new Set<ProviderId>([
   "easi", "autopia", "clearlease", "customfleet", "spa", "driva", "fingo",
   "toyotafleet", "simplygreen", "vehiclesolutions", "lendly", "leaselab", "nla",
   "insideedge", "statewide",
+  // ORIX: the drive-away is the sum of its price rows (see its pointer). Its residual is set on the capital cost *including* the fee,
+  // so backing the drive-away out of the residual would count the fee twice (owner decision 2026-12-01).
+  "orix",
 ]);
 
 export function showResidualDriveawayHelper(provider: ProviderId | null): boolean {
@@ -742,11 +745,11 @@ export const GUIDES: ProviderGuide[] = [
     seen: "2026-11",
     sources: ["1xp2oq9", "1nnfgrg", "1xo5ufn", "1wb57rl"],
     pointers: [
-      { field: "driveaway", text: "No total printed? Add GST to the car-price rows, then add on-road costs. Confirm the result with ORIX or the dealer.", more: "Add retail price, options and dealer delivery, then subtract discounts. If the discount is printed as a negative amount, add it with its minus sign instead; do not subtract twice. Add GST if those rows are ex GST, then add stamp duty and registration/CTP. “GST not recoverable from Input Tax Credit” is in ORIX's capital cost, but the quote doesn't say whether it is part of the dealer's on-road price. Ask ORIX where it belongs and count it only once. “Capital cost for Vehicle Lease” is an ex-GST financing figure, not the drive-away total.", example: {
+      { field: "driveaway", text: "No drive-away total? Add stamp duty, rego & CTP, Luxury Car Tax and “GST not recoverable” to the FBT base value, as printed (no × 1.1).", more: "The FBT base value already includes GST on the car, so the four rows (the last of them is “GST not recoverable from Input Tax Credit”) are added as they are. If ORIX printed $0 as the FBT base value, use the figure you worked out for that field instead. Don't use “Capital cost for Vehicle Lease”: it leaves out the GST, so it isn't the drive-away price. As a check, the capital cost plus the FBT base value ÷ 11 should give the same total.", example: {
         image: "/assets/images/quote-guide/orix/field-driveaway-parts.webp",
         fullPage: "/assets/images/quote-guide/orix/redacted-price-breakdown.webp",
-        alt: "Redacted ORIX price table with component rows marked 2 and capital cost crossed out",
-        caption: "Field 2 marks the rows used to check an on-road total. The red cross marks the GST-exclusive capital cost, not a printed drive-away price.",
+        alt: "Redacted ORIX price table with the FBT base value and the four on-road rows above it outlined, and the capital cost crossed out",
+        caption: "Drive-away = the FBT base value plus the four outlined rows, as printed. The red cross marks the capital cost, which leaves out GST.",
       } },
       { field: "baseValue", text: "Use printed FBT base (inc GST) if nonzero. If $0, add retail, options and delivery, subtract discounts, then add GST. Confirm.", more: "ORIX incorrectly prints $0 as the FBT base value on some reviewed EV quotes. An FBT exemption does not make the car's cost-based FBT base value zero; a notional taxable value is still calculated for reportable benefits. If the discount is printed as a negative amount, add it with its minus sign instead; do not subtract twice. The pictured car-price rows are ex GST: multiply their net amount by 1.10, and exclude stamp duty and registration/CTP. Ask ORIX to confirm your estimate.", example: {
         image: "/assets/images/quote-guide/orix/field-baseValue-calculation.webp",
