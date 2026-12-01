@@ -1,0 +1,219 @@
+---
+import FullPage from '../../layouts/FullPage.astro';
+---
+
+<FullPage
+  title="Real Novated Lease Quotes for a Car Like Yours"
+  description="Enter your car's FBT base value and lease term to see the interest rates real novated lease quotes charged on similar cars, with a link to each original Reddit post."
+>
+  <div class="ql-page">
+    <h1>Real novated lease quotes for a car like yours</h1>
+
+    <p>
+      Enter your car's value and lease length. You'll see the interest rate on real quotes for cars within 10% of that value and the same term, taken from quotes people posted on r/NovatedLeasingAU.
+    </p>
+    <p class="ql-sub">
+      Each rate was worked out from the quote's own figures. <a href="/costs-and-savings/novated-lease-interest-rates-reddit-quotes/">How the rates were worked out, and what they show →</a>
+    </p>
+
+    <form class="ql-form" id="ql-form" onsubmit="return false">
+      <div class="ql-field">
+        <label for="ql-value">Car value (FBT base value)</label>
+        <div class="ql-money">
+          <span>$</span>
+          <input id="ql-value" inputmode="numeric" autocomplete="off" placeholder="e.g. 55,000" />
+        </div>
+        <div class="ql-hint">Price including GST and dealer delivery, before rego and stamp duty. It's printed on most quotes.</div>
+      </div>
+      <div class="ql-field">
+        <label for="ql-term">Lease length</label>
+        <select id="ql-term">
+          <option value="12">1 year</option>
+          <option value="24">2 years</option>
+          <option value="36">3 years</option>
+          <option value="48">4 years</option>
+          <option value="60" selected>5 years</option>
+        </select>
+      </div>
+    </form>
+
+    <div id="ql-out" aria-live="polite"></div>
+
+    <noscript><p>This lookup needs JavaScript.</p></noscript>
+  </div>
+
+  <script is:inline>
+  (function () {
+    var DATA = null;
+    var vIn = document.getElementById('ql-value');
+    var tIn = document.getElementById('ql-term');
+    var out = document.getElementById('ql-out');
+    var sortKey = 'd', sortDir = -1;
+    var MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+
+    function money(n) { return '$' + Math.round(n).toLocaleString('en-AU'); }
+    function k(n) { return '$' + (Math.round(n / 1000)).toLocaleString('en-AU') + 'k'; }
+    function month(d) { return MON[+d.slice(5, 7) - 1] + ' ' + d.slice(0, 4); }
+    function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+    function pct(r) { return r.toFixed(1) + '%'; }
+    function quant(sorted, p) {
+      var i = (sorted.length - 1) * p, lo = Math.floor(i), hi = Math.ceil(i);
+      return sorted[lo] + (sorted[hi] - sorted[lo]) * (i - lo);
+    }
+    function parseValue() {
+      var n = parseFloat(String(vIn.value).replace(/[^0-9.]/g, ''));
+      if (!isFinite(n)) return null;
+      if (n > 0 && n < 1000) n *= 1000;   // "55" means $55k
+      return n;
+    }
+
+    function strip(rates, med, lo, hi) {
+      var min = 4, max = 16, W = 600, H = 56, pad = 12;
+      var x = function (r) { return pad + (Math.max(min, Math.min(max, r)) - min) / (max - min) * (W - 2 * pad); };
+      var s = '<svg class="ql-strip" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Rates of the matching quotes, median ' + pct(med) + '">';
+      s += '<rect x="' + x(lo) + '" y="10" width="' + Math.max(2, x(hi) - x(lo)) + '" height="22" rx="4" class="ql-iqr"/>';
+      rates.forEach(function (r, i) {
+        s += '<circle cx="' + x(r).toFixed(1) + '" cy="' + (16 + (i % 3) * 5) + '" r="3.2" class="ql-dot"/>';
+      });
+      s += '<line x1="' + x(med) + '" x2="' + x(med) + '" y1="6" y2="36" class="ql-med"/>';
+      for (var t = min; t <= max; t += 2) {
+        s += '<text x="' + x(t) + '" y="' + (H - 4) + '" text-anchor="middle" class="ql-tick">' + t + '%</text>';
+      }
+      return s + '</svg>';
+    }
+
+    function render() {
+      if (!DATA) { out.innerHTML = '<p class="ql-muted">Loading quotes…</p>'; return; }
+      var v = parseValue(), t = +tIn.value;
+      var url = new URL(location.href);
+      if (v) url.searchParams.set('value', Math.round(v)); else url.searchParams.delete('value');
+      url.searchParams.set('term', t);
+      history.replaceState(null, '', url);
+      if (!v || v < 10000) {
+        out.innerHTML = '<p class="ql-muted">Enter a car value to see matching quotes. There are ' + DATA.rows.length + ' quotes to search.</p>';
+        return;
+      }
+      var band = 0.10, widened = false;
+      var pick = function (b) { return DATA.rows.filter(function (q) { return q.t === t && Math.abs(q.v - v) <= b * v; }); };
+      var m = pick(band);
+      if (m.length < 8) { var m2 = pick(0.20); if (m2.length > m.length) { m = m2; band = 0.20; widened = true; } }
+      var lo = v * (1 - band), hi = v * (1 + band), yrs = t / 12 + (t === 12 ? ' year' : ' years');
+
+      if (!m.length) {
+        var other = [60, 48, 36, 24, 12].filter(function (tt) { return tt !== t; }).map(function (tt) {
+          var n = DATA.rows.filter(function (q) { return q.t === tt && Math.abs(q.v - v) <= 0.2 * v; }).length;
+          return n ? (tt / 12) + (tt === 12 ? ' year' : ' years') + ' (' + n + ')' : null;
+        }).filter(Boolean);
+        out.innerHTML = '<div class="ql-summary"><p>No quotes for cars worth ' + k(lo) + '–' + k(hi) + ' over ' + yrs + '.' +
+          (other.length ? ' Quotes for a car of this value exist for: ' + other.join(', ') + '.' : ' None of the quotes are for a car near this value.') + '</p></div>';
+        return;
+      }
+      var rates = m.map(function (q) { return q.r; }).sort(function (a, b) { return a - b; });
+      var med = quant(rates, 0.5), q1 = quant(rates, 0.25), q3 = quant(rates, 0.75);
+
+      var h = '<div class="ql-summary">';
+      h += '<p class="ql-count"><strong>' + m.length + (m.length === 1 ? ' quote' : ' quotes') + '</strong> for cars worth ' + k(lo) + '–' + k(hi) + ' over ' + yrs + '.';
+      if (widened) h += ' <span class="ql-muted">(Fewer than 8 within 10%, so this widens to 20%.)</span>';
+      h += '</p>';
+      if (m.length >= 4) {
+        h += '<p class="ql-big">Typical rate <strong>' + pct(med) + '</strong>. Half were between ' + pct(q1) + ' and ' + pct(q3) + '.</p>';
+        h += strip(rates, med, q1, q3);
+        h += '<p class="ql-legend"><span class="ql-key ql-key--dot"></span> each quote <span class="ql-key ql-key--iqr"></span> middle half <span class="ql-key ql-key--med"></span> median</p>';
+      }
+      if (m.length < 5) h += '<p class="ql-muted">With this few quotes, read them as examples rather than a typical rate.</p>';
+      h += '</div>';
+
+      var rows = m.slice().sort(function (a, b) {
+        var A = sortKey === 'd' ? a.d : sortKey === 'v' ? Math.abs(a.v - v) : a[sortKey];
+        var B = sortKey === 'd' ? b.d : sortKey === 'v' ? Math.abs(b.v - v) : b[sortKey];
+        return (A < B ? -1 : A > B ? 1 : 0) * (sortKey === 'v' ? 1 : sortDir) || (b.d < a.d ? -1 : 1);
+      });
+      var th = function (key, label, cls) {
+        var on = sortKey === key, arrow = on ? (key === 'v' ? ' ↑' : sortDir < 0 ? ' ↓' : ' ↑') : '';
+        return '<th class="' + (cls || '') + '"><button type="button" data-sort="' + key + '" aria-pressed="' + on + '">' + label + arrow + '</button></th>';
+      };
+      h += '<div class="ql-table-wrap"><table class="ql-table"><thead><tr>' +
+        th('d', 'Date') + th('p', 'Provider') + '<th>Car</th>' + th('v', 'Car value', 'num') + th('r', 'Rate', 'num') + th('x', 'Interest vs 8%', 'num') + '<th>Post</th></tr></thead><tbody>';
+      rows.forEach(function (q) {
+        var x = q.x >= 0 ? '+' + money(q.x) : '−' + money(-q.x);
+        h += '<tr><td class="nowrap">' + month(q.d) + '</td><td>' + esc(q.p) + '</td><td>' + (q.c ? esc(q.c) : '<span class="ql-muted">Not stated</span>') +
+          '</td><td class="num">' + money(q.v) + '</td><td class="num"><strong>' + pct(q.r) + '</strong></td><td class="num">' + x +
+          '</td><td><a href="https://www.reddit.com/r/NovatedLeasingAU/comments/' + esc(q.u) + '" target="_blank" rel="noopener nofollow">Reddit ↗</a></td></tr>';
+      });
+      h += '</tbody></table></div>';
+      h += '<p class="ql-note"><strong>Interest vs 8%</strong> is how much more interest the quote charges over the whole lease than the same loan at 8% would. A minus sign means it charges less.</p>';
+      out.innerHTML = h;
+    }
+
+    out.addEventListener('click', function (e) {
+      var b = e.target.closest('button[data-sort]');
+      if (!b) return;
+      var key = b.getAttribute('data-sort');
+      if (key === sortKey) sortDir = -sortDir; else { sortKey = key; sortDir = key === 'd' ? -1 : 1; }
+      render();
+    });
+    vIn.addEventListener('input', render);
+    vIn.addEventListener('blur', function () { var v = parseValue(); if (v) vIn.value = Math.round(v).toLocaleString('en-AU'); });
+    tIn.addEventListener('change', render);
+
+    var qs = new URLSearchParams(location.search);
+    if (qs.get('value')) vIn.value = (+qs.get('value')).toLocaleString('en-AU');
+    if (/^(12|24|36|48|60)$/.test(qs.get('term') || '')) tIn.value = qs.get('term');
+
+    render();
+    fetch('/data/rate-study-quotes.json').then(function (r) { return r.json(); }).then(function (d) { DATA = d; render(); })
+      .catch(function () { out.innerHTML = '<p>Couldn’t load the quotes. Please refresh the page.</p>'; });
+  })();
+  </script>
+
+  <style is:global>
+  .ql-page { max-width: 960px; margin: 0 auto; padding: 40px 32px 60px; }
+  .ql-page > p { font-size: 1.0625rem; line-height: 1.6; color: var(--color-text-soft); margin: 0 0 0.9em; }
+  .ql-page h1 { font-size: 1.75rem; font-weight: 800; letter-spacing: -0.025em; line-height: 1.2; margin: 0 0 20px; color: var(--color-text); }
+  @media (max-width: 640px) {
+    .ql-page { padding: 24px 16px 40px; }
+    .ql-page h1 { font-size: 1.5rem; }
+    .ql-form { padding: 14px; }
+    .ql-field:last-child { flex: 1 1 100%; }
+    .ql-table { font-size: 0.85em; }
+  }
+  .ql-page > p.ql-sub { color: var(--color-text-muted); font-size: 0.95em; }
+  .ql-form { display: flex; flex-wrap: wrap; gap: 16px 24px; margin: 24px 0 8px; padding: 18px; border: 1px solid var(--color-border); border-radius: 12px; background: var(--color-bg-subtle); }
+  .ql-field { flex: 1 1 220px; min-width: 0; }
+  .ql-field:last-child { flex: 0 1 160px; }
+  .ql-field label { display: block; font-weight: 700; font-size: 0.9375rem; margin-bottom: 6px; }
+  .ql-money { display: flex; align-items: center; border: 2px solid var(--nl-blue); border-radius: 8px; background: var(--color-surface); padding-left: 12px; }
+  .ql-money span { color: var(--color-text-muted); font-weight: 600; }
+  .ql-money input, .ql-field select { width: 100%; box-sizing: border-box; padding: 10px 12px; font: inherit; font-size: 1.05em; color: var(--color-text); background: var(--color-surface); border: 0; outline: none; border-radius: 8px; }
+  .ql-field select { border: 2px solid var(--nl-blue); }
+  .ql-money:focus-within, .ql-field select:focus { box-shadow: 0 0 0 3px var(--nl-blue-mid); }
+  .ql-hint { font-size: 0.82em; color: var(--color-text-muted); margin-top: 6px; line-height: 1.45; }
+  .ql-muted { color: var(--color-text-muted); }
+  .ql-summary { margin: 20px 0 12px; }
+  .ql-summary p { margin: 0 0 8px; }
+  .ql-big { font-size: 1.15em; }
+  .ql-big strong { color: var(--nl-blue); font-size: 1.25em; }
+  .ql-strip { width: 100%; max-width: 640px; height: auto; display: block; margin: 6px 0 2px; }
+  .ql-iqr { fill: var(--nl-blue-mid); }
+  .ql-dot { fill: var(--nl-blue); fill-opacity: 0.55; }
+  .ql-med { stroke: var(--color-text); stroke-width: 2.5; }
+  .ql-tick { fill: var(--color-text-muted); font-size: 12px; font-family: 'JetBrains Mono', monospace; }
+  .ql-legend { font-size: 0.82em; color: var(--color-text-muted); display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+  .ql-key { display: inline-block; vertical-align: middle; margin-left: 8px; }
+  .ql-key:first-child { margin-left: 0; }
+  .ql-key--dot { width: 8px; height: 8px; border-radius: 50%; background: var(--nl-blue); opacity: 0.55; }
+  .ql-key--iqr { width: 18px; height: 10px; border-radius: 3px; background: var(--nl-blue-mid); }
+  .ql-key--med { width: 2.5px; height: 14px; background: var(--color-text); }
+  .ql-table-wrap { overflow-x: auto; margin: 16px 0 8px; border: 1px solid var(--color-border); border-radius: 8px; }
+  .ql-table { width: 100%; border-collapse: collapse; font-size: 0.9em; }
+  .ql-table th, .ql-table td { padding: 8px 10px; text-align: left; border-bottom: 1px solid var(--color-border); vertical-align: top; }
+  .ql-table tbody tr:last-child td { border-bottom: 0; }
+  .ql-table th { background: var(--color-bg-subtle); white-space: nowrap; }
+  .ql-table th button { all: unset; cursor: pointer; font-weight: 700; color: var(--color-text); }
+  .ql-table th button[aria-pressed="true"] { color: var(--nl-blue); }
+  .ql-table th button:focus-visible { outline: 2px solid var(--nl-blue); outline-offset: 2px; }
+  .ql-table .num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .ql-table .nowrap { white-space: nowrap; }
+  .ql-note { font-size: 0.85em; color: var(--color-text-muted); }
+  </style>
+</FullPage>

@@ -21,6 +21,10 @@ Quotes posted on r/NovatedLeasingAU between July 2025 and November 2026 imply a 
 
 Each rate comes from the quote's own amount financed, residual, term, deferral and finance payment, calculated the way the novatedlease.guide calculator does. See [how the numbers were made](#how-the-numbers-were-made) below.
 
+:::tip[Look up quotes for a car like yours]
+Enter your car's value and lease length in the [quote lookup](/tools/quote-lookup/) to see the rates on quotes for similar cars, with a link to each original Reddit post.
+:::
+
 ## The headline figures
 
 - **9.7%** median implied rate (middle half 8.4–11.5%).
@@ -41,6 +45,8 @@ Sorted by median rate. The bar shows the middle half of each provider's quotes, 
 ## Car value × lease term
 
 Median effective interest rate for each combination of car value (FBT base value) and lease term. Darker cells mean a higher rate (light: under 9.25%, mid: 9.25 to 10.25%, dark: above 10.25%); cells with fewer than 5 quotes are shown faded.
+
+To see the individual quotes behind a cell, use the [quote lookup](/tools/quote-lookup/).
 
 <div class="rate-table"><table class="rate-grid"><thead><tr><th>Car value</th><th>12 months</th><th>24 months</th><th>36 months</th><th>48 months</th><th>60 months</th></tr></thead><tbody><tr><th scope="row">Under $45k</th><td class="g g2">10.2%<small>n=10</small></td><td class="g g3">11.0%<small>n=19</small></td><td class="g g2">10.2%<small>n=45</small></td><td class="g g2">9.4%<small>n=11</small></td><td class="g g2">10.1%<small>n=75</small></td></tr><tr><th scope="row">$45k–60k</th><td class="g g3">13.9%<small>n=8</small></td><td class="g g2">9.6%<small>n=18</small></td><td class="g g3">10.7%<small>n=50</small></td><td class="g g2">9.7%<small>n=24</small></td><td class="g g2">9.5%<small>n=133</small></td></tr><tr><th scope="row">$60k–75k</th><td class="g g2">9.4%<small>n=5</small></td><td class="g g1">8.4%<small>n=13</small></td><td class="g g2">10.0%<small>n=40</small></td><td class="g g2">9.3%<small>n=20</small></td><td class="g g2">9.6%<small>n=150</small></td></tr><tr><th scope="row">$75k and over</th><td class="g thin">18.0%<small>n=1</small></td><td class="g thin">9.1%<small>n=3</small></td><td class="g g1">8.9%<small>n=28</small></td><td class="g g2">9.6%<small>n=16</small></td><td class="g g2">9.5%<small>n=88</small></td></tr></tbody></table></div>
 
