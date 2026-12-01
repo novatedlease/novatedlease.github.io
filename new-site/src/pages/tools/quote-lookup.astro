@@ -67,6 +67,16 @@ import FullPage from '../../layouts/FullPage.astro';
       return n;
     }
 
+    // Same maths as the calculator (calculator/src/engine/effectiveinterest.ts, fortnightlyLeaseFromEffectiveAnnualRate):
+    // monthly rate = annual / 12, payments in advance, residual at the ATO minimum, shown as an average per fortnight.
+    // Standard set-up: amount financed = the price without GST (GST credit capped), no on-road costs, no fees, no deferral.
+    var GST_CAP = 6353, RES = { 12: 65.63, 24: 56.25, 36: 46.88, 48: 37.5, 60: 28.13 };
+    function perFn(value, months, annual) {
+      var fin = value - Math.min(GST_CAP, value / 11), res = fin * RES[months] / 100, r = annual / 100 / 12, n = months;
+      var pm = r === 0 ? (fin - res) / n : (fin * Math.pow(1 + r, n) - res) * r / ((Math.pow(1 + r, n) - 1) * (1 + r));
+      return pm * n / (months / 12 * 26);
+    }
+
     function strip(rates, med, lo, hi) {
       var min = 4, max = 16, W = 600, H = 56, pad = 12;
       var x = function (r) { return pad + (Math.max(min, Math.min(max, r)) - min) / (max - min) * (W - 2 * pad); };
@@ -119,6 +129,16 @@ import FullPage from '../../layouts/FullPage.astro';
         h += '<p class="ql-big">Typical rate <strong>' + pct(med) + '</strong>. Half were between ' + pct(q1) + ' and ' + pct(q3) + '.</p>';
         h += strip(rates, med, q1, q3);
         h += '<p class="ql-legend"><span class="ql-key ql-key--dot"></span> each quote <span class="ql-key ql-key--iqr"></span> middle half <span class="ql-key ql-key--med"></span> median</p>';
+
+        var pays = [['Typical', pct(med), med], ['Cheapest 1 in 4', pct(q1) + ' or less', q1], ['At 7%', 'for comparison', 7]].map(function (p) { return [p[0], p[1], perFn(v, t, p[2])]; });
+        var extra = (pays[0][2] - pays[2][2]) * 26 * t / 12;
+        h += '<div class="ql-pay"><p class="ql-pay-title">What these rates mean for a ' + money(v) + ' car over ' + yrs + '</p><div class="ql-pay-row">';
+        pays.forEach(function (p) {
+          h += '<div class="ql-pay-cell"><span class="ql-pay-lbl"><strong>' + p[0] + '</strong><br>' + p[1] + '</span><span class="ql-pay-amt">' + money(p[2]) + '</span><span class="ql-pay-per">a fortnight</span></div>';
+        });
+        h += '</div>';
+        if (extra > 50) h += '<p class="ql-pay-note">At the typical rate you’d pay about <strong>' + money(extra) + '</strong> more over the lease than at 7%.</p>';
+        h += '<p class="ql-pay-note ql-muted">Finance payment only, before tax, without GST. It assumes the price without GST is financed (no on-road costs or fees), payments start straight away, and the residual is the ATO minimum, so a real quote’s payment will differ. <a href="/calculator/">Have a quote? Work out its rate →</a></p></div>';
       }
       if (m.length < 5) h += '<p class="ql-muted">With this few quotes, read them as examples rather than a typical rate.</p>';
       h += '</div>';
@@ -204,6 +224,18 @@ import FullPage from '../../layouts/FullPage.astro';
   .ql-key--dot { width: 8px; height: 8px; border-radius: 50%; background: var(--nl-blue); opacity: 0.55; }
   .ql-key--iqr { width: 18px; height: 10px; border-radius: 3px; background: var(--nl-blue-mid); }
   .ql-key--med { width: 2.5px; height: 14px; background: var(--color-text); }
+  .ql-pay { margin: 18px 0 4px; padding: 14px 16px; border: 1px solid var(--color-border); border-radius: 12px; background: var(--color-bg-subtle); }
+  .ql-summary .ql-pay-title { font-weight: 700; margin: 0 0 10px; }
+  .ql-pay-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+  .ql-pay-cell { padding: 10px 12px; border-radius: 8px; background: var(--color-surface); border: 1px solid var(--color-border); display: flex; flex-direction: column; min-width: 0; }
+  .ql-pay-cell:first-child { border-color: var(--nl-blue); }
+  .ql-pay-lbl { font-size: 0.8em; color: var(--color-text-muted); line-height: 1.35; margin-bottom: 4px; flex: 1; }
+  .ql-pay-lbl strong { color: var(--color-text-soft); }
+  .ql-pay-amt { font-size: 1.35em; font-weight: 800; font-variant-numeric: tabular-nums; }
+  .ql-pay-cell:first-child .ql-pay-amt { color: var(--nl-blue); }
+  .ql-pay-per { font-size: 0.8em; color: var(--color-text-muted); }
+  .ql-summary .ql-pay-note { font-size: 0.88em; margin: 10px 0 0; }
+  @media (max-width: 480px) { .ql-pay-row { gap: 6px; } .ql-pay-cell { padding: 8px; } .ql-pay-amt { font-size: 1.1em; } }
   .ql-table-wrap { overflow-x: auto; margin: 16px 0 8px; border: 1px solid var(--color-border); border-radius: 8px; }
   .ql-table { width: 100%; border-collapse: collapse; font-size: 0.9em; }
   .ql-table th, .ql-table td { padding: 8px 10px; text-align: left; border-bottom: 1px solid var(--color-border); vertical-align: top; }
