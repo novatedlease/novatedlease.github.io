@@ -303,18 +303,18 @@ export function InputsPanel(props: {
       </Section>
 
       <Section title="Lease details" defaultOpen>
-        <CurrencyField label="Lease documentation fee and financed add-ons" value={inputs.leaseDocFee} onChange={(v) => set("leaseDocFee", v)} hint="One-off fees financed with the car, plus any first-year insurance financed with it. Optional covers go in “Extras financed with the car” below. Set to 0 if none." />
-        <CurrencyField
-          label="Of that, first-year insurance already financed"
-          value={inputs.insuranceFinancedFirstYear ?? 0}
-          onChange={(v) => set("insuranceFinancedFirstYear", v)}
-          hint="Enter 0 unless the total above includes first-year comprehensive insurance. Use the same GST basis as annual Insurance below. Guided converts the amount when needed. This removes one premium from the lease running-cost budget; cash keeps full annual insurance."
-        />
+        <CurrencyField label="Lease documentation fee" value={inputs.leaseDocFee} onChange={(v) => set("leaseDocFee", v)} hint="One-off fees financed with the car (establishment, set-up, PPSR), excluding GST. 0 if none." />
         <CurrencyField
           label="Extras financed with the car"
           value={inputs.financedExtras ?? 0}
           onChange={(v) => set("financedExtras", Math.max(0, v))}
-          hint="Optional covers or protection products repaid through the finance payment (e.g. lease protection, small damage repair), as printed. Counted in the effective rate. 0 if none."
+          hint="Anything else the finance repays besides the car and its fees: first-year insurance, lease protection, small damage repair and similar, as printed. Counted in the effective rate. 0 if none."
+        />
+        <CurrencyField
+          label="Of that, first-year insurance"
+          value={inputs.insuranceFinancedFirstYear ?? 0}
+          onChange={(v) => set("insuranceFinancedFirstYear", v)}
+          hint="0 unless the extras above include first-year comprehensive insurance. Use the same GST basis as annual Insurance below (Guided converts it when needed). It takes one year's premium out of the lease running-cost budget; cash keeps full annual insurance."
         />
         <DateField
           label="Lease start date"

@@ -415,7 +415,7 @@ function pricingInputs(d: GuidedDraft): Inputs | null {
     vehicleCondition: d.vehicleCondition,
     vehicleBaseValue: base,
     driveawayCost: drive,
-    leaseDocFee: (moneyValue(d.docFee) ?? 0) + financedInsuranceAmount(d),
+    leaseDocFee: moneyValue(d.docFee) ?? 0,
   } as Inputs;
 }
 
@@ -482,7 +482,7 @@ export function financedInsuranceRunningBasis(d: GuidedDraft): number {
 export function financedExGst(d: GuidedDraft): number | null {
   const p = pricingInputs(d);
   // The extras sit on top of the car and fees, the way Advanced's own financed-amount cell holds them.
-  return p ? financedAmountExGstFromInputs(p) + financedExtrasAmount(d) + financedCoversAmount(d) : null;
+  return p ? financedAmountExGstFromInputs(p) + financedInsuranceAmount(d) + financedExtrasAmount(d) + financedCoversAmount(d) : null;
 }
 
 /** Typical market value at the end of the lease: about 40% of drive-away at 5 years, declining exponentially (as the engine does). */
@@ -1056,7 +1056,7 @@ export function buildInputs(d: GuidedDraft): Inputs | null {
       estMarketValueFromDriveaway(driveaway),
     annualMileageKm: km,
 
-    leaseDocFee: moneyValue(d.docFee)! + financedInsuranceAmount(d),
+    leaseDocFee: moneyValue(d.docFee)!,
     leaseStartDate: d.leaseStartDate,
     leaseDurationYears: leaseYears,
     monthsDeferred: d.monthsDeferred!,
@@ -1110,7 +1110,7 @@ export function buildInputs(d: GuidedDraft): Inputs | null {
   // Extras financed beyond the car and fees (Smart Leasing's printed total, Maxxia/Oly/Autopia covers) go in
   // Advanced's own extras box, which its headline rate counts. The part the reader would have bought anyway
   // is already in the price, so only the rest is added. The reported-amount box then matches.
-  merged.financedExtras = Math.max(0, financedExtrasAmount(d) - extrasBoughtAnywayAmount(d)) + financedCoversAmount(d);
+  merged.financedExtras = financedInsuranceAmount(d) + Math.max(0, financedExtrasAmount(d) - extrasBoughtAnywayAmount(d)) + financedCoversAmount(d);
   merged.financedAmountForInterestCalcExGst = financedAmountExGstFromInputs(merged) + merged.financedExtras;
   merged.residualValueExGst = residualExGstEntered(d)!;
   merged.vehicleLeasePerFn = paymentPerFn(d)!;
