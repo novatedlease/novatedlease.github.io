@@ -145,7 +145,7 @@ From the images posted to the subreddit to the quotes in the tables:
 
 ## Limitations
 
-- **Who posts.** People post quotes they're unsure about, so these figures describe questioned quotes rather than the whole market. This is a form of selection bias: quotes that looked too expensive are more likely to be posted than quotes people were happy with, so the rates here may run higher than the typical lease. Posts are also more common for some providers than others, so provider counts reflect who gets posted, not market share.
+- **Selection bias.** People post quotes they're unsure about, so these figures describe questioned quotes rather than the whole market: quotes that looked too expensive are more likely to be posted than quotes people were happy with, so the rates here may run higher than the typical lease. Posts are also more common for some providers than others, so provider counts reflect who gets posted, not market share.
 - **Quotes, not contracts.** A posted quote is often an opening offer. Some posters later negotiated a lower rate or changed provider, and the final contract isn't in the data.
 - **What the posted pages don't show.** Where the amount financed is worked out from the residual, anything else financed on a page that wasn't posted (an insurance or protection product, say) is missed, and that quote's rate reads higher than it is. Where the quote does show such items, they're counted; see the [provider notes](#provider-notes).
 - **Assumptions where a quote is silent.** When a quote doesn't state its deferral, two months is assumed; a few providers' payment timing or documentation fee is assumed or inferred too (see the provider notes). Each of these usually moves a rate by a few tenths of a point.
