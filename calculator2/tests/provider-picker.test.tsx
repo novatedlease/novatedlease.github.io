@@ -89,7 +89,7 @@ describe("provider picker", () => {
     const clear = [
       "sgfleet", "millarx", "flare", "kooya", "maxxia", "fleetpartners", "alliance",
       "easi", "autopia", "clearlease", "customfleet", "spa", "driva", "fingo",
-      "toyotafleet", "simplygreen", "vehiclesolutions", "lendly", "leaselab", "nla", "insideedge",
+      "toyotafleet", "simplygreen", "vehiclesolutions", "lendly", "leaselab", "nla", "insideedge", "statewide",
     ] as const;
     const fallback = ["smartleasing", "oly", "remunerator", "paywise", "leaseexpress", "orix", "remserv", "carbon"] as const;
     for (const id of clear) expect(showResidualDriveawayHelper(id), id).toBe(false);
@@ -188,7 +188,7 @@ describe("provider picker", () => {
     expect(rest.slice(0, -1)).toEqual([...rest.slice(0, -1)].sort((a, b) => a!.localeCompare(b!)));
     expect(rest.at(-1)).toBe("Other / not listed");
     expect(screen.getByText("Beta")).toBeTruthy();
-    expect(screen.getByText(/Provider guidance for 29 companies/)).toBeTruthy();
+    expect(screen.getByText(/Provider guidance for 30 companies/)).toBeTruthy();
     fireEvent.mouseEnter(screen.getByRole("button", { name: /more information/i }));
     expect(screen.getByText(/We manually checked each provider template/)).toBeTruthy();
     expect(screen.getByRole("link", { name: "email" }).getAttribute("href")).toBe("mailto:contact@novatedlease.guide");
@@ -1171,13 +1171,13 @@ describe("provider pointers", () => {
     expect(article).toContain("Some Queensland Government quotes use a different template");
   });
 
-  test("only Inside Edge and CarBon show the term on a quote picture", async () => {
+  test("only Inside Edge, CarBon and Statewide show the term on a quote picture", async () => {
     const fs = await import("node:fs");
     const path = await import("node:path");
-    for (const p of PROVIDERS) if (p.id !== "insideedge" && p.id !== "carbon") expect(cropFor(p.id, "term")).toBeNull();
+    for (const p of PROVIDERS) if (!["insideedge", "carbon", "statewide"].includes(p.id)) expect(cropFor(p.id, "term")).toBeNull();
     const dir = path.join(__dirname, "../../docs/assets/images/quote-guide");
     const left = fs.readdirSync(dir).filter((id) => fs.existsSync(path.join(dir, id, "field-term.webp")));
-    expect(left.sort()).toEqual(["carbon", "insideedge"]);
+    expect(left.sort()).toEqual(["carbon", "insideedge", "statewide"]);
   });
 
   test("no pointers without a named provider", () => {

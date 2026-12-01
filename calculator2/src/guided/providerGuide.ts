@@ -38,6 +38,7 @@ export const PROVIDERS = [
   { id: "remunerator", label: "Remunerator" },
   { id: "simplygreen", label: "Simplygreen" },
   { id: "spa", label: "Salary Packaging Australia (S.P.A.)" },
+  { id: "statewide", label: "Statewide Novated Leasing" },
   { id: "toyotafleet", label: "Toyota Fleet Management" },
   { id: "vehiclesolutions", label: "Vehicle Solutions" },
   { id: "other", label: "Other / not listed" },
@@ -64,7 +65,7 @@ const DRIVEAWAY_QUOTE_METHOD = new Set<ProviderId>([
   "sgfleet", "millarx", "flare", "kooya", "maxxia", "fleetpartners", "alliance",
   "easi", "autopia", "clearlease", "customfleet", "spa", "driva", "fingo",
   "toyotafleet", "simplygreen", "vehiclesolutions", "lendly", "leaselab", "nla",
-  "insideedge",
+  "insideedge", "statewide",
 ]);
 
 export function showResidualDriveawayHelper(provider: ProviderId | null): boolean {
@@ -142,6 +143,7 @@ export const TRAP_FIELDS: Partial<Record<ProviderId, GuideField[]>> = {
   insideedge: ["driveaway", "docFee"],
   nla: ["payment", "fees"],
   carbon: ["payment"],
+  statewide: ["payment"],
   orix: ["baseValue", "driveaway"],
   kooya: ["driveaway", "payment"],
   clearlease: ["driveaway", "payment"],
@@ -334,6 +336,26 @@ export const GUIDES: ProviderGuide[] = [
       { field: "luxAdj", text: "Use “Luxury Car Adjustment” under “Salary Breakdown”, in the Novated column." },
       { field: "running", text: "Use the lines after “Finance” in “Budgeted Running Costs (Excluding GST)”. Choose Excluding GST, per “Payroll Cycle”.", more: "Anything listed under “Exclusions” isn't budgeted in the lease: enter what you'd expect to spend. The Fuel/Charging budget can include a monthly fleet card fee." },
       { field: "fees", text: "Use “Management Fee” in the running-cost table. If it's $0 or listed under “Exclusions”, ask who will manage the lease and what they charge.", more: "On one reviewed quote, CarBon said the fee was $0 because another company would manage the lease. A “Finance Management Fee” under Exclusions isn't in the budget; ask CarBon whether it's charged elsewhere." },
+    ],
+  },
+  {
+    id: "statewide",
+    seen: "2026-11",
+    sources: ["1y9opr0", "1syit9a"],
+    pointers: [
+      { field: "driveaway", text: "Use “Drive Away Price” on the first page. It already includes stamp duty and registration." },
+      { field: "baseValue", text: "Use “FBT/Capital Value for quoting purposes” on the first page.", more: "The Queensland Government summary table calls the same figure “FBT Base Value”." },
+      { field: "term", text: "Use “Lease Term” on the first page." },
+      { field: "defer", text: "“34 monthly lease payments” on a 36-month lease means 2 months deferred (36 − 34).", more: "Note 11 on the Details page says the monthly payment is on a two month deferred structure." },
+      { field: "docFee", text: "Use “Our Application Fee” in note 3 on the Details page. It's printed excluding GST.", more: "Stamp duty and registration in the same note are already in the drive-away price. If a Financiers Fee, Gap Insurance or Loan Protection there isn't $0, it's financed too: add it, divided by 1.1 if it includes GST." },
+      { field: "residual", text: "Use “Residual Value” on the first page and choose Including GST, as printed beside it." },
+      {
+        field: "payment",
+        text: "Use “Lease Payment” in the “fortnightly without GST” column on the Details page. Don't use the monthly payment.",
+        more: "The monthly payment is made 34 times on a 36-month lease. The fortnightly figure spreads the same total over the whole lease, which is how the calculator reads every payment. The first page's “Lease payment” box shows the same fortnightly figure.\n\nThe column is headed “without GST”, so choose Excluding GST.",
+      },
+      { field: "running", text: "Use the lines after “Lease Payment” in the “fortnightly without GST” column. Choose Excluding GST, per fortnight.", more: "“Electricity allowance” is the charging budget. “Other Running Costs” (car wash, battery) is a buffer with no box of its own: add it to servicing if you count it as a real cost. Any unused amount is paid back to you through your pay, taxed as normal." },
+      { field: "fees", text: "Use “Statewide Administration Fee” in the “fortnightly without GST” column.", more: "Queensland Government staff also pay a fortnightly salary packaging fee to RemServ or Smartsalary. Statewide's figures leave it out: add it if you know it." },
     ],
   },
   {
@@ -1061,6 +1083,16 @@ const FIELD_EXAMPLES: { id: ProviderId; field: GuideField; example: FieldExample
       fullPage: `/assets/images/quote-guide/insideedge/${["baseValue", "residual", "mileage"].includes(field) ? "redacted-quote.webp" : "redacted-quote-page-1.webp"}`,
       alt: `Redacted Inside Edge quote showing the ${field} field`,
       caption: `Inside Edge quote with figures removed. Field ${({ baseValue: "1", driveaway: "2", term: "3", residual: "6", payment: "7", running: "9", fees: "10", docFee: "10", mileage: "11" } as Partial<Record<GuideField, string>>)[field]} is ticked on the full page.`,
+    },
+  })),
+  ...(["driveaway", "baseValue", "term", "defer", "docFee", "residual", "payment", "running", "fees", "mileage"] as GuideField[]).map((field) => ({
+    id: "statewide" as const,
+    field,
+    example: {
+      image: `/assets/images/quote-guide/statewide/field-${field}.webp`,
+      fullPage: `/assets/images/quote-guide/statewide/${["driveaway", "baseValue", "term", "residual", "mileage"].includes(field) ? "redacted-quote-page-1.webp" : "redacted-quote.webp"}`,
+      alt: `Redacted Statewide quote showing the ${field} field`,
+      caption: `Statewide quote with figures removed. Field ${({ baseValue: "1", driveaway: "2", term: "3", defer: "4", docFee: "5", residual: "6", payment: "7", running: "9", fees: "10", mileage: "11" } as Partial<Record<GuideField, string>>)[field]} is ticked on the full page.`,
     },
   })),
   { id: "sgfleet", field: "baseValue", example: {

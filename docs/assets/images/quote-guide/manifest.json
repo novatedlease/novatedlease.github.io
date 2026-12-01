@@ -1171,6 +1171,54 @@
     "orix/field-baseValue-calculation.webp": {
       "w": 490,
       "h": 241
+    },
+    "statewide/redacted-quote-page-1.webp": {
+      "w": 1400,
+      "h": 1862
+    },
+    "statewide/redacted-quote.webp": {
+      "w": 1400,
+      "h": 1827
+    },
+    "statewide/field-driveaway.webp": {
+      "w": 1400,
+      "h": 141
+    },
+    "statewide/field-baseValue.webp": {
+      "w": 1400,
+      "h": 56
+    },
+    "statewide/field-term.webp": {
+      "w": 1400,
+      "h": 52
+    },
+    "statewide/field-defer.webp": {
+      "w": 1400,
+      "h": 50
+    },
+    "statewide/field-residual.webp": {
+      "w": 1400,
+      "h": 52
+    },
+    "statewide/field-mileage.webp": {
+      "w": 1400,
+      "h": 52
+    },
+    "statewide/field-payment.webp": {
+      "w": 1400,
+      "h": 93
+    },
+    "statewide/field-running.webp": {
+      "w": 1400,
+      "h": 296
+    },
+    "statewide/field-fees.webp": {
+      "w": 1400,
+      "h": 296
+    },
+    "statewide/field-docFee.webp": {
+      "w": 1400,
+      "h": 96
     }
   },
   "pages": {
@@ -1318,6 +1366,11 @@
       "image": "carbon/redacted-quote.webp",
       "w": 1242,
       "h": 1756
+    },
+    "statewide": {
+      "image": "statewide/redacted-quote.webp",
+      "w": 1400,
+      "h": 1827
     }
   },
   "markers": {
@@ -2920,6 +2973,43 @@
           "h": 38
         }
       ]
+    },
+    "statewide": {
+      "payment": [
+        {
+          "label": "7",
+          "y": 123,
+          "h": 74
+        }
+      ],
+      "running": [
+        {
+          "label": "9",
+          "y": 198,
+          "h": 171
+        }
+      ],
+      "fees": [
+        {
+          "label": "10",
+          "y": 370,
+          "h": 30
+        }
+      ],
+      "docFee": [
+        {
+          "label": "5",
+          "y": 543,
+          "h": 20
+        }
+      ],
+      "defer": [
+        {
+          "label": "4",
+          "y": 941,
+          "h": 21
+        }
+      ]
     }
   },
   "pageContextFields": {
@@ -3617,6 +3707,38 @@
       ],
       "luxAdj": [
         "8"
+      ],
+      "mileage": [
+        "11"
+      ],
+      "payment": [
+        "7"
+      ],
+      "residual": [
+        "6"
+      ],
+      "running": [
+        "9"
+      ],
+      "term": [
+        "3"
+      ]
+    },
+    "statewide": {
+      "baseValue": [
+        "1"
+      ],
+      "defer": [
+        "4"
+      ],
+      "docFee": [
+        "5"
+      ],
+      "driveaway": [
+        "2"
+      ],
+      "fees": [
+        "10"
       ],
       "mileage": [
         "11"

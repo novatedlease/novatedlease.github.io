@@ -247,6 +247,15 @@ export const RUNNING_LAYOUT: Partial<Record<ProviderId, [RunBox, RunLabel][]>> =
     ["service", "Servicing"],
     ["mgmt", "Administration"],
   ],
+  // Statewide: 2 quotes (Details page, "Breakdown of Expenses"). "Other Running Costs" has no box.
+  statewide: [
+    ["fuel", { ev: "Electricity allowance", petrol: "Fuel allowance" }],
+    ["tyres", "Replacement tyres"],
+    ["service", "Service and Maintenance"],
+    ["insurance", "Comprehensive Insurance"],
+    ["rego", "Ongoing Rego/CTP"],
+    ["mgmt", "Statewide Administration Fee"],
+  ],
   // CarBon: 3 quotes.
   carbon: [
     ["service", "Service and Maintenance"],

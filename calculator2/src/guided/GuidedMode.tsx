@@ -1865,7 +1865,7 @@ function ProviderSelect({ d, setProvider }: { d: GuidedDraft; setProvider: (prov
     />
     <p className="gd-provider-beta">
       <span className="gd-provider-beta__tag">Beta</span>
-      Provider guidance for 29 companies.
+      Provider guidance for 30 companies.
       <InfoTooltip text={<>
         <p>We manually checked each provider template and its figures. Your quote may vary, especially in its GST treatment, and give a different result.</p>
         <p>Feedback is welcome by <a href="mailto:contact@novatedlease.guide">email</a>, on <a href="https://www.reddit.com/r/NovatedLeasingAU/" target="_blank" rel="noreferrer">r/NovatedLeasingAU</a>, or in the <a href="https://www.facebook.com/groups/602788952082399" target="_blank" rel="noreferrer">Novated Lease Q&amp;A Australia Facebook group</a>.</p>
@@ -2459,7 +2459,10 @@ function RunningStep({ d, set, f }: StepPropsF) {
           </li>
           <li>
             <strong>Roadside, incidentals, car wash</strong> and similar: add
-            them to Servicing.
+            them to Servicing. Some quotes set aside a generous amount here as a
+            buffer. It's up to you whether to count it as a real cost. Any of it
+            you don't use is trued up and paid back to you through your pay,
+            taxed as normal.
           </li>
           <li>
             <strong>Optional cover</strong> (e.g. LeaseGuard, lease protection,
