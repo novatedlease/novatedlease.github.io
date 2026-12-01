@@ -73,7 +73,10 @@ Before starting, gather the following information about the vehicle and your per
 ### Lease details
 
 - **Documentation fee**  
-  Enter the amount shown on your quote, or $0 if not applicable.
+  One-off fees financed with the car (establishment, set-up, PPSR), excluding GST, or $0 if not applicable.
+
+- **Extras financed with the car**  
+  Anything else the finance repays besides the car and its fees, as printed on your quote: first-year insurance, lease protection, small damage repair and similar. These count in the effective interest rate. If first-year comprehensive insurance is among them, also enter it under **Of that, first-year insurance**, so the running-cost budget doesn't count that year's premium twice.
 
 - **Lease start date**  
   Automatically set to approximately one month from today's date.  
