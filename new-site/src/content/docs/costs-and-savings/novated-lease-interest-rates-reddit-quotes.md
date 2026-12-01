@@ -4,9 +4,6 @@ datePublished: "2026-11-24"
 description: "Effective interest rates implied by 807 verified novated lease quotes posted on r/NovatedLeasingAU, by provider, car value, lease term and quarter, measured against a 7% or 8% funding rate."
 ---
 
-> **DRAFT — not linked from any index page. Remove this line before publishing.**
-> Source: private rate study (`private/quote-review-2026-11/rate-pilot-2026-11-20/`), refreshed 1 Dec 2026 with posts to 30 Nov 2026 (archive: 1 Jul 2025 – 30 Nov 2026).
-
 # What interest rates are novated leases really charging?
 
 With the introduction of provider-specific guidance for the novated lease calculator, I can now semi-automatically parse the quote images people have posted to r/NovatedLeasingAU, and provide some summary statistics on "the state of novated leasing".
