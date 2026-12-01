@@ -567,7 +567,8 @@ export const GUIDES: ProviderGuide[] = [
       },
       {
         field: "docFee",
-        text: "If you see “autopia setup fee”, enter it as the documentation fee.",
+        text: "Divide “autopia setup fee” by 1.1 and enter that as the documentation fee: it's printed including GST.",
+        more: "On the quotes we've seen it's a round amount plus GST (e.g. $660 = $600 + GST). The calculator wants it excluding GST, like the other figures.",
       },
       {
         field: "financedCovers",

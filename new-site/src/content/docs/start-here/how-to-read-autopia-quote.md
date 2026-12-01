@@ -34,7 +34,7 @@ This numbered example shows an Autopia quote layout we reviewed. Match each mark
 | 1 | base price, GST and the other vehicle price lines | “Base price” excludes GST. On this layout, use “total onroad cost” minus registration and stamp duty for the FBT base value. |
 | 2 | total onroad cost | Use “total onroad cost” in vehicle details for the drive-away price. |
 | 3 | lease term | Lease term |
-| 5 | autopia setup fee | If you see “autopia setup fee”, enter it as the documentation fee. |
+| 5 | autopia setup fee | Divide “autopia setup fee” by 1.1 and enter that as the documentation fee: it's printed including GST. |
 | 6 | residual payment (inc gst) | Residual, "Including GST" |
 | 7 | finance, under "monthly rental details" | Finance payment, per month. The lines are ex GST (GST is added as its own line below), so choose Excluding GST |
 | 8 | luxury non-deductible (payroll calcs, ANNUAL column) | Use “luxury non-deductible” in the ANNUAL column. Choose Per year and enter it as printed. |
