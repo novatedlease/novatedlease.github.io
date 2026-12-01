@@ -29,6 +29,9 @@ This section explains the financial mechanics behind novated leases in enough de
 - **[Why novated lease interest rates look high — yet may still work](/costs-and-savings/why-nl-interest-looks-high/)**
   Novated lease effective interest rates often appear higher than car loan rates. This article explains why direct comparison is misleading, what the rate actually represents, and how to think about whether the rate is reasonable for your situation.
 
+- **[GST not passed on: a 7.9% lease that costs you like 11%](/costs-and-savings/gst-not-passed-on-inflates-eir/)**
+  When your employer doesn't pass on the GST saving, you pay GST on top of every finance payment. The lender's rate stays the same, but you pay as much as someone on a much dearer lease. A real Smart Leasing example, step by step.
+
 - **[FBT, RFBA, and adjusted taxable income — explained clearly](/costs-and-savings/fbt-rfba-ati-explained/)**
   FBT is paid by the employer, not you — but it has downstream effects on adjusted taxable income (ATI) via RFBA. This matters for HECS/HELP repayments, childcare subsidy, Division 293 tax, and other means-tested assessments. EV and ICE leases behave very differently here.
 
