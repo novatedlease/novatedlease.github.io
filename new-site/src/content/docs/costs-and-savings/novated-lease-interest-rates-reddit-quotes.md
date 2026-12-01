@@ -27,10 +27,12 @@ Enter your car's value and lease length in the [quote lookup](/tools/quote-looku
 
 ## The headline figures
 
-- **9.7%** median implied rate (middle half 8.5–11.7%).
-- **$2,762 – $4,471** typical extra cost over the lease, against an 8% / 7% funding rate.
-- **97% / 83%** of quotes priced above 7% / above 8%.
-- **847** verified quotes in the tables (of 900 usable).
+- **9.7%** is the median effective interest rate. Half of the quotes sit between **8.5% and 11.7%**.
+- **Only 28 quotes (3%)** are priced below 7%, and **143 (17%)** below 8%. About **1 in 5** is at 12% or more.
+- The typical quote's finance costs about **$2,800 more over the whole lease** than the same lease at 8%, and about **$4,500 more** than at 7% (medians across quotes).
+- These come from **847** quotes whose figures could be read and confirmed; see [how the numbers were made](#how-the-numbers-were-made).
+
+<figure class="boxfig"><svg class="boxplot" viewBox="0 0 760 224" role="img" aria-label="Histogram of 847 effective interest rates: most between 8 and 12 percent, median 9.7 percent, few below 7 percent"><line class="bx-grid" x1="40" y1="190.0" x2="730" y2="190.0"/><text class="bx-axis" x="34" y="194.0" text-anchor="end">0</text><line class="bx-grid" x1="40" y1="141.7" x2="730" y2="141.7"/><text class="bx-axis" x="34" y="145.7" text-anchor="end">25</text><line class="bx-grid" x1="40" y1="93.4" x2="730" y2="93.4"/><text class="bx-axis" x="34" y="97.4" text-anchor="end">50</text><line class="bx-grid" x1="40" y1="45.1" x2="730" y2="45.1"/><text class="bx-axis" x="34" y="49.1" text-anchor="end">75</text><rect class="bx-box" x="41.0" y="188.1" width="21.0" height="1.9" rx="1.5"><title>5.0–5.5%: 1 quotes</title></rect><rect class="bx-box" x="64.0" y="188.1" width="21.0" height="1.9" rx="1.5"><title>5.5–6.0%: 1 quotes</title></rect><rect class="bx-box" x="87.0" y="178.4" width="21.0" height="11.6" rx="1.5"><title>6.0–6.5%: 6 quotes</title></rect><rect class="bx-box" x="110.0" y="151.4" width="21.0" height="38.6" rx="1.5"><title>6.5–7.0%: 20 quotes</title></rect><rect class="bx-box" x="133.0" y="97.3" width="21.0" height="92.7" rx="1.5"><title>7.0–7.5%: 48 quotes</title></rect><rect class="bx-box" x="156.0" y="60.6" width="21.0" height="129.4" rx="1.5"><title>7.5–8.0%: 67 quotes</title></rect><rect class="bx-box" x="179.0" y="47.0" width="21.0" height="143.0" rx="1.5"><title>8.0–8.5%: 74 quotes</title></rect><rect class="bx-box" x="202.0" y="20.0" width="21.0" height="170.0" rx="1.5"><title>8.5–9.0%: 88 quotes</title></rect><rect class="bx-box" x="225.0" y="33.5" width="21.0" height="156.5" rx="1.5"><title>9.0–9.5%: 81 quotes</title></rect><rect class="bx-box" x="248.0" y="60.6" width="21.0" height="129.4" rx="1.5"><title>9.5–10.0%: 67 quotes</title></rect><rect class="bx-box" x="271.0" y="45.1" width="21.0" height="144.9" rx="1.5"><title>10.0–10.5%: 75 quotes</title></rect><rect class="bx-box" x="294.0" y="85.7" width="21.0" height="104.3" rx="1.5"><title>10.5–11.0%: 54 quotes</title></rect><rect class="bx-box" x="317.0" y="105.0" width="21.0" height="85.0" rx="1.5"><title>11.0–11.5%: 44 quotes</title></rect><rect class="bx-box" x="340.0" y="108.9" width="21.0" height="81.1" rx="1.5"><title>11.5–12.0%: 42 quotes</title></rect><rect class="bx-box" x="363.0" y="114.7" width="21.0" height="75.3" rx="1.5"><title>12.0–12.5%: 39 quotes</title></rect><rect class="bx-box" x="386.0" y="141.7" width="21.0" height="48.3" rx="1.5"><title>12.5–13.0%: 25 quotes</title></rect><rect class="bx-box" x="409.0" y="145.6" width="21.0" height="44.4" rx="1.5"><title>13.0–13.5%: 23 quotes</title></rect><rect class="bx-box" x="432.0" y="135.9" width="21.0" height="54.1" rx="1.5"><title>13.5–14.0%: 28 quotes</title></rect><rect class="bx-box" x="455.0" y="161.0" width="21.0" height="29.0" rx="1.5"><title>14.0–14.5%: 15 quotes</title></rect><rect class="bx-box" x="478.0" y="166.8" width="21.0" height="23.2" rx="1.5"><title>14.5–15.0%: 12 quotes</title></rect><rect class="bx-box" x="501.0" y="161.0" width="21.0" height="29.0" rx="1.5"><title>15.0–15.5%: 15 quotes</title></rect><rect class="bx-box" x="524.0" y="182.3" width="21.0" height="7.7" rx="1.5"><title>15.5–16.0%: 4 quotes</title></rect><rect class="bx-box" x="547.0" y="186.1" width="21.0" height="3.9" rx="1.5"><title>16.0–16.5%: 2 quotes</title></rect><rect class="bx-box" x="570.0" y="184.2" width="21.0" height="5.8" rx="1.5"><title>16.5–17.0%: 3 quotes</title></rect><rect class="bx-box" x="593.0" y="186.1" width="21.0" height="3.9" rx="1.5"><title>17.0–17.5%: 2 quotes</title></rect><rect class="bx-box" x="616.0" y="186.1" width="21.0" height="3.9" rx="1.5"><title>17.5–18.0%: 2 quotes</title></rect><rect class="bx-box" x="639.0" y="188.1" width="21.0" height="1.9" rx="1.5"><title>18.0–18.5%: 1 quotes</title></rect><rect class="bx-box" x="685.0" y="186.1" width="21.0" height="3.9" rx="1.5"><title>19.0–19.5%: 2 quotes</title></rect><rect class="bx-box" x="708.0" y="178.4" width="21.0" height="11.6" rx="1.5"><title>19.5–20.0%: 6 quotes</title></rect><text class="bx-axis" x="40.0" y="206" text-anchor="middle">5%</text><text class="bx-axis" x="132.0" y="206" text-anchor="middle">7%</text><text class="bx-axis" x="178.0" y="206" text-anchor="middle">8%</text><text class="bx-axis" x="270.0" y="206" text-anchor="middle">10%</text><text class="bx-axis" x="362.0" y="206" text-anchor="middle">12%</text><text class="bx-axis" x="500.0" y="206" text-anchor="middle">15%</text><text class="bx-axis" x="730.0" y="206" text-anchor="middle">20%+</text><line class="bx-ref" x1="132.0" y1="20" x2="132.0" y2="190"/><line class="bx-ref r8" x1="178.0" y1="20" x2="178.0" y2="190"/><line class="bx-med" x1="257.6" y1="16" x2="257.6" y2="190"/><text class="bx-label" x="263.6" y="28">median 9.7%</text></svg><figcaption>How the 847 rates are spread, in half-point steps (rates above 20% are counted in the last bar). The dashed lines mark 7% and 8%; the dark line is the median.</figcaption></figure>
 
 ## By provider
 
@@ -79,7 +81,7 @@ Car value is the FBT base value. Cheaper cars pay a slightly higher rate; dearer
 
 ## By quarter posted
 
-Rates rose from about 9% in mid 2025 to about 10% by late 2026, broadly with funding costs. A fixed benchmark overstates margins more as time goes on.
+The median rose from just under 9% in the second half of 2025 to about 10% by late 2026. Part of that may reflect financiers' own funding costs, which a fixed 7% or 8% benchmark doesn't follow, so read the later quarters' excess with that in mind. The earliest quarter also has the fewest quotes.
 
 | Quarter | Quotes | Median | Middle half | Excess vs 7% | Excess vs 8% | Above 8% |
 |---|---:|---:|---:|---:|---:|---:|
@@ -92,28 +94,28 @@ Rates rose from about 9% in mid 2025 to about 10% by late 2026, broadly with fun
 
 ## What disclosed commissions say about the financier's rate
 
-Queensland publishes providers' commissions in a Provider Pricing Fact Sheet on an employee-only site, which we couldn't read; South Australia has no equivalent we found. Some Queensland-style quotes print a finance base rate, a finance commission and a comparison rate anyway. Seven clean quotes reproduce the printed comparison rate to within 0.01pp.
+Queensland publishes providers' commissions in a Provider Pricing Fact Sheet on an employee-only site, which we couldn't read; South Australia has no equivalent we found. Some Queensland-style quotes print a finance base rate, a finance commission and a comparison rate anyway. For seven of them, working the rate out from the quote's own figures reproduces its printed comparison rate to within 0.01 percentage points, so the split below can be trusted. (A "point" here is a percentage point: 7.8% to 8.6% is 0.8 points.)
 
-| Quote | Printed base rate | Commission adds | Timing adds | Customer rate |
+| Quote | Printed base rate | Commission adds (points) | Timing adds (points) | Customer rate |
 |---|---:|---:|---:|---:|
-| Qld-style (1ov1e8a) | 7.29% | +0.81pp | +0.16pp | 8.26% |
-| Easi (1rypagr) | 7.74% | +0.49pp | +0.11pp | 8.33% |
-| Easi (1s367uc) | 7.74% | +0.57pp | +0.12pp | 8.44% |
-| EasiFleet (1v9lvr2) | 8.24% | +0.30pp | +0.07pp | 8.61% |
-| Alliance (1xtccyu) | 8.55% | +0.85pp | +0.20pp | 9.60% |
-| SPA (1xtccyu) | 7.80% | +0.65pp | +0.56pp | 9.01% |
-| EasiFleet (1xtccyu) | 8.61% | +0.73pp | +0.27pp | 9.61% |
-| **Median** | **7.80%** | **+0.65pp** | **+0.16pp** | **8.61%** |
+| Qld-style (1ov1e8a) | 7.29% | +0.81 | +0.16 | 8.26% |
+| Easi (1rypagr) | 7.74% | +0.49 | +0.11 | 8.33% |
+| Easi (1s367uc) | 7.74% | +0.57 | +0.12 | 8.44% |
+| EasiFleet (1v9lvr2) | 8.24% | +0.30 | +0.07 | 8.61% |
+| Alliance (1xtccyu) | 8.55% | +0.85 | +0.20 | 9.60% |
+| SPA (1xtccyu) | 7.80% | +0.65 | +0.56 | 9.01% |
+| EasiFleet (1xtccyu) | 8.61% | +0.73 | +0.27 | 9.61% |
+| **Median** | **7.80%** | **+0.65** | **+0.16** | **8.61%** |
 
-The financier's own rate looks like 7.3–8.6% (median 7.8%), not 7%. Of the typical 1.6pp above 7%, about 0.8pp is that base rate, 0.65pp is the disclosed commission and 0.16pp is arrears-versus-advance timing, so roughly half the excess over 7% is not provider commission. Only 7 Queensland quotes; the base rate may include the financier's margin, so it is an upper bound on funding cost.
+On these quotes the financier's own rate is 7.3–8.6% (median 7.8%), not 7%. The customer's rate ends up a median 1.6 points above 7%: about 0.8 of that is the financier's base rate, 0.65 is the disclosed commission and 0.16 is payment timing (the base rate assumes payments at the end of each month, the customer rate at the start). So roughly half of the gap over 7% is not commission.
 
 ## Why 7% and 8% are used as the benchmark
 
 The "excess vs 7%" and "excess vs 8%" columns are a rough stand-in for how much margin is built into a lease. They only mean something if the financier's own cost of money really sits around 7 to 8%, so here is the evidence for that.
 
 - **The cheapest quotes sit at about 7.5 to 7.8%.** Toyota Fleet (median 7.5%), Driva (7.7%) and ORIX (7.8%) are the lowest-priced providers in the tables, and the lower end of ORIX's quotes reaches 6.9%. Only about 1 in 30 verified quotes is priced below 7%, and about 1 in 6 below 8%. A provider selling a lease with any margin at all is unlikely to be pricing far below its own cost of funds, so the true base rate is probably no higher than this region, and may be lower.
-- **Disclosed Queensland quotes show the financier's rate directly.** Some Queensland-style quotes print a finance base rate, a separate finance commission and a comparison rate. In the seven clean examples above, the printed base rate runs from 7.29% to 8.61% (median 7.80%). The commission adds a median 0.65 percentage points, arrears-versus-advance timing adds 0.16, and the customer ends up at 8.26 to 9.61%, the printed comparison rate.
-- **What that implies.** In those seven quotes, the customer's rate was about 1.6 points above 7%. Roughly 0.8 points of that is the financier's own base rate, 0.65 is the disclosed commission and 0.16 is timing. So "above 7%" overstates the commission, because about half the gap is the financier's cost of money, and "above 8%" is closer to the commission and fees actually layered on top. The truth for any one quote probably sits between the two, which is why both columns are shown.
+- **Disclosed Queensland quotes show the financier's rate directly.** In the seven quotes [above](#what-disclosed-commissions-say-about-the-financiers-rate), the printed base rate runs from 7.29% to 8.61% (median 7.80%).
+- **What that implies.** About half the gap above 7% is the financier's own cost of money, so "excess vs 7%" overstates what the provider adds, and "excess vs 8%" is closer to the commission and fees layered on top. For any one quote the truth probably sits between the two, which is why both columns are shown.
 
 Caveats:
 
