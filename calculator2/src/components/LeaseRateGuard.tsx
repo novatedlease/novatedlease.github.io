@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import type { Inputs } from "@engine/types";
 import {
   effectiveAnnualRateFromFortnightlyLease,
-  financedAmountExGstFromInputs,
+  financedForRateExGst,
   fortnightlyLeaseFromEffectiveAnnualRate,
 } from "@engine/effectiveinterest";
 import { CurrencyField } from "./ui/Field";
@@ -30,7 +30,7 @@ function formatPct(x: number): string {
 export function computeLeaseGuardBounds(inputs: Inputs): { minFn: number; maxFn: number; liveRate: number } {
   const leaseYears = Math.max(1, Math.min(5, Math.round(inputs.leaseDurationYears)));
   const deferMonths = Math.max(0, Math.round(inputs.monthsDeferred));
-  const financedExGst = financedAmountExGstFromInputs(inputs);
+  const financedExGst = financedForRateExGst(inputs);
   const residualExGst = inputs.residualValueExGst;
   const mult = paymentGstMult(inputs);
 
@@ -94,7 +94,7 @@ export function nudgedVehicleLeasePerFn(inputs: Inputs, dir: 1 | -1): number | n
     return Math.max(
       0,
       paymentGstMult(inputs) * fortnightlyLeaseFromEffectiveAnnualRate({
-        financedAmountExGst: financedAmountExGstFromInputs(inputs),
+        financedAmountExGst: financedForRateExGst(inputs),
         residualValueExGst: inputs.residualValueExGst,
         leaseYears: Math.max(1, Math.min(5, Math.round(inputs.leaseDurationYears))),
         deferMonths: Math.max(0, Math.round(inputs.monthsDeferred)),
@@ -304,7 +304,7 @@ export function LeaseRateGuard(props: {
             width={440}
             text={
               "Calculation caveats:\n\n" +
-              "1. Extras financed with the car: this rate assumes the amount financed is just the car and its fees. If your quote also finances first-year insurance, lease protection or other extras, the rate here will read too high. Guided mode asks for these on the providers we've reviewed (e.g. Maxxia, Oly, RemServ, Smart Leasing) and works out a fairer rate. Comparing with another quote is only fair if both finance the same extras.\n\n" +
+              "1. Extras financed with the car: this rate assumes the amount financed is just the car and its fees. If your quote also finances lease protection, small damage repair or other extras, enter them in “Extras financed with the car”; first-year insurance goes with the documentation fee. Left out, they make the rate here read too high. Guided mode asks for these on the providers we've reviewed (e.g. Maxxia, Oly, RemServ, Autopia, Smart Leasing). Comparing with another quote is only fair if both finance the same extras.\n\n" +
               "2. Residual value method mismatch: the two common residual value methods (Method 1: financed amount minus doc fee; Method 2: vehicle base cost before on-road) produce different dollar residuals for the same percentage. This means two financiers quoting the same effective interest rate are not directly comparable if they use different residual methods — a 9% rate under Method 1 is economically different from a 9% rate under Method 2.\n\n" +
               "3. Atypical lease structure (Smart Leasing / MillarX): this calculator assumes averaged payroll deductions across the lease term. Some providers structure quotes differently — for example, on a 5-year term there may be 59 actual lease rentals but 60 payroll deductions, with the extra deduction held as a refundable budget reserve for running costs. Entering the quoted figure directly will produce a misleading effective interest rate. Smart Leasing and MillarX customers: use the \"Smart Leasing / MillarX customer?\" adjustment link just below the lease input — it scales your quoted figure to the finance-only amount this calculator expects.\n\n" +
               "4. Payment timing: " + PAYMENT_TIMING_NOTE

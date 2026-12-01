@@ -361,6 +361,11 @@ export function financedAmountExGstFromInputs(i: Inputs): number {
   return Math.max(0, i.driveawayCost + i.leaseDocFee - vehicleGstSaved);
 }
 
+/** The financed amount the effective rate uses: car + fees − GST saving, plus extras financed with the car. */
+export function financedForRateExGst(i: Inputs): number {
+  return financedAmountExGstFromInputs(i) + Math.max(0, i.financedExtras ?? 0);
+}
+
 export function residualPayableIncGstFromInputs(i: Inputs): number {
   const residualPctRaw = residualPercentForYears(i.leaseDurationYears);
   const residualPct = residualPctRaw > 1 ? residualPctRaw / 100 : residualPctRaw;

@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import type { Inputs } from "@engine/types";
-import { financedAmountExGstFromInputs } from "@engine/effectiveinterest";
+import { financedAmountExGstFromInputs, financedForRateExGst } from "@engine/effectiveinterest";
 import { residualFractionForYears } from "@engine/ato";
 import { computeDerived } from "@engine/derived";
 import { withLvFolded } from "./components/payImpact";
@@ -105,7 +105,7 @@ function AdvancedMode(props: {
   // Auto-sync financedAmountForInterestCalcExGst until the user overrides it —
   // mirrors calculator/src/App.tsx lines ~744-769.
   useEffect(() => {
-    const auto = financedAmountExGstFromInputs(inputs);
+    const auto = financedForRateExGst(inputs);
     const cur = inputs.financedAmountForInterestCalcExGst;
     const lastAuto = lastAutoFinancedRef.current;
     const withinCent = (a: number, b: number) => Math.abs(a - b) < 0.01;
@@ -117,7 +117,7 @@ function AdvancedMode(props: {
     }
     lastAutoFinancedRef.current = auto;
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [inputs.vehicleCondition, inputs.vehicleBaseValue, inputs.driveawayCost, inputs.leaseDocFee, inputs.financedAmountForInterestCalcExGst]);
+  }, [inputs.vehicleCondition, inputs.vehicleBaseValue, inputs.driveawayCost, inputs.leaseDocFee, inputs.financedExtras, inputs.financedAmountForInterestCalcExGst]);
 
   // Auto-fill estimatedMarketValueAtEnd from driveawayCost until the user overrides it —
   // mirrors calculator/src/App.tsx lines ~723-742.

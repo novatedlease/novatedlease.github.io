@@ -1107,8 +1107,11 @@ export function buildInputs(d: GuidedDraft): Inputs | null {
 
   // The financed-amount cell is Advanced's own place for anything financed beyond price + fees. The
   // part the reader would have bought anyway is already in the price, so only the rest is added.
-  merged.financedAmountForInterestCalcExGst =
-    financedAmountExGstFromInputs(merged) + (financedExtrasAmount(d) - extrasBoughtAnywayAmount(d)) + financedCoversAmount(d);
+  // Extras financed beyond the car and fees (Smart Leasing's printed total, Maxxia/Oly/Autopia covers) go in
+  // Advanced's own extras box, which its headline rate counts. The part the reader would have bought anyway
+  // is already in the price, so only the rest is added. The reported-amount box then matches.
+  merged.financedExtras = Math.max(0, financedExtrasAmount(d) - extrasBoughtAnywayAmount(d)) + financedCoversAmount(d);
+  merged.financedAmountForInterestCalcExGst = financedAmountExGstFromInputs(merged) + merged.financedExtras;
   merged.residualValueExGst = residualExGstEntered(d)!;
   merged.vehicleLeasePerFn = paymentPerFn(d)!;
   return merged;

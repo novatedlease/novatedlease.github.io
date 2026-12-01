@@ -1446,7 +1446,9 @@ function LeaseStep({ d, set, f }: StepPropsF) {
         label="Documentation fee"
         value={d.docFee}
         onChange={(m) => set("docFee", m)}
-        where="One-off fees in the amount financed, such as establishment, set-up or PPSR fees, and any optional cover financed up front (e.g. GAP, lease protection). Add them together."
+        where={asksFinancedCovers(d.provider)
+          ? "One-off fees in the amount financed, such as establishment, set-up or PPSR fees. Add them together. Optional covers go in the next box."
+          : "One-off fees in the amount financed, such as establishment, set-up or PPSR fees, and any optional cover financed up front (e.g. GAP, lease protection). Add them together."}
         tooltip={
           <InfoTooltip
             text={

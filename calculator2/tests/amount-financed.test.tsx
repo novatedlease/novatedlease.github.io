@@ -7,6 +7,7 @@ import { asksAmountFinanced, asksFinancedCovers, buildInputs, emptyDraft, extras
 import { computeFinancialSummary } from "../../calculator/src/components/FinancialReport";
 import { financedAmountExGstFromInputs } from "@engine/effectiveinterest";
 import { financedAmountHint } from "../src/components/InputsPanel";
+import { computeLeaseGuardBounds } from "../src/components/LeaseRateGuard";
 import { checkExtrasFinanced, diagnosePayment } from "../src/guided/checks";
 import { exampleFor } from "../src/guided/providerGuide";
 
@@ -331,18 +332,34 @@ describe("the workings explain a higher cash drive-away price", () => {
 });
 
 describe("what Advanced shows when Guided hands the quote over", () => {
-  test("a real documentation fee, and a financed amount that says what sits above the car", () => {
+  test("a real documentation fee, and the extras in their own box", () => {
     const inputs = buildInputs(completeQuote1())!;
     expect(inputs.leaseDocFee).toBe(550);
-    const hint = financedAmountHint(inputs);
-    expect(hint).toMatch(/\$14,795 above drive-away \+ documentation fee − GST saving/);
-    expect(hint).toMatch(/belongs in the drive-away price/);
+    expect(inputs.financedExtras).toBeCloseTo(14795, 0);
+    expect(inputs.financedAmountForInterestCalcExGst).toBeCloseTo(financedAmountExGstFromInputs(inputs) + inputs.financedExtras!, 2);
+    expect(financedAmountHint(inputs)).not.toMatch(/above drive-away/);
   });
 
-  test("with extras the reader would have bought anyway, the note covers only the rest", () => {
+  test("with extras the reader would have bought anyway, only the rest is an extra", () => {
     const inputs = buildInputs(completeQuote1({ extrasBoughtAnyway: m("1436.05") }))!;
     expect(inputs.driveawayCost).toBeCloseTo(71711.05, 2);
-    expect(financedAmountHint(inputs)).toMatch(/\$13,359 above/);
+    expect(inputs.financedExtras).toBeCloseTo(13359, 0);
+  });
+
+  test("Advanced's headline rate counts the extras, so it matches Guided's", () => {
+    const d = completeQuote1();
+    const inputs = buildInputs(d)!;
+    const withExtras = computeLeaseGuardBounds(inputs).liveRate;
+    const without = computeLeaseGuardBounds({ ...inputs, financedExtras: 0 }).liveRate;
+    expect(withExtras).toBeLessThan(without);
+    expect(financedExGst(d)).toBeCloseTo(financedAmountExGstFromInputs(inputs) + inputs.financedExtras!, 2);
+  });
+
+  test("a reported amount above car + fees + extras still gets the Definition 2 note", () => {
+    const inputs = { ...buildInputs(completeQuote1())!, financedAmountForInterestCalcExGst: 0 };
+    inputs.financedAmountForInterestCalcExGst = financedAmountExGstFromInputs(inputs) + inputs.financedExtras! + 2000;
+    expect(financedAmountHint(inputs)).toMatch(/\$2,000 above drive-away \+ documentation fee \+ extras − GST saving/);
+    expect(financedAmountHint(inputs)).toMatch(/Extras financed with the car/);
   });
 
   test("an ordinary quote keeps the plain hint", () => {
@@ -384,10 +401,10 @@ describe("financed covers on Maxxia, Oly and Autopia quotes", () => {
     expect(b.offsetTotalSpentAtLeaseEnd).toBeCloseTo(a.offsetTotalSpentAtLeaseEnd, 0);
   });
 
-  test("Advanced then shows the real establishment fee and a financed amount above the car", () => {
+  test("Advanced then shows the real establishment fee and the covers as extras", () => {
     const inputs = buildInputs(maxxia({ docFee: m("550"), financedCovers: m("1200") }))!;
     expect(inputs.leaseDocFee).toBe(550);
-    expect(financedAmountHint(inputs)).toMatch(/\$1,200 above drive-away/);
+    expect(inputs.financedExtras).toBeCloseTo(1200, 2);
   });
 
   test("covers on another provider's draft are ignored", () => {

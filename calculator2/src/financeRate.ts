@@ -1,5 +1,5 @@
 import type { Inputs } from "@engine/types";
-import { effectiveAnnualRateFromFortnightlyLease, financedAmountExGstFromInputs } from "@engine/effectiveinterest";
+import { effectiveAnnualRateFromFortnightlyLease, financedForRateExGst } from "@engine/effectiveinterest";
 
 /**
  * The finance payment and GST.
@@ -31,7 +31,7 @@ function rateFor(i: Inputs, perFn: number): number {
   try {
     if (perFn <= 0) return NaN;
     return effectiveAnnualRateFromFortnightlyLease({
-      financedAmountExGst: financedAmountExGstFromInputs(i),
+      financedAmountExGst: financedForRateExGst(i),
       residualValueExGst: i.residualValueExGst,
       leaseYears: Math.max(1, Math.min(5, Math.round(i.leaseDurationYears))),
       deferMonths: Math.max(0, Math.round(i.monthsDeferred)),

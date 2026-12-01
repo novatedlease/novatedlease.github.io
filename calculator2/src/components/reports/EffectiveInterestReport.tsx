@@ -1,6 +1,6 @@
 import React from "react";
 import type { Inputs } from "@engine/types";
-import { effectiveAnnualRateFromFortnightlyLease, financedAmountExGstFromInputs } from "@engine/effectiveinterest";
+import { effectiveAnnualRateFromFortnightlyLease, financedForRateExGst } from "@engine/effectiveinterest";
 import { gstSaved } from "@engine/ato";
 import { InfoTooltip } from "../ui/InfoTooltip";
 import { SubHead, KV, NoteBox } from "../ui/shared";
@@ -28,7 +28,7 @@ export function EffectiveInterestReport({ inputs }: EffectiveInterestReportProps
   try {
     const years = Math.round(inputs.leaseDurationYears);
 
-    const financedStandardExGst = financedAmountExGstFromInputs(inputs);
+    const financedStandardExGst = financedForRateExGst(inputs);
     const residualStandardExGst = inputs.residualValueExGst;
 
     const financedInflatedProxyExGst = Math.max(0, inputs.driveawayCost - gstSaved(inputs)) + inputs.leaseDocFee;
@@ -172,6 +172,7 @@ export function EffectiveInterestReport({ inputs }: EffectiveInterestReportProps
           </NoteBox>
           <div style={{ marginTop: 10 }}>
             <KV label="Financed amount (standard)" value={money(financedStandardExGst)} />
+            {(inputs.financedExtras ?? 0) > 0 && <KV label="… of which extras financed with the car" value={money(inputs.financedExtras ?? 0)} />}
             <KV label="Residual value payable (ex GST)" value={money(residualStandardExGst)} />
             <KV label={gstMult > 1 ? "Fortnightly lease (ex GST)" : "Fortnightly lease"} value={money(leaseFn)} />
             <KV label={`Equivalent monthly lease over ${payableMonths} months`} value={money(monthlyEqDef1)} />
