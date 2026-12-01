@@ -67,6 +67,24 @@ import FullPage from '../../layouts/FullPage.astro';
       return n;
     }
 
+    var PER = { wk: 'a week', fn: 'a fortnight', m: 'a month', yr: 'a year' };
+    function cents(n) { return '$' + n.toLocaleString('en-AU', { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 }); }
+    function figures(q) {
+      var li = function (k, v) { return '<div><dt>' + k + '</dt><dd>' + v + '</dd></div>'; };
+      var timing = q.D ? 'First ' + q.D + (q.D === 1 ? ' month' : ' months') + ' deferred' : 'No months deferred';
+      if (q.D && q.b) timing += '. The payment shown starts after them';
+      if (q.a) timing += '. Paid at the end of each month (in arrears)';
+      var h = '<dl class="ql-fig-list">' +
+        li('Amount financed, without GST', money(q.F) + ' <span class="ql-muted">(' + (q.fp ? 'printed on the quote' : 'worked out from other figures on the quote') + ')</span>') +
+        li('Residual, without GST', money(q.R)) +
+        li('Finance payment, as shown on the quote', cents(q.P) + ' ' + PER[q.q]) +
+        li('Lease length', q.t + ' months') +
+        li('Payment timing', timing) +
+        (q.m ? li('Management fee', cents(q.m) + ' ' + PER[q.mp] + ' <span class="ql-muted">(not part of the rate)</span>') : '') +
+        '</dl>';
+      return h + '<p class="ql-muted ql-fig-foot">The ' + pct(q.r) + ' rate was worked out from these figures. <a href="/costs-and-savings/novated-lease-interest-rates-reddit-quotes/#how-the-numbers-were-made">How →</a></p>';
+    }
+
     function strip(rates, med, lo, hi) {
       var min = 4, max = 16, W = 600, H = 56, pad = 12;
       var x = function (r) { return pad + (Math.max(min, Math.min(max, r)) - min) / (max - min) * (W - 2 * pad); };
@@ -135,18 +153,26 @@ import FullPage from '../../layouts/FullPage.astro';
       };
       h += '<div class="ql-table-wrap"><table class="ql-table"><thead><tr>' +
         th('d', 'Date') + th('p', 'Provider') + '<th>Car</th>' + th('v', 'Car value', 'num') + th('r', 'Rate', 'num') + th('x', 'Interest vs 8%', 'num') + '<th>Post</th></tr></thead><tbody>';
-      rows.forEach(function (q) {
+      rows.forEach(function (q, i) {
         var x = q.x >= 0 ? '+' + money(q.x) : '−' + money(-q.x);
         h += '<tr><td class="nowrap">' + month(q.d) + '</td><td>' + esc(q.p) + '</td><td>' + (q.c ? esc(q.c) : '<span class="ql-muted">Not stated</span>') +
           '</td><td class="num">' + money(q.v) + '</td><td class="num"><strong>' + pct(q.r) + '</strong></td><td class="num">' + x +
-          '</td><td><a href="https://www.reddit.com/r/NovatedLeasingAU/comments/' + esc(q.u) + '" target="_blank" rel="noopener nofollow">Reddit ↗</a></td></tr>';
+          '</td><td><a href="https://www.reddit.com/r/NovatedLeasingAU/comments/' + esc(q.u) + '" target="_blank" rel="noopener nofollow">Post ↗</a> <button type="button" class="ql-fig-btn" aria-expanded="false" aria-controls="ql-fig-' + i + '">Figures</button></td></tr>' +
+          '<tr class="ql-fig" id="ql-fig-' + i + '" hidden><td colspan="7"><div class="ql-fig-in">' + figures(q) + '</div></td></tr>';
       });
       h += '</tbody></table></div>';
+      h += '<p class="ql-note">Some posts or images have since been deleted by the people who posted them. Select <strong>Figures</strong> on any row to see the numbers from the quote that its rate was worked out from.</p>';
       h += '<p class="ql-note"><strong>Interest vs 8%</strong> is how much more interest the quote charges over the whole lease than the same loan at 8% would. A minus sign means it charges less.</p>';
       out.innerHTML = h;
     }
 
     out.addEventListener('click', function (e) {
+      var fb = e.target.closest('button.ql-fig-btn');
+      if (fb) {
+        var row = document.getElementById(fb.getAttribute('aria-controls')), open = fb.getAttribute('aria-expanded') !== 'true';
+        row.hidden = !open; fb.setAttribute('aria-expanded', open); fb.textContent = open ? 'Hide' : 'Figures';
+        return;
+      }
       var b = e.target.closest('button[data-sort]');
       if (!b) return;
       var key = b.getAttribute('data-sort');
@@ -216,6 +242,17 @@ import FullPage from '../../layouts/FullPage.astro';
   .ql-table th button:focus-visible { outline: 2px solid var(--nl-blue); outline-offset: 2px; }
   .ql-table .num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
   .ql-table .nowrap { white-space: nowrap; }
+  .ql-fig-btn { font: inherit; font-size: 0.85em; padding: 2px 8px; margin-left: 4px; border: 1px solid var(--color-border-mid); border-radius: 4px; background: var(--color-surface); color: var(--nl-blue); cursor: pointer; white-space: nowrap; }
+  .ql-fig-btn:hover { border-color: var(--nl-blue); }
+  .ql-fig-btn:focus-visible { outline: 2px solid var(--nl-blue); outline-offset: 2px; }
+  .ql-table td:last-child { white-space: nowrap; }
+  .ql-table tr.ql-fig td { background: var(--color-bg-subtle); white-space: normal; }
+  .ql-fig-in { position: sticky; left: 10px; max-width: min(860px, calc(100vw - 56px)); }
+  .ql-fig-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 8px 20px; margin: 4px 0; }
+  .ql-fig-list dt { font-size: 0.82em; color: var(--color-text-muted); }
+  .ql-fig-list dd { margin: 0; font-weight: 600; }
+  .ql-fig-list dd .ql-muted { font-weight: 400; font-size: 0.9em; }
+  .ql-fig-foot { font-size: 0.85em; margin: 8px 0 2px; }
   .ql-note { font-size: 0.85em; color: var(--color-text-muted); }
   </style>
 </FullPage>
