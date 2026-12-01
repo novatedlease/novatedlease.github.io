@@ -61,7 +61,7 @@ import { quoteAssumptions } from "./quoteAssumptions";
 import { RUNNING_LAYOUT, runLabelText, runningOrder } from "./runningLayout";
 import { MILEAGE_LINE } from "./mileageLine";
 import { ASSUMED_EFFECTIVE_RATE, evElectricityClaimAnnual } from "../assumptions";
-import { GST_NOT_PASSED_ARTICLE, leaseRates } from "../financeRate";
+import { GST_NOT_PASSED_ARTICLE, PAYMENT_TIMING_NOTE, leaseRates } from "../financeRate";
 import { COFFEE_NUDGE_GUIDED_RESULTS_DWELL_MS, noteInputChange } from "../state/engagement";
 import { newQuoteId, safeSaveQuotes, type SavedQuoteV1 } from "../state/savedQuotes";
 import {
@@ -1776,7 +1776,9 @@ function PaymentStep({ d, set, f }: StepPropsF) {
       )}
       {diag?.status === "ok" && diag.rate !== null && (
         <div className="gd-stat">
-          <span className="gd-stat__label">Effective interest rate</span>
+          <span className="gd-stat__label">
+            Effective interest rate <InfoTooltip text={PAYMENT_TIMING_NOTE} />
+          </span>
           <span className="gd-stat__value">
             {(diag.rate * 100).toFixed(2)}%
           </span>

@@ -5,7 +5,7 @@ import { gstSaved } from "@engine/ato";
 import { InfoTooltip } from "../ui/InfoTooltip";
 import { SubHead, KV, NoteBox } from "../ui/shared";
 import { useIsMobile } from "../../hooks/useIsMobile";
-import { GST_NOT_PASSED_ARTICLE, leaseRates, paymentGstMult } from "../../financeRate";
+import { GST_NOT_PASSED_ARTICLE, PAYMENT_TIMING_NOTE, leaseRates, paymentGstMult } from "../../financeRate";
 
 export type EffectiveInterestReportProps = { inputs: Inputs };
 
@@ -176,7 +176,7 @@ export function EffectiveInterestReport({ inputs }: EffectiveInterestReportProps
             <KV label={gstMult > 1 ? "Fortnightly lease (ex GST)" : "Fortnightly lease"} value={money(leaseFn)} />
             <KV label={`Equivalent monthly lease over ${payableMonths} months`} value={money(monthlyEqDef1)} />
             <KV label="Months until first finance payment" value={`${deferMonths} months`} />
-            <KV label="Effective annual rate" value={pct(rateDef1)} bold highlight color="var(--nlc-acc-green)" />
+            <KV label="Effective annual rate" tooltip={<InfoTooltip text={PAYMENT_TIMING_NOTE} />} value={pct(rateDef1)} bold highlight color="var(--nlc-acc-green)" />
           </div>
           {asIfRate != null && (
             <NoteBox color="var(--nlc-acc-brown)">
