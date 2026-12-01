@@ -44,6 +44,7 @@ Choose a provider to see a numbered, redacted quote-page example and a guide to 
 - [SG Fleet quote guide](/start-here/how-to-read-sgfleet-quote/)
 - [Simplygreen quote guide](/start-here/how-to-read-simplygreen-quote/)
 - [Smart Leasing quote guide](/start-here/how-to-read-smartleasing-quote/)
+- [Statewide Novated Leasing quote guide](/start-here/how-to-read-statewide-quote/)
 - [Toyota Fleet Management quote guide](/start-here/how-to-read-toyotafleet-quote/)
 - [Vehicle Solutions quote guide](/start-here/how-to-read-vehiclesolutions-quote/)
 <!-- provider-index:end -->

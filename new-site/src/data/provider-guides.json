@@ -76,7 +76,7 @@
         "defer": "If you see “payable as 34 payments” on a 36-month lease, that's a 2-month deferral (36 − 34).",
         "baseValue": "Look for “FBT Base Value” in the FBT section, which may be on a later page. Don't use “Vehicle on-road cost”.",
         "driveaway": "Use “Vehicle on-road cost (incl. GST)” under “Lease details”, plus “Accessories (incl. GST)” if shown.",
-        "docFee": "Add the MDR membership, establishment fee and PPSR fee shown between the on-road cost and “GST”. Enter the total as printed.",
+        "docFee": "Add the MDR membership, establishment and PPSR fees under “Lease details”, then divide by 1.1: they are printed including GST.",
         "luxAdj": "If you see “Luxury levy” or “Luxury vehicle adjustment”, that's this line.",
         "running": "The package lines are per pay. Choose your pay frequency."
       },
@@ -109,8 +109,8 @@
         {
           "field": "docFee",
           "kind": "trap",
-          "text": "Add the MDR membership, establishment fee and PPSR fee shown between the on-road cost and “GST”. Enter the total as printed.",
-          "more": "On older quotes these are the “Plus …” lines under “Finance breakdown”. They're financed with the car, so leaving them out understates the amount financed and overstates the rate.\n\nTo check: drive-away + this fee − “GST” should equal “Total amount financed”.\n\nIf you'd buy the MDR membership anyway when paying cash, add it to the drive-away price instead. The rate is the same either way; only the cash comparison changes.",
+          "text": "Add the MDR membership, establishment and PPSR fees under “Lease details”, then divide by 1.1: they are printed including GST.",
+          "more": "On older quotes these are the “Plus …” lines under “Finance breakdown”. They're financed with the car, so leaving them out understates the amount financed and overstates the rate.\n\nThe “GST” line takes the GST off these fees as well as the car, which is why you divide by 1.1.\n\nTo check: drive-away + the fees as printed − “GST” should equal “Total amount financed”.\n\nIf you'd buy the MDR membership anyway when paying cash, add it to the drive-away price instead. The rate is the same either way; only the cash comparison changes.",
           "image": "/assets/images/quote-guide/sgfleet/field-docFee.webp"
         },
         {
@@ -1613,6 +1613,82 @@
           "kind": "missing",
           "text": "Can’t find a documentation or establishment fee on your Salary Packaging Australia (S.P.A.) quote? Leave this at $0 unless yours lists one.",
           "image": null
+        }
+      ]
+    },
+    {
+      "id": "statewide",
+      "label": "Statewide Novated Leasing",
+      "seen": "2026-11",
+      "sourceCount": 2,
+      "written": {
+        "driveaway": "Use “Drive Away Price” on the first page. It already includes stamp duty and registration.",
+        "baseValue": "Use “FBT/Capital Value for quoting purposes” on the first page.",
+        "term": "Use “Lease Term” on the first page.",
+        "defer": "“34 monthly lease payments” on a 36-month lease means 2 months deferred (36 − 34).",
+        "docFee": "Use “Our Application Fee” in note 3 on the Details page. It's printed excluding GST.",
+        "residual": "Use “Residual Value” on the first page and choose Including GST, as printed beside it.",
+        "payment": "Use “Lease Payment” in the “fortnightly without GST” column on the Details page. Don't use the monthly payment.",
+        "running": "Use the lines after “Lease Payment” in the “fortnightly without GST” column. Choose Excluding GST, per fortnight.",
+        "fees": "Use “Statewide Administration Fee” in the “fortnightly without GST” column."
+      },
+      "traps": [
+        "payment"
+      ],
+      "pointers": [
+        {
+          "field": "baseValue",
+          "kind": "locate",
+          "text": "Use “FBT/Capital Value for quoting purposes” on the first page.",
+          "more": "The Queensland Government summary table calls the same figure “FBT Base Value”.",
+          "image": "/assets/images/quote-guide/statewide/field-baseValue.webp"
+        },
+        {
+          "field": "driveaway",
+          "kind": "locate",
+          "text": "Use “Drive Away Price” on the first page. It already includes stamp duty and registration.",
+          "image": "/assets/images/quote-guide/statewide/field-driveaway.webp"
+        },
+        {
+          "field": "defer",
+          "kind": "locate",
+          "text": "“34 monthly lease payments” on a 36-month lease means 2 months deferred (36 − 34).",
+          "more": "Note 11 on the Details page says the monthly payment is on a two month deferred structure.",
+          "image": "/assets/images/quote-guide/statewide/field-defer.webp"
+        },
+        {
+          "field": "docFee",
+          "kind": "locate",
+          "text": "Use “Our Application Fee” in note 3 on the Details page. It's printed excluding GST.",
+          "more": "Stamp duty and registration in the same note are already in the drive-away price. If a Financiers Fee, Gap Insurance or Loan Protection there isn't $0, it's financed too: add it, divided by 1.1 if it includes GST.",
+          "image": "/assets/images/quote-guide/statewide/field-docFee.webp"
+        },
+        {
+          "field": "residual",
+          "kind": "locate",
+          "text": "Use “Residual Value” on the first page and choose Including GST, as printed beside it.",
+          "image": "/assets/images/quote-guide/statewide/field-residual.webp"
+        },
+        {
+          "field": "payment",
+          "kind": "trap",
+          "text": "Use “Lease Payment” in the “fortnightly without GST” column on the Details page. Don't use the monthly payment.",
+          "more": "The monthly payment is made 34 times on a 36-month lease. The fortnightly figure spreads the same total over the whole lease, which is how the calculator reads every payment. The first page's “Lease payment” box shows the same fortnightly figure.\n\nThe column is headed “without GST”, so choose Excluding GST.",
+          "image": "/assets/images/quote-guide/statewide/field-payment.webp"
+        },
+        {
+          "field": "running",
+          "kind": "locate",
+          "text": "Use the lines after “Lease Payment” in the “fortnightly without GST” column. Choose Excluding GST, per fortnight.",
+          "more": "“Electricity allowance” is the charging budget. “Other Running Costs” (car wash, battery) is a buffer with no box of its own: add it to servicing if you count it as a real cost. Any unused amount is paid back to you through your pay, taxed as normal.",
+          "image": "/assets/images/quote-guide/statewide/field-running.webp"
+        },
+        {
+          "field": "fees",
+          "kind": "locate",
+          "text": "Use “Statewide Administration Fee” in the “fortnightly without GST” column.",
+          "more": "Queensland Government staff also pay a fortnightly salary packaging fee to RemServ or Smartsalary. Statewide's figures leave it out: add it if you know it.",
+          "image": "/assets/images/quote-guide/statewide/field-fees.webp"
         }
       ]
     },

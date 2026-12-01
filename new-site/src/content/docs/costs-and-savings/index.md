@@ -23,6 +23,9 @@ This section explains the financial mechanics behind novated leases in enough de
 - **[Real-life example: $21,320 "savings" → $5,591 net loss](/costs-and-savings/false-saving-example/)**
   A worked example using an actual quote, showing how a headline saving of $21,320 becomes a net loss of $5,591 once the full cost comparison is done correctly. The most concrete illustration of why "tax saved" is not "net saving".
 
+- **[Real-life example: $81k Tesla lease vs keeping my $25k Mazda](/costs-and-savings/ev-nl-vs-keeping-petrol-car/)**
+  Leasing an $81k Tesla through an FBT-exempt novated lease turned out roughly cost-neutral to keeping a $25k Mazda over five years. A worked example of comparing a lease against the car you already own.
+
 - **[Real-life example: how a calculator check cut a Smartleasing lease by $22,000](/costs-and-savings/real-example-smartleasing-22000-cheaper/)**
   One reader's first Smartleasing quote financed about $14,700 more than the car needed. Four quotes later, the same car cost $22,265 less over five years. Shows how to tell accessories and add-ons from the interest rate, and how much of the saving was real.
 
@@ -31,6 +34,12 @@ This section explains the financial mechanics behind novated leases in enough de
 
 - **[Why novated lease interest rates look high — yet may still work](/costs-and-savings/why-nl-interest-looks-high/)**
   Novated lease effective interest rates often appear higher than car loan rates. This article explains why direct comparison is misleading, what the rate actually represents, and how to think about whether the rate is reasonable for your situation.
+
+- **[Why interest rates are higher on short leases and cheaper cars](/costs-and-savings/effective-interest-rate-short-leases-cheaper-cars/)**
+  Financiers often charge brokerage as a fixed dollar amount, so it weighs more on a small loan or a short term. That pushes the effective interest rate up on short leases and cheaper cars.
+
+- **[GST not passed on: a 7.9% lease that costs you like 11%](/costs-and-savings/gst-not-passed-on-inflates-eir/)**
+  When your employer doesn't pass on the GST saving, you pay GST on top of every finance payment. The lender's rate stays the same, but you pay as much as someone on a much dearer lease. A real Smart Leasing example, step by step.
 
 - **[FBT, RFBA, and adjusted taxable income — explained clearly](/costs-and-savings/fbt-rfba-ati-explained/)**
   FBT is paid by the employer, not you — but it has downstream effects on adjusted taxable income (ATI) via RFBA. This matters for HECS/HELP repayments, childcare subsidy, Division 293 tax, and other means-tested assessments. EV and ICE leases behave very differently here.

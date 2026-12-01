@@ -61,6 +61,7 @@ import { quoteAssumptions } from "./quoteAssumptions";
 import { RUNNING_LAYOUT, runLabelText, runningOrder } from "./runningLayout";
 import { MILEAGE_LINE } from "./mileageLine";
 import { ASSUMED_EFFECTIVE_RATE, evElectricityClaimAnnual } from "../assumptions";
+import { GST_NOT_PASSED_ARTICLE, leaseRates } from "../financeRate";
 import { COFFEE_NUDGE_GUIDED_RESULTS_DWELL_MS, noteInputChange } from "../state/engagement";
 import { newQuoteId, safeSaveQuotes, type SavedQuoteV1 } from "../state/savedQuotes";
 import {
@@ -1864,7 +1865,7 @@ function ProviderSelect({ d, setProvider }: { d: GuidedDraft; setProvider: (prov
     />
     <p className="gd-provider-beta">
       <span className="gd-provider-beta__tag">Beta</span>
-      Provider guidance for 29 companies.
+      Provider guidance for 30 companies.
       <InfoTooltip text={<>
         <p>We manually checked each provider template and its figures. Your quote may vary, especially in its GST treatment, and give a different result.</p>
         <p>Feedback is welcome by <a href="mailto:contact@novatedlease.guide">email</a>, on <a href="https://www.reddit.com/r/NovatedLeasingAU/" target="_blank" rel="noreferrer">r/NovatedLeasingAU</a>, or in the <a href="https://www.facebook.com/groups/602788952082399" target="_blank" rel="noreferrer">Novated Lease Q&amp;A Australia Facebook group</a>.</p>
@@ -2458,7 +2459,10 @@ function RunningStep({ d, set, f }: StepPropsF) {
           </li>
           <li>
             <strong>Roadside, incidentals, car wash</strong> and similar: add
-            them to Servicing.
+            them to Servicing. Some quotes set aside a generous amount here as a
+            buffer. It's up to you whether to count it as a real cost. Any of it
+            you don't use is trued up and paid back to you through your pay,
+            taxed as normal.
           </li>
           <li>
             <strong>Optional cover</strong> (e.g. LeaseGuard, lease protection,
@@ -3000,6 +3004,7 @@ function ReviewStep({
     (s) => s !== "intro" && s !== "review" && missingForStep(s, d).length > 0,
   );
   const diag = paymentDiagnosisFor(d);
+  const asIfRate = inputs ? leaseRates(inputs).asIfPassedOn : null;
   const fbt = fbtCategoryOf(d);
   const flagged = visibleFindings(d, f)
     .filter((x) => x.level === "error" || x.level === "warn")
@@ -3149,7 +3154,9 @@ function ReviewStep({
           ],
           [
             "Effective interest rate",
-            diag?.rate != null ? `${(diag.rate * 100).toFixed(2)}%` : "Needs the payment and lease answers",
+            diag?.rate != null
+              ? `${(diag.rate * 100).toFixed(2)}%${asIfRate != null ? ` (GST not passed on: you pay what a ${(asIfRate * 100).toFixed(2)}% lease costs elsewhere)` : ""}`
+              : "Needs the payment and lease answers",
             "payment",
           ],
           incomeRow,
@@ -3689,6 +3696,7 @@ function ResultHeadline({
   const perFn = takeHomeReductionPerFn(inputs);
   const unit = PERIOD_UNIT[payPeriod ?? "perFn"];
   const perPay = perFn === null ? null : (perFn * 26) / PERIODS_PER_YEAR[payPeriod ?? "perFn"];
+  const asIfRate = leaseRates(inputs).asIfPassedOn;
   const lostSuper = superShortfallOverLease(inputs);
   // What super would be lost if the employer does use the after-lease salary.
   const lostSuperIfAfter = superUnsure ? superShortfallOverLease({ ...inputs, superFromPreNlIncome: "No" }) : 0;
@@ -3731,6 +3739,25 @@ function ResultHeadline({
                 </li>
               </ul>
             </Tip>
+          )}
+        </p>
+      )}
+      {/* A byline, not a headline: the rate is context for the saving, not the answer. */}
+      {ratePct !== null && Number.isFinite(ratePct) && (
+        <p className="gd-headline__rate">
+          {approx ? "Assumed effective interest rate" : "Effective interest rate"}: {ratePct.toFixed(1)}%
+          {!approx && asIfRate !== null && (
+            <>
+              {" "}· GST not passed on: you pay what a {(asIfRate * 100).toFixed(1)}% lease costs elsewhere{" "}
+              <Tip width={360}>
+                {ratePct.toFixed(1)}% is the rate the lender charges. Your employer doesn’t pass on the GST
+                saving, so you also pay the GST on each finance payment. Someone whose employer does pass
+                it on would pay as much as you only on a {(asIfRate * 100).toFixed(1)}% lease for the same car.{" "}
+                <a href={GST_NOT_PASSED_ARTICLE} target="_blank" rel="noreferrer">
+                  Read more
+                </a>
+              </Tip>
+            </>
           )}
         </p>
       )}
@@ -3784,7 +3811,7 @@ function ResultHeadline({
         </p>
       )}
       <p className="gd-headline__caveat">
-        Not counted: HECS, childcare subsidy, Medicare levy surcharge and Division 293.{" "}
+        Not counted yet: HECS, childcare subsidy, Medicare levy surcharge and Division 293.{" "}
         <button type="button" className="gd-linkbtn" onClick={onOpenAdvanced}>
           See the full workings
         </button>
