@@ -131,9 +131,8 @@ From the images posted to the subreddit to the quotes in the tables:
 - **Source.** 1,332 readings of quote images posted on r/NovatedLeasingAU, as posts or in comments, from 1 July 2025 to 30 November 2026 (1,178 posts and comments). Each image was read by Claude Sonnet and, where the layout allowed, by Apple's on-device text recognition. 906 distinct quotes came out; 882 had a usable rate.
 - **Verified.** A quote is used only when a second, independent reading agrees with the first: the text recognition gave the same figures (356 quotes), the calculated rate matched the rate printed on the quote (101), or a second Claude read gave the same term, residual and payment, or the pages were paired and checked by hand (352). 31 quotes with only one reading are left out, and so are 14 whose calculated rate is more than 2 points from the quote's own printed rate, because a field was probably misread. Of the quotes in the tables that print a rate, 239 of 299 agree with it within 0.15 points.
 - **Amount financed and payment timing.** Where a quote prints the amount financed and it fits the residual, that figure is used. Otherwise it is worked out the way the calculator does: the residual divided by the ATO residual percentage for the term, plus the documentation fee. Payments are taken as made at the start of each month, with the first one two months after the lease starts (the calculator's default), unless the quote says otherwise, for example with a payment count ("payable as 58 payments") or "in arrears". Rules for particular providers are in the [provider notes](#provider-notes).
-- **Car value.** The car-value tables use the FBT base value, printed on 710 quotes and worked out from the quote's own price lines on another 42 (these are estimates). The 57 quotes with neither are left out of the car-value tables and the grid, but counted everywhere else.
+- **Car value.** The car-value tables use the FBT base value, printed on 710 quotes and worked out from the quote's own price lines on another 42. The 57 quotes with neither are left out of the car-value tables and the grid, but counted everywhere else.
 - **Benchmarks.** 7% and 8% bracket the likely funding cost; see [Why 7% and 8% are used as the benchmark](#why-7-and-8-are-used-as-the-benchmark).
-- **Who posts.** People post quotes they're unsure about, so these figures describe questioned quotes rather than the whole market. This is a form of selection bias: quotes that looked too expensive are more likely to be posted than quotes people were happy with, so the rates here may run higher than the typical lease. Posts are also more common for some providers than others, so provider counts reflect who gets posted, not market share.
 
 <details class="rate-tech"><summary>Technical details</summary>
 
@@ -143,6 +142,15 @@ From the images posted to the subreddit to the quotes in the tables:
 - **Payments in arrears.** 26 quotes that state "in arrears" (ORIX, MillarX, Toyota Fleet and others) are calculated that way, as are 23 SG Fleet quotes where it is inferred (see the [SG Fleet note](#note-sgfleet)). The calculator itself assumes payments in advance.
 
 </details>
+
+## Limitations
+
+- **Who posts.** People post quotes they're unsure about, so these figures describe questioned quotes rather than the whole market. This is a form of selection bias: quotes that looked too expensive are more likely to be posted than quotes people were happy with, so the rates here may run higher than the typical lease. Posts are also more common for some providers than others, so provider counts reflect who gets posted, not market share.
+- **Quotes, not contracts.** A posted quote is often an opening offer. Some posters later negotiated a lower rate or changed provider, and the final contract isn't in the data.
+- **What the posted pages don't show.** Where the amount financed is worked out from the residual, anything else financed on a page that wasn't posted (an insurance or protection product, say) is missed, and that quote's rate reads higher than it is. Where the quote does show such items, they're counted; see the [provider notes](#provider-notes).
+- **Assumptions where a quote is silent.** When a quote doesn't state its deferral, two months is assumed; a few providers' payment timing or documentation fee is assumed or inferred too (see the provider notes). Each of these usually moves a rate by a few tenths of a point.
+- **Reading errors.** A quote is used only when two independent readings agree, which catches most misreadings but can't rule them out. Of the quotes in the tables that print their own rate, 60 of 299 differ from it by more than 0.15 points, typically by about 1.0 point and mostly upward (48 above the printed rate, 12 below). 16 of these are SPA and Alliance quotes, which print a base rate before their disclosed commission; the rest may be misreadings, or rates the provider works out differently.
+- **Car values.** 42 of the car values are worked out from the quote's own price lines rather than printed, so they're estimates.
 
 ## Provider notes
 
