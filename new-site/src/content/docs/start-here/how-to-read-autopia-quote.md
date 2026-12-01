@@ -42,6 +42,12 @@ This numbered example shows an Autopia quote layout we reviewed. Match each mark
 | 10 | management fee | Lease management fees (add administration cost and reporting services if not $0) |
 <!-- provider-table:end -->
 
+**Additional products.** If your quote lists “additional products” (small damage repair membership, lease
+protection insurance, total loss benefit insurance), add up their prices and enter the total in Guided's
+“Optional covers financed up front” box. The prices cover the whole lease, and nothing is paid upfront or
+budgeted for them, so they're repaid through the finance payment. Leave them out and the interest rate looks
+several points higher than it is.
+
 The final **FBT base value** isn't printed on this sample. Its "base price" is the vehicle price
 **excluding GST**, so use the marked breakdown to work out the GST-inclusive value before
 registration and stamp duty. On another layout, confirm the lessor's FBT base value if the

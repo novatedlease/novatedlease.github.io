@@ -351,17 +351,26 @@ describe("what Advanced shows when Guided hands the quote over", () => {
   });
 });
 
-describe("financed covers on Maxxia and Oly quotes", () => {
+describe("financed covers on Maxxia, Oly and Autopia quotes", () => {
   const blank = { text: "", none: false, estimated: false };
   const maxxia = (over: Partial<GuidedDraft> = {}) =>
     completeQuote1({ provider: "maxxia", smartMillarx: false, paymentCorrected: false, amountFinanced: blank, insuranceFinanced: "No", ...over });
   const visited = ["intro", "car", "compare", "price", "lease", "payment", "running", "you", "review"];
 
-  test("only Maxxia and Oly ask for them", () => {
+  test("only Maxxia, Oly and Autopia ask for them", () => {
     expect(asksFinancedCovers("maxxia")).toBe(true);
     expect(asksFinancedCovers("oly")).toBe(true);
+    expect(asksFinancedCovers("autopia")).toBe(true);
     expect(asksFinancedCovers("smartleasing")).toBe(false);
     expect(asksFinancedCovers("sgfleet")).toBe(false);
+  });
+
+  test("Autopia (1pbc0el figures): the additional products are added to the amount financed", () => {
+    const autopia = (covers: string) => completeQuote1({ provider: "autopia", smartMillarx: false, paymentCorrected: false, amountFinanced: blank, insuranceFinanced: null,
+      baseValue: m("73333.99"), driveaway: m("75434"), docFee: m("660"), financedCovers: m(covers) });
+    const without = financedExGst(autopia(""))!;
+    const withCovers = financedExGst(autopia("4671.23"))!;
+    expect(withCovers - without).toBeCloseTo(4671.23, 2);
   });
 
   test("the result is the same as the old way of adding the covers into the fee box", () => {
@@ -386,8 +395,8 @@ describe("financed covers on Maxxia and Oly quotes", () => {
     expect(financedAmountHint(inputs)).not.toMatch(/above drive-away/);
   });
 
-  test("the question shows on Maxxia and Oly lease screens, not on others", () => {
-    for (const [provider, shown] of [["maxxia", true], ["oly", true], ["smartleasing", false], ["sgfleet", false]] as const) {
+  test("the question shows on Maxxia, Oly and Autopia lease screens, not on others", () => {
+    for (const [provider, shown] of [["maxxia", true], ["oly", true], ["autopia", true], ["smartleasing", false], ["sgfleet", false]] as const) {
       window.localStorage.setItem(KEY, JSON.stringify({ draft: maxxia({ provider }), step: "lease", visited }));
       render(<App />);
       const label = screen.queryAllByText(/Optional covers financed up front \(if any\)/);

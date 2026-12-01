@@ -323,6 +323,7 @@
         "driveaway": "Use “total onroad cost” in vehicle details for the drive-away price.",
         "baseValue": "“Base price” excludes GST. On this layout, use “total onroad cost” minus registration and stamp duty for the FBT base value.",
         "docFee": "If you see “autopia setup fee”, enter it as the documentation fee.",
+        "financedCovers": "Add up the prices under “additional products” (small damage repair, lease protection and so on). Leave blank if that list is empty.",
         "luxAdj": "Use “luxury non-deductible” in the ANNUAL column. Choose Per year and enter it as printed."
       },
       "traps": [

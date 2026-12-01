@@ -446,9 +446,12 @@ export function financedExtrasAmount(d: GuidedDraft): number {
   return Math.max(0, printed - carAndFees);
 }
 
-/** Providers whose quotes itemise optional covers financed with the car. */
+/**
+ * Providers whose quotes itemise optional covers financed with the car. Autopia's "additional products"
+ * are paid through the finance line: nothing upfront, no rental or budget line for them (rate study, 2026-12-01).
+ */
 export function asksFinancedCovers(provider: GuidedDraft["provider"]): boolean {
-  return provider === "maxxia" || provider === "oly";
+  return provider === "maxxia" || provider === "oly" || provider === "autopia";
 }
 
 /** Optional covers financed up front. Lease-side only: a cash buyer wouldn't buy them. */

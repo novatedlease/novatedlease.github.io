@@ -570,6 +570,11 @@ export const GUIDES: ProviderGuide[] = [
         text: "If you see “autopia setup fee”, enter it as the documentation fee.",
       },
       {
+        field: "financedCovers",
+        text: "Add up the prices under “additional products” (small damage repair, lease protection and so on). Leave blank if that list is empty.",
+        more: "Their prices cover the whole lease. Nothing is paid upfront and there's no budget line for them, so they're repaid through the finance payment.",
+      },
+      {
         field: "luxAdj",
         text: "Use “luxury non-deductible” in the ANNUAL column. Choose Per year and enter it as printed.",
       },
