@@ -4,6 +4,7 @@ import {
 } from "@engine/effectiveinterest";
 import { moneyValue, type GuidedDraft, type Period } from "./draft";
 import { DRIVEAWAY_TRAP_LABELS, providerLabel, type ProviderId } from "./providerGuide";
+import { HIGH_RATE_WARN } from "../assumptions";
 
 export type Level = "error" | "warn" | "info" | "ok";
 export type Finding = {
@@ -414,7 +415,7 @@ export function diagnosePayment(
         level: "warn",
         message: `This implies an effective interest rate of ${pct(rate)}, which is lower than we'd expect. The lowest we have seen on a real novated lease is about 6%. Check the residual, the term and that the payment is the full finance portion.`,
       });
-    } else if (rate > 0.1) {
+    } else if (rate > HIGH_RATE_WARN) {
       findings.push({
         code: "rate_high",
         level: "info",

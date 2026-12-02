@@ -28,9 +28,9 @@ describe("computeTotalSaving matches v1 SummaryView.tsx's totalSaving formula", 
     const summary = computeFinancialSummary({ inputs });
     const { cashflowSaving, interestSaving, totalSaving } = computeTotalSaving({ summary, horizon: "at5" });
 
-    expect(cashflowSaving).toBeCloseTo(11972, -2);
-    expect(interestSaving).toBeCloseTo(16506, -2);
-    expect(totalSaving).toBeCloseTo(28478, -2);
+    expect(cashflowSaving).toBeCloseTo(11251, -2);
+    expect(interestSaving).toBeCloseTo(16383, -2);
+    expect(totalSaving).toBeCloseTo(27634, -2);
     expect(totalSaving).toBeCloseTo(cashflowSaving + interestSaving, 6);
   });
 

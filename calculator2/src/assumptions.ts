@@ -9,10 +9,18 @@ import { ATO_EV_HOME_CHARGING_RATE_PER_KM } from "@engine/charging";
 /**
  * Market-typical effective interest rate used to derive a plausible fortnightly
  * lease payment when the user doesn't have a real quote. Documented in the
- * calculator's own FAQ as a common market range (8-12% p.a.); 9.5% is the
- * midpoint. Advanced mode lets the user override this via the real payment.
+ * calculator's own FAQ as a common market range (8-12% p.a.); 10% is the
+ * midpoint, and close to the median of real quotes posted on Reddit in late
+ * 2026 (rate study, 2026-12-02: 9.8% overall, 10.0% in 2026 Q4). Was 9.5%
+ * until 2026-12-02. Advanced mode lets the user override this via the real payment.
  */
-export const ASSUMED_EFFECTIVE_RATE = 0.095;
+export const ASSUMED_EFFECTIVE_RATE = 0.1;
+
+/**
+ * Rates above this get the "on the high side / is a BYO lease available?" note. Compared at the
+ * displayed precision (10.00%), so a payment worked out from the 10% default never trips it by rounding.
+ */
+export const HIGH_RATE_WARN = 0.10005;
 
 /**
  * Single source of truth for the EV electricity claim and Non-EV fuel default
@@ -329,7 +337,7 @@ export function deriveInputsFromSimpleAnswers(answers: SimpleModeAnswers): Simpl
         (rate !== ASSUMED_EFFECTIVE_RATE
           ? `You set the effective interest rate to ${pctLabel(rate)}% with the slider. Our default is ${pctLabel(ASSUMED_EFFECTIVE_RATE)}%. `
           : "") +
-        `Since you don't have a real quote yet, we have assumed a mid-market effective interest rate of ${(ASSUMED_EFFECTIVE_RATE * 100).toFixed(1)}% p.a. for this simulation — the midpoint of the roughly 8-12% p.a. range that's typical in the current novated lease market. Real quotes can differ meaningfully from this; get an actual quote and enter it (choose 'I have a quote' in Guided mode) to see your true effective rate.`,
+        `Since you don't have a real quote yet, we have assumed an effective interest rate of ${pctLabel(ASSUMED_EFFECTIVE_RATE)}% p.a. for this simulation: the middle of the roughly 8-12% p.a. range that's typical in the current novated lease market, and close to what real quotes were charging in late 2026. Real quotes can differ meaningfully from this; get an actual quote and enter it (choose 'I have a quote' in Guided mode) to see your true effective rate.`,
     },
     {
       field: "monthsDeferred",

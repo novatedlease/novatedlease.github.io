@@ -11,6 +11,7 @@ import { LeaseAdjustModal } from "./LeaseAdjustModal";
 import { GST_NOT_PASSED_ARTICLE, PAYMENT_TIMING_NOTE, gstNotPassedOn, leaseRates, paymentGstMult } from "../financeRate";
 import { trackEvent, trackOncePerSession } from "../utils/analytics";
 import { noteInputChange } from "../state/engagement";
+import { HIGH_RATE_WARN } from "../assumptions";
 
 function formatMoney(x: number): string {
   return `$ ${x.toLocaleString("en-AU", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
@@ -390,7 +391,7 @@ export function LeaseRateGuard(props: {
           </div>
         )}
 
-        {!editingPayment && Number.isFinite(liveRate) && liveRate > 0.1 && (
+        {!editingPayment && Number.isFinite(liveRate) && liveRate > HIGH_RATE_WARN && (
           <div style={{ marginTop: 6, color: "var(--nlc-warn)", fontWeight: 600 }}>
             High rate — it may be worth checking whether your employer supports a{" "}
             <a href="/tools/byo-employer-check/" target="_blank" rel="noopener">

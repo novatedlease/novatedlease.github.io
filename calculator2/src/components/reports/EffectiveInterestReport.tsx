@@ -6,6 +6,7 @@ import { InfoTooltip } from "../ui/InfoTooltip";
 import { SubHead, KV, NoteBox } from "../ui/shared";
 import { useIsMobile } from "../../hooks/useIsMobile";
 import { GST_NOT_PASSED_ARTICLE, PAYMENT_TIMING_NOTE, leaseRates, paymentGstMult } from "../../financeRate";
+import { HIGH_RATE_WARN } from "../../assumptions";
 
 export type EffectiveInterestReportProps = { inputs: Inputs };
 
@@ -254,7 +255,7 @@ export function EffectiveInterestReport({ inputs }: EffectiveInterestReportProps
           })}
         </div>
 
-        {Number.isFinite(rateDef1) && rateDef1 > 0.1 && (
+        {Number.isFinite(rateDef1) && rateDef1 > HIGH_RATE_WARN && (
           <div style={{ marginBottom: 12, padding: "9px 12px", borderRadius: 10, border: "1px solid rgba(217,119,6,0.35)", background: "rgba(217,119,6,0.06)", fontSize: 12, lineHeight: 1.45, color: "var(--nlc-text)" }}>
             <div style={{ fontWeight: 800, marginBottom: 3, color: "var(--nlc-acc-brown)" }}>High rate — is a BYO lease available?</div>
             <div>
