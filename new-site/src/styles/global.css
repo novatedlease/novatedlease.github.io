@@ -818,6 +818,9 @@ button {
   padding: 10px 14px;
   text-align: left;
 }
+/* Markdown column alignment (|---:| / |:---:|) applies to headers too, so numeric headers sit over their numbers */
+.article-content table th[align="right"] { text-align: right; }
+.article-content table th[align="center"] { text-align: center; }
 
 .article-content table td {
   padding: 9px 14px;
