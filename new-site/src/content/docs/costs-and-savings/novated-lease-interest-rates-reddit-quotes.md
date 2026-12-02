@@ -37,15 +37,13 @@ In [another article](/costs-and-savings/effective-interest-rate-short-leases-che
 
 So what do the quotes say?
 
-| Term | Quotes | Median | Middle half | Excess vs 7% | Excess vs 8% | Above 8% |
-|---|---:|---:|---:|---:|---:|---:|
-| 12 months | 29 | 10.6% | 9.0–13.7% | $1,315 | $777 | 83% |
-| 24 months | 61 | 9.6% | 8.3–13.2% | $2,348 | $1,363 | 82% |
-| 36 months | 186 | 10.2% | 8.5–12.2% | $3,755 | $2,789 | 83% |
-| 48 months | 85 | 9.5% | 8.3–10.6% | $4,442 | $2,698 | 85% |
-| 60 months | 486 | 9.7% | 8.5–11.4% | $5,219 | $3,289 | 84% |
-
-"Excess" is the median extra paid over the whole lease compared with the same lease financed at 7% or 8%; a negative figure means the median quote is cheaper than that benchmark. The dollars grow with term even where the rate doesn't, because interest runs for longer.
+| Term | Quotes | Median | Middle half | Above 8% |
+|---|---:|---:|---:|---:|
+| 12 months | 29 | 10.6% | 9.0–13.7% | 83% |
+| 24 months | 61 | 9.6% | 8.3–13.2% | 82% |
+| 36 months | 186 | 10.2% | 8.5–12.2% | 83% |
+| 48 months | 85 | 9.5% | 8.3–10.6% | 85% |
+| 60 months | 486 | 9.7% | 8.5–11.4% | 84% |
 
 The median on its own isn't convincing. It moves around within about a point between 12 and 60 months, with no steady climb towards the short end. The dearer end of each term tells a different story: a quarter of 12- and 24-month quotes come in above about 13%, against about 11.4% for 60-month leases.
 
@@ -63,25 +61,25 @@ That fits the idea in the other article. Some providers seem to price to a perce
 
 Car value is the FBT base value. Cheaper cars pay a slightly higher rate; dearer cars pay more dollars. Comparing quotes from the same provider, halving the car's value added about 0.9 points to the rate on average. The effect was strongest in the Easi, Paywise and Autopia quotes, and the SG Fleet quotes showed little. To see the quotes for a car and lease term like yours, use the [quote lookup](/tools/quote-lookup/).
 
-| Car value | Quotes | Median | Middle half | Excess vs 7% | Excess vs 8% | Above 8% |
-|---|---:|---:|---:|---:|---:|---:|
-| Under $45k | 166 | 10.2% | 8.8–12.9% | $2,894 | $2,104 | 86% |
-| $45k–60k | 246 | 10.0% | 8.6–11.9% | $4,477 | $2,899 | 86% |
-| $60k–75k | 236 | 9.7% | 8.3–11.4% | $5,277 | $3,196 | 82% |
-| $75k and over | 133 | 9.4% | 8.3–10.7% | $5,930 | $3,711 | 82% |
+| Car value | Quotes | Median | Middle half | Above 8% |
+|---|---:|---:|---:|---:|
+| Under $45k | 166 | 10.2% | 8.8–12.9% | 86% |
+| $45k–60k | 246 | 10.0% | 8.6–11.9% | 86% |
+| $60k–75k | 236 | 9.7% | 8.3–11.4% | 82% |
+| $75k and over | 133 | 9.4% | 8.3–10.7% | 82% |
 
 ## By quarter posted
 
-The median rose from about 9% in mid-2025 to about 10% by late 2026. Part of that may reflect financiers' own funding costs, which a fixed 7% or 8% benchmark doesn't follow, so read the later quarters' excess with that in mind. The earliest quarter also has the fewest quotes.
+The median rose from about 9% in mid-2025 to about 10% by late 2026. Part of that may reflect financiers' own funding costs, which a fixed 7% or 8% benchmark doesn't follow, so read the later quarters' rates with that in mind. The earliest quarter also has the fewest quotes.
 
-| Quarter | Quotes | Median | Middle half | Excess vs 7% | Excess vs 8% | Above 8% |
-|---|---:|---:|---:|---:|---:|---:|
-| 2025 Q3 | 60 | 9.0% | 7.3–10.9% | $2,905 | $1,516 | 62% |
-| 2025 Q4 | 105 | 9.6% | 8.3–11.4% | $4,302 | $2,498 | 81% |
-| 2026 Q1 | 130 | 9.6% | 8.3–11.7% | $3,552 | $2,146 | 80% |
-| 2026 Q2 | 155 | 9.9% | 8.9–11.5% | $5,116 | $3,436 | 92% |
-| 2026 Q3 | 201 | 9.8% | 8.3–11.7% | $4,531 | $2,882 | 79% |
-| 2026 Q4 | 196 | 10.1% | 8.8–12.0% | $4,815 | $3,126 | 91% |
+| Quarter | Quotes | Median | Middle half | Above 8% |
+|---|---:|---:|---:|---:|
+| 2025 Q3 | 60 | 9.0% | 7.3–10.9% | 62% |
+| 2025 Q4 | 105 | 9.6% | 8.3–11.4% | 81% |
+| 2026 Q1 | 130 | 9.6% | 8.3–11.7% | 80% |
+| 2026 Q2 | 155 | 9.9% | 8.9–11.5% | 92% |
+| 2026 Q3 | 201 | 9.8% | 8.3–11.7% | 79% |
+| 2026 Q4 | 196 | 10.1% | 8.8–12.0% | 91% |
 
 ## What disclosed commissions say about the financier's rate
 
@@ -102,17 +100,17 @@ On these quotes the financier's own rate is 7.3–8.6% (median 7.8%), not 7%. Th
 
 ## Why 7% and 8% are used as the benchmark
 
-The "excess vs 7%" and "excess vs 8%" columns are a rough stand-in for how much margin is built into a lease. They only mean something if the financier's own cost of money really sits around 7 to 8%, so here is the evidence for that.
+The headline's extra cost over 7% and over 8% is a rough stand-in for how much margin is built into a lease. They only mean something if the financier's own cost of money really sits around 7 to 8%, so here is the evidence for that.
 
 - **The cheapest quotes sit at about 7.2 to 7.8%.** Commonwealth Bank (median 7.2%), Toyota Fleet (7.6%), Driva (7.7%) and ORIX (7.8%) are the lowest-priced providers in the tables, and the lower end of ORIX's quotes reaches 6.9%. Only about 1 in 38 verified quotes is priced below 7%, and about 1 in 6 below 8%. A provider selling a lease with any margin at all is unlikely to be pricing far below its own cost of funds, so the true base rate is probably no higher than this region, and may be lower.
 - **Disclosed Queensland quotes show the financier's rate directly.** In the seven quotes [above](#what-disclosed-commissions-say-about-the-financiers-rate), the printed base rate runs from 7.29% to 8.61% (median 7.80%).
-- **What that implies.** About half the gap above 7% is the financier's own cost of money, so "excess vs 7%" overstates what the provider adds, and "excess vs 8%" is closer to the commission and fees layered on top. For any one quote the truth probably sits between the two, which is why both columns are shown.
+- **What that implies.** About half the gap above 7% is the financier's own cost of money, so the extra cost over 7% overstates what the provider adds, and the extra cost over 8% is closer to the commission and fees layered on top. For any one quote the truth probably sits between the two, which is why both are given.
 
 Caveats:
 
 - The Queensland sample is only seven quotes.
 - The printed base rate may already include a financier margin, so it is an upper bound on the true cost of funds, which is another reason the base rate could be below 8%.
-- The excess is a gross figure that may be shared between the provider and the financier. Management fees, insurance commissions and add-on mark-ups come on top and are not captured by it.
+- That extra cost is a gross figure that may be shared between the provider and the financier. Management fees, insurance commissions and add-on mark-ups come on top and are not captured by it.
 - Other providers (Smart Leasing, Maxxia, RemServ) print brokerage differently, so I haven't been able to repeat the Queensland back-calculation for them.
 
 <!--yourquote:start-->
