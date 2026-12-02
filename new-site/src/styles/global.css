@@ -2547,6 +2547,8 @@ body.drawer-open {
 .article-content .rate-grid tbody th { background: transparent; color: var(--color-text); white-space: nowrap; border-top: 1px solid var(--color-border); font-size: 0.85rem; }
 .article-content .rate-grid td.g { text-align: center; font-family: var(--font-mono); font-size: 0.85rem; font-weight: 500; color: var(--color-text); vertical-align: middle; }
 .article-content .rate-grid td.g small { display: block; font-size: 0.68rem; font-weight: 400; color: var(--color-text-muted); }
+.article-content .rate-prov td small, .article-content .rate-prov thead th small { display: block; font-size: 0.68rem; font-weight: 400; color: var(--color-text-muted); }
+.article-content .rate-prov thead th small { color: inherit; opacity: 0.8; }
 .article-content .rate-grid td.g1 { background: color-mix(in srgb, var(--nl-blue) 10%, transparent); }
 .article-content .rate-grid td.g2 { background: color-mix(in srgb, var(--nl-blue) 24%, transparent); }
 .article-content .rate-grid td.g3 { background: color-mix(in srgb, var(--nl-blue) 42%, transparent); }
