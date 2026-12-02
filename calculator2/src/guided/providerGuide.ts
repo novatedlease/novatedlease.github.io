@@ -111,7 +111,7 @@ export function isNamedProvider(id: ProviderId | null): id is ProviderId {
 }
 
 /** "mileage" has a marked crop and a text line (mileageLine.ts) but no written pointer in the guides. */
-export type GuideField = QuoteKey | "insurance" | "fees" | "mileage" | "financedInsurance" | "amountFinanced" | "financedCovers";
+export type GuideField = QuoteKey | "insurance" | "fees" | "mileage" | "financedInsurance" | "amountFinanced" | "brokerage" | "financedCovers";
 
 export type Pointer = {
   field: GuideField;
@@ -266,7 +266,7 @@ export const GUIDES: ProviderGuide[] = [
         field: "amountFinanced",
         text: "Find “total amount financed” at the start of the same terms clause.",
         boilerplate: true,
-        more: "Optional but worth entering. It includes accessories and covers that aren't itemised on the quote, and they raise the rate you are really paying. We work out the extra from it. Leave it blank if you can't find it.",
+        more: "Optional but worth entering. It can include accessories and covers that aren't itemised on the quote, and Smart's own brokerage. We work out how much sits above the car and fee, then ask how much of it is brokerage. Leave it blank if you can't find it.",
       },
       {
         field: "residual",
@@ -1119,6 +1119,11 @@ const FIELD_EXAMPLES: { id: ProviderId; field: GuideField; example: FieldExample
     alt: "Redacted SG Fleet Lease details with Vehicle on-road cost and Accessories marked 2",
     caption: "Lease details from an SG Fleet quote, with values removed. The line to use is marked 2.",
   } },
+  { id: "smartleasing", field: "brokerage", example: {
+    image: "/assets/images/quote-guide/smartleasing/field-brokerage.webp",
+    alt: "Smart Leasing's estimated commissions table from a redacted quote, with the Brokerage Ex GST row ticked",
+    caption: "From a separate Smart Leasing quote, with the value removed. “Brokerage Ex GST” is a yearly figure: multiply it by the lease years. Other Smart quotes state it in the fine print as “equivalent to $X per month”: multiply that by the lease months.",
+  } },
   { id: "smartleasing", field: "amountFinanced", example: {
     image: "/assets/images/quote-guide/smartleasing/field-amountFinanced.webp",
     alt: "Clause from a redacted Smart Leasing terms page with the total amount financed ticked",
@@ -1253,6 +1258,7 @@ export const FIELD_NAMES: Record<GuideField, string> = {
   running: "Running costs", insurance: "Insurance", fees: "Management fees", mileage: "Kilometres per year",
   financedInsurance: "First-year insurance financed up front",
   amountFinanced: "Total amount financed",
+  brokerage: "Brokerage",
   financedCovers: "Optional covers financed up front",
 };
 

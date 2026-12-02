@@ -91,6 +91,9 @@ import {
   asksFinancedCovers,
   financedCoversAmount,
   financedExtrasAmount,
+  amountAboveCarAndFees,
+  brokerageAmount,
+  carAndFeesAmount,
   extrasBoughtAnywayAmount,
   isLuxuryRange,
   marketValueEndEntered,
@@ -141,6 +144,7 @@ import {
   checkRate,
   checkResidual,
   checkExtrasFinanced,
+  checkBrokerageSplit,
   diagnosePayment,
   type Finding,
 } from "./checks";
@@ -237,7 +241,14 @@ function findingsFor(d: GuidedDraft) {
     providerPrice: providerChecks.filter((f) => f.code === "provider_driveaway_trap"),
     providerPayment: providerChecks.filter((f) => f.code !== "provider_driveaway_trap"),
     docFee: checkDocFee(moneyValue(d.docFee)),
-    amountFinanced: checkExtrasFinanced(financedExtrasAmount(d), extrasBoughtAnywayAmount(d)),
+    // While the brokerage split is unknown, its note (with the question to ask Smart) replaces the generic extras note.
+    amountFinanced: moneyValue(d.brokerage) === null && amountAboveCarAndFees(d) >= 100 ? [] : checkExtrasFinanced(financedExtrasAmount(d), extrasBoughtAnywayAmount(d)),
+    brokerage: checkBrokerageSplit(
+      amountAboveCarAndFees(d),
+      moneyValue(d.brokerage) !== null,
+      moneyValue(d.amountFinanced),
+      carAndFeesAmount(d),
+    ),
     residual: checkResidual({
       entered: moneyValue(d.residual),
       basis: residualBasisUsed(d),
@@ -334,16 +345,17 @@ function emptyFindingMap(findings: FindingMap, editingField: string): FindingMap
   for (const key of Object.keys(empty) as (keyof FindingMap)[]) empty[key] = [];
   // The financed-extras note isn't about a typo, so it stays once the reader has moved to another box (Tab, not only a click).
   if (editingField !== "amountFinanced") empty.amountFinanced = findings.amountFinanced;
+  if (editingField !== "amountFinanced" && editingField !== "brokerage") empty.brokerage = findings.brokerage;
   return empty;
 }
 
 /** Where a finding's action button should land. */
-const FIELD_SCREEN: Record<string, StepId> = { amountFinanced: "lease" };
+const FIELD_SCREEN: Record<string, StepId> = { amountFinanced: "lease", brokerage: "lease" };
 
 const STEP_FIELDS: Partial<Record<StepId, (keyof FindingMap)[]>> = {
   quick: ["evThreshold", "mileage"],
   price: ["prices", "providerPrice"],
-  lease: ["docFee", "amountFinanced", "residual"],
+  lease: ["docFee", "amountFinanced", "brokerage", "residual"],
   payment: ["payment", "paymentCorrected", "providerPayment"],
   running: [
     "mileage",
@@ -437,6 +449,7 @@ export function GuidedMode({
         updated.insuranceFinanced = null;
         updated.financedInsurance = emptyMoney();
         updated.amountFinanced = emptyMoney();
+        updated.brokerage = emptyMoney();
         updated.financedCovers = emptyMoney();
         updated.extrasBoughtAnyway = emptyMoney();
         updated.remservPriceSource = null;
@@ -889,7 +902,7 @@ function Side({
   const [pick, setPick] = useState<PanelPick | null>(null);
   const narrow = useNarrowScreen();
   // The typical-quote diagram has no separate insurance or fees row; both sit under running costs.
-  const diagram = <QuoteDiagram highlight={highlight.filter((k): k is QuoteKey => k !== "insurance" && k !== "fees" && k !== "mileage" && k !== "financedInsurance" && k !== "amountFinanced" && k !== "financedCovers")} values={quoteValues(d)} />;
+  const diagram = <QuoteDiagram highlight={highlight.filter((k): k is QuoteKey => k !== "insurance" && k !== "fees" && k !== "mileage" && k !== "financedInsurance" && k !== "amountFinanced" && k !== "brokerage" && k !== "financedCovers")} values={quoteValues(d)} />;
   const guide = guideFor(d.provider);
   const hasPicture = (field: GuideField) => !!guide && !!pictureFor(guide.id, field);
   // Keep showing the last provider picture when the focused field has none of its own.
@@ -1392,7 +1405,7 @@ function LeaseStep({ d, set, f }: StepPropsF) {
       ? null
       : String(d.monthsDeferred);
   return (
-    <Side highlight={["term", "defer", "docFee", "financedCovers", "amountFinanced", "financedInsurance", "residual"]} d={d}>
+    <Side highlight={["term", "defer", "docFee", "financedCovers", "amountFinanced", "brokerage", "financedInsurance", "residual"]} d={d}>
       <Lead>The finance terms from your quote.</Lead>
       <Choices
         field="leaseYears"
@@ -1482,6 +1495,17 @@ function LeaseStep({ d, set, f }: StepPropsF) {
           where="Same terms clause: “based on a total amount financed of …”. Type it as printed."
           findings={f.amountFinanced}
         />
+        {amountAboveCarAndFees(d) >= 100 && (
+          <MoneyInput
+            field="brokerage"
+            label="Of the amount above the car and fee, Smart's brokerage over the whole lease (optional)"
+            value={d.brokerage}
+            onChange={(m) => set("brokerage", m)}
+            where="From Smart's itemised answer, or the fine print: “brokerage fee … equivalent to $X per month” (multiply by the lease months) or “Brokerage Ex GST $X” a year (multiply by the lease years). Enter 0 if Smart says there is none."
+            findings={f.brokerage}
+          />
+        )}
+        {amountAboveCarAndFees(d) >= 100 && <ProviderPointers d={d} field="brokerage" />}
         {financedExtrasAmount(d) >= 100 && (
           <MoneyInput
             field="extrasBoughtAnyway"
@@ -1969,7 +1993,8 @@ function ProviderPointers({ d, field }: { d: GuidedDraft; field: GuideField }) {
   if (!guide) return null;
   let list = pointersFor(guide.id, field).filter((p) => !p.boilerplate);
   // Offer a marked crop even when no written pointer is needed.
-  if (list.length === 0 && field !== "insurance" && !(guide.id === "kooya" && field === "fees") && cropFor(guide.id, field)) {
+  // The brokerage box has no written pointer (its own hint says where to look), but phones still need a way to its picture.
+  if (list.length === 0 && field !== "insurance" && !(guide.id === "kooya" && field === "fees") && (cropFor(guide.id, field) || (field === "brokerage" && exampleFor(guide.id, field)))) {
     list = [{ field, text: "", kind: "locate" }];
   }
   if (list.length === 0) return null;
@@ -3015,7 +3040,9 @@ function ReviewStep({
     .map((x) =>
       x.code === "extras_financed"
         ? (checkExtrasFinanced(financedExtrasAmount(d), extrasBoughtAnywayAmount(d), "result")[0] ?? x)
-        : x,
+        : x.code === "brokerage_unknown"
+          ? (checkBrokerageSplit(amountAboveCarAndFees(d), false, moneyValue(d.amountFinanced), carAndFeesAmount(d), "result")[0] ?? x)
+          : x,
     );
   const cashNone = d.cashHome === "none";
   const alternatives = [
@@ -3133,8 +3160,11 @@ function ReviewStep({
           asksAmountFinanced(d.provider) && moneyValue(d.amountFinanced)
             ? ["Total amount financed", money(moneyValue(d.amountFinanced)!), "lease"]
             : null,
+          asksAmountFinanced(d.provider) && brokerageAmount(d) >= 1
+            ? ["Of which Smart's brokerage (a cost, not financed for you)", money(brokerageAmount(d)), "lease"]
+            : null,
           asksAmountFinanced(d.provider) && financedExtrasAmount(d) >= 100
-            ? ["Financed beyond the car and fee", money(financedExtrasAmount(d)), "lease"]
+            ? ["Financed beyond the car, fee and brokerage", money(financedExtrasAmount(d)), "lease"]
             : null,
           asksAmountFinanced(d.provider) && extrasBoughtAnywayAmount(d) >= 1
             ? ["Of which you would have bought anyway", money(extrasBoughtAnywayAmount(d)), "lease"]

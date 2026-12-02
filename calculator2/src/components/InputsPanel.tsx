@@ -42,7 +42,7 @@ export function financedAmountHint(inputs: Inputs): string {
   const extras = inputs.financedAmountForInterestCalcExGst - financedForRateExGst(inputs);
   if (!(extras >= 50)) return FINANCED_AMOUNT_HINT;
   const aud = `$${Math.round(extras).toLocaleString("en-AU")}`;
-  return `${FINANCED_AMOUNT_HINT} This is ${aud} above drive-away + documentation fee + extras − GST saving. It's used only in Definition 2 of the effective rate. If the difference is insurance or protection products on your quote, enter them in “Extras financed with the car” instead, so the main rate counts them. Anything you would have bought with cash belongs in the drive-away price.`;
+  return `${FINANCED_AMOUNT_HINT} This is ${aud} above drive-away + documentation fee + extras − GST saving. It's used only in Definition 2 of the effective rate. If the difference is insurance or protection products on your quote, enter them in “Extras financed with the car” instead, so the main rate counts them. If it is the provider's brokerage (Smart Leasing builds it into this figure), leave it out: it's a cost of the finance, not something financed for you. Anything you would have bought with cash belongs in the drive-away price.`;
 }
 
 export function InputsPanel(props: {
@@ -308,7 +308,7 @@ export function InputsPanel(props: {
           label="Extras financed with the car"
           value={inputs.financedExtras ?? 0}
           onChange={(v) => set("financedExtras", Math.max(0, v))}
-          hint="Anything else the finance repays besides the car and its fees: first-year insurance, lease protection, small damage repair and similar, as printed. Counted in the effective rate. 0 if none."
+          hint="Anything else the finance repays besides the car and its fees: first-year insurance, lease protection, small damage repair and similar, as printed. Counted in the effective rate. Not the provider's brokerage or commission: that's a cost of the finance, so leave it out. 0 if none."
         />
         <CurrencyField
           label="Of that, first-year insurance"

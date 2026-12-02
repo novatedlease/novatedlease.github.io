@@ -3,12 +3,12 @@ import { existsSync } from "node:fs";
 import { resolve } from "node:path";
 import { act, cleanup, fireEvent, render, screen } from "@testing-library/react";
 import App from "../src/App";
-import { asksAmountFinanced, asksFinancedCovers, buildInputs, emptyDraft, extrasBoughtAnywayAmount, financedExGst, financedExtrasAmount, type GuidedDraft } from "../src/guided/draft";
+import { amountAboveCarAndFees, asksAmountFinanced, asksFinancedCovers, brokerageAmount, buildInputs, emptyDraft, extrasBoughtAnywayAmount, financedExGst, financedExtrasAmount, type GuidedDraft } from "../src/guided/draft";
 import { computeFinancialSummary } from "../../calculator/src/components/FinancialReport";
 import { financedAmountExGstFromInputs } from "@engine/effectiveinterest";
 import { financedAmountHint } from "../src/components/InputsPanel";
 import { computeLeaseGuardBounds } from "../src/components/LeaseRateGuard";
-import { checkExtrasFinanced, diagnosePayment } from "../src/guided/checks";
+import { checkBrokerageSplit, checkExtrasFinanced, diagnosePayment } from "../src/guided/checks";
 import { exampleFor } from "../src/guided/providerGuide";
 
 afterEach(() => {
@@ -83,7 +83,10 @@ describe("amount financed (Smart Leasing)", () => {
     );
     render(<App />);
     expect(screen.getByText(/Total amount financed \(optional\)/)).toBeTruthy();
-    expect(screen.getByText(/\$14,795 of the amount financed is on top of the car and the fee/)).toBeTruthy();
+    // Until the reader says how much is Smart's brokerage, the note gives them the question to ask Smart.
+    expect(screen.getByText(/Ask Smart: .*\$79,267\.30.*\$64,472\.00.*itemise the \$14,795\.30 difference/s)).toBeTruthy();
+    expect(screen.queryByText(/of the amount financed is on top of the car/)).toBeNull();
+    expect(screen.getByText(/Smart's brokerage over the whole lease/)).toBeTruthy();
     // The documentation fee box still says $550 and gets no "a lot for a fee" warning.
     expect(screen.queryByText(/is a lot for a documentation fee/)).toBeNull();
     // The field's own hint already says where to find it, so the provider line is left out of Guided.
@@ -195,10 +198,11 @@ describe("financed extras on the result screen", () => {
     render(<App />);
     const flags = document.querySelector(".gd-review-flags");
     expect(flags?.textContent).toMatch(/Worth another look/);
-    expect(flags?.textContent).toMatch(/\$14,795 of the amount financed is on top of the car and the fee/);
+    expect(flags?.textContent).toMatch(/Part of the \$14,795 financed above the car and fee may be Smart's brokerage/);
+    expect(flags?.textContent).toMatch(/enter the brokerage on the lease screen/);
     expect(flags?.querySelector(".gd-finding--warn")).toBeTruthy();
     fireEvent.click(screen.getByText(/Your answers \(/));
-    expect(document.body.textContent).toMatch(/Financed beyond the car and fee/);
+    expect(document.body.textContent).toMatch(/Financed beyond the car, fee and brokerage/);
   });
 
   test("nothing extra appears when the total was left blank", () => {
@@ -209,7 +213,7 @@ describe("financed extras on the result screen", () => {
     render(<App />);
     fireEvent.click(screen.getByText(/Your answers \(/));
     expect(document.body.textContent).not.toMatch(/financed is on top of the car/);
-    expect(document.body.textContent).not.toMatch(/Financed beyond the car and fee/);
+    expect(document.body.textContent).not.toMatch(/Financed beyond the car/);
   });
 
   test("small extras are noted, not flagged amber", () => {
@@ -248,7 +252,7 @@ describe("splitting the extras into what a cash buyer would have bought anyway",
 
   test("the message says how it was treated", () => {
     const field = checkExtrasFinanced(14795)[0].message;
-    expect(field).toMatch(/such as accessories, total loss benefit, lease protection insurance etc\./);
+    expect(field).toMatch(/on top of the car, the fee and any brokerage: accessories, total loss benefit, lease protection insurance and so on\./);
     expect(field).toMatch(/In the next question, we ask you to tell us the sum of components you would still have bought even if you bought the car in cash\./);
     // On the result screen "the next question" would be wrong, so it points back to the lease screen.
     const result = checkExtrasFinanced(14795, 0, "result")[0].message;
@@ -278,7 +282,8 @@ describe("splitting the extras into what a cash buyer would have bought anyway",
   test("the result screen lists what was counted each way", () => {
     window.localStorage.setItem(
       KEY,
-      JSON.stringify({ draft: completeQuote1(anyway("3000")), step: "review", visited: ["intro", "car", "compare", "price", "lease", "payment", "running", "you", "review"] }),
+      // Brokerage answered (0), so the extras note rather than the "ask Smart" note is the one shown.
+      JSON.stringify({ draft: completeQuote1({ ...anyway("3000"), brokerage: m("0") }), step: "review", visited: ["intro", "car", "compare", "price", "lease", "payment", "running", "you", "review"] }),
     );
     render(<App />);
     fireEvent.click(screen.getByText(/Your answers \(/));
@@ -290,7 +295,7 @@ describe("splitting the extras into what a cash buyer would have bought anyway",
 describe("the extras note while typing", () => {
   const visited = ["intro", "car", "compare", "price", "lease"];
   function seed() {
-    window.localStorage.setItem(KEY, JSON.stringify({ draft: completeQuote1(), step: "lease", visited }));
+    window.localStorage.setItem(KEY, JSON.stringify({ draft: completeQuote1({ brokerage: m("0") }), step: "lease", visited }));
     render(<App />);
   }
   const box = (label: RegExp) => screen.getAllByLabelText(label).find((el) => el.tagName === "INPUT") as HTMLInputElement;
@@ -429,4 +434,60 @@ describe("financed covers on Maxxia, Oly and Autopia quotes", () => {
     fireEvent.click(screen.getByText(/Your answers \(/));
     expect(document.body.textContent).toMatch(/Optional covers financed up front\$1,200/);
   });
+});
+
+// Smart Leasing builds its brokerage into the printed amount financed (rate study, 2026-12-02: on 1vu705t the
+// $1,285.81 above car + fee is exactly the "$21.43 per month" brokerage, and Smart's 7.99% comparison rate is
+// measured on car + fee). Brokerage is a cost of the finance, so it stays out of the amount financed.
+describe("Smart's brokerage inside the amount financed", () => {
+  const b = (n: string) => ({ brokerage: { text: n, none: false, estimated: false } });
+
+  test("the gap above the car and fee is split into brokerage and financed extras", () => {
+    const d = quote1({ amountFinanced: printed });
+    expect(Math.round(amountAboveCarAndFees(d))).toBe(14795);
+    expect(Math.round(financedExtrasAmount(quote1({ amountFinanced: printed, ...b("1286") })))).toBe(13509);
+    expect(Math.round(brokerageAmount(quote1({ amountFinanced: printed, ...b("1286") })))).toBe(1286);
+  });
+
+  test("when the whole gap is brokerage, the rate is measured on the car and fee alone", () => {
+    const d = quote1({ amountFinanced: printed, ...b("14795.30") });
+    expect(financedExtrasAmount(d)).toBeCloseTo(0, 6);
+    expect(Math.round(financedExGst(d)!)).toBe(64472);
+  });
+
+  test("brokerage above the gap is capped at the gap", () => {
+    expect(Math.round(brokerageAmount(quote1({ amountFinanced: printed, ...b("99999") })))).toBe(14795);
+    expect(financedExtrasAmount(quote1({ amountFinanced: printed, ...b("99999") }))).toBe(0);
+  });
+
+  test("only asked of Smart Leasing", () => {
+    expect(brokerageAmount(quote1({ provider: "maxxia", amountFinanced: printed, ...b("1286") }))).toBe(0);
+  });
+
+  test("the note asking Smart to itemise goes once the reader enters a brokerage, even 0", () => {
+    expect(checkBrokerageSplit(14795.3, false, 79267.3, 64472)[0].code).toBe("brokerage_unknown");
+    expect(checkBrokerageSplit(14795.3, true, 79267.3, 64472)).toEqual([]);
+    expect(checkBrokerageSplit(40, false, 64512, 64472)).toEqual([]);
+  });
+});
+
+test("the brokerage box has a marked picture of Smart's commissions table", () => {
+  const example = exampleFor("smartleasing", "brokerage");
+  expect(example?.image).toBe("/assets/images/quote-guide/smartleasing/field-brokerage.webp");
+  expect(existsSync(resolve(__dirname, "../../docs", example!.image.replace(/^\//, "")))).toBe(true);
+});
+
+test("phones get a Show me link to the brokerage picture", () => {
+  window.matchMedia = ((query: string) => ({
+    matches: query.includes("max-width: 820px"), media: query, onchange: null,
+    addEventListener: () => {}, removeEventListener: () => {}, addListener: () => {}, removeListener: () => {}, dispatchEvent: () => false,
+  })) as unknown as typeof window.matchMedia;
+  window.localStorage.setItem(
+    "nlc2-guided-draft-v3",
+    JSON.stringify({ draft: { ...emptyDraft(), hasQuote: true, provider: "smartleasing", vehicleType: "EV", vehicleCondition: "New", baseValue: { text: "69917.55", none: false, estimated: false }, driveaway: { text: "70275", none: false, estimated: false }, docFee: { text: "550", none: false, estimated: false }, leaseYears: 5, amountFinanced: { text: "79267.30", none: false, estimated: false } }, step: "lease", visited: ["intro", "car", "compare", "price", "lease"] }),
+  );
+  render(<App />);
+  const box = document.querySelector(".gd-pointers[data-field='brokerage']");
+  expect(box?.textContent).toMatch(/Show me on a Smart Leasing quote/);
+  delete (window as { matchMedia?: unknown }).matchMedia;
 });

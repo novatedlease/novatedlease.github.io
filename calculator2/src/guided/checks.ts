@@ -38,7 +38,43 @@ export function checkExtrasFinanced(extras: number, boughtAnyway = 0, where: "fi
     {
       code: "extras_financed",
       level: extras >= EXTRAS_WARN_AT ? "warn" : "info",
-      message: `${fmt(extras)} of the amount financed is on top of the car and the fee, such as accessories, total loss benefit, lease protection insurance etc. You pay interest on it for the whole lease, so check you asked for each item.${split}`,
+      message: `${fmt(extras)} of the amount financed is on top of the car, the fee and any brokerage: accessories, total loss benefit, lease protection insurance and so on. You pay interest on it for the whole lease, so check you asked for each item.${split}`,
+    },
+  ];
+}
+
+/**
+ * Smart Leasing: the amount financed sits above the car and fee, and the reader hasn't said how much of that is
+ * Smart's brokerage. Brokerage is a cost of the finance; counting it as financed makes the rate look lower.
+ */
+export function checkBrokerageSplit(
+  above: number,
+  brokerageEntered: boolean,
+  printed: number | null,
+  carAndFees: number | null,
+  where: "field" | "result" = "field",
+): Finding[] {
+  if (above < 100 || brokerageEntered || printed == null || carAndFees == null) return [];
+  if (where === "result")
+    return [
+      {
+        code: "brokerage_unknown",
+        level: "warn",
+        message: `Part of the ${fmt(above)} financed above the car and fee may be Smart's brokerage. We've counted all of it as financed, so the rate shown may be too low by up to about a point. Ask Smart to itemise it, then enter the brokerage on the lease screen.`,
+        action: { field: "brokerage", label: "Enter the brokerage" },
+      },
+    ];
+  const cents = (n: number) => `$${n.toLocaleString("en-AU", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+  return [
+    {
+      code: "brokerage_unknown",
+      level: "warn",
+      message:
+        `Part of the ${fmt(above)} may be Smart's brokerage: a cost of the finance, not something you receive. On the quotes we've seen that state it, it ranged from a few hundred dollars to about $2,000. ` +
+        "Until you know the split, we count all of it as financed, so the rate shown may be too low by up to about a point.\n\n" +
+        `Ask Smart: “My quote's total amount financed is ${cents(printed)}, but the car and documentation fee, less the GST saving, come to ${cents(carAndFees)}. ` +
+        `Please itemise the ${cents(printed - carAndFees)} difference: how much is financed extras, and which items, and how much is your brokerage?”\n\n` +
+        "Then enter it in the brokerage box above.",
     },
   ];
 }
