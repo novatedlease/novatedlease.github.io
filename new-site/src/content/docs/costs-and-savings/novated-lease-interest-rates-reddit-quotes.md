@@ -100,7 +100,7 @@ On these quotes the financier's own rate is 7.3–8.6% (median 7.8%), not 7%. Th
 
 ## Why 7% and 8% are used as the benchmark
 
-The headline's extra cost over 7% and over 8% is a rough stand-in for how much margin is built into a lease. They only mean something if the financier's own cost of money really sits around 7 to 8%, so here is the evidence for that.
+The headline's two extra-cost figures, over 7% and over 8%, are a rough stand-in for how much margin is built into a lease. They only mean something if the financier's own cost of money really sits around 7 to 8%, so here is the evidence for that.
 
 - **The cheapest quotes sit at about 7.2 to 7.8%.** Commonwealth Bank (median 7.2%), Toyota Fleet (7.6%), Driva (7.7%) and ORIX (7.8%) are the lowest-priced providers in the tables, and the lower end of ORIX's quotes reaches 6.9%. Only about 1 in 38 verified quotes is priced below 7%, and about 1 in 6 below 8%. A provider selling a lease with any margin at all is unlikely to be pricing far below its own cost of funds, so the true base rate is probably no higher than this region, and may be lower.
 - **Disclosed Queensland quotes show the financier's rate directly.** In the seven quotes [above](#what-disclosed-commissions-say-about-the-financiers-rate), the printed base rate runs from 7.29% to 8.61% (median 7.80%).
