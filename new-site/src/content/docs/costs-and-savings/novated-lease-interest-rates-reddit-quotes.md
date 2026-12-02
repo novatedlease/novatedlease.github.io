@@ -29,7 +29,7 @@ Enter your car's value and lease length in the [quote lookup](/tools/quote-looku
 
 Sorted by median rate; providers with fewer than 5 verified quotes are left out. In the spread, each faint dot is one quote (those beyond 15% sit at the right edge), the grey bar is the middle half of that provider's quotes and the blue tick is the median; the thin lines mark 7% and 8%. The small figures under each median are the middle half too (for the fee, shown where at least 4 quotes print one and they differ).
 
-The management fee is ex GST, as printed. It's charged separately, alongside the running-cost budget, so it isn't part of the effective interest rate. It comes on top of any commission built into the finance.
+The management fee is ex GST, as printed. It's charged separately, so it isn't part of the effective interest rate. It comes on top of any commission built into the finance.
 
 ## Car value × lease term
 
