@@ -29,7 +29,7 @@ Enter your car's value and lease length in the [quote lookup](/tools/quote-looku
 
 Sorted by median rate; providers with fewer than 5 verified quotes are left out. In the spread, each faint dot is one quote (those beyond 15% sit at the right edge), the grey bar is the middle half of that provider's quotes and the blue tick is the median; the thin lines mark 7% and 8%. The small figures under each median are the middle half too (for the fee, shown where at least 4 quotes print one and they differ).
 
-The management fee is ex GST, as printed. It's charged separately, so it isn't part of the effective interest rate. It comes on top of any commission built into the finance.
+The management fee is ex GST, as printed. It's charged separately, so it isn't part of the effective interest rate. It comes on top of any commission built into the finance. If you're a leasing company and think one of your quotes has been read wrongly, see [Corrections](#corrections).
 
 ## Car value × lease term
 
@@ -176,6 +176,12 @@ Rules that apply to particular providers. Each is numbered on that provider's ro
 <p id="note-paywise" class="rate-fine"><sup>8</sup> <b>Paywise.</b> Paywise quotes don't print a drive-away price, an amount financed or a documentation fee, so the amount financed comes from the residual; a financed fee outside the residual would lower these rates slightly. “Clipped Assist” (a five-year scratch-and-dent repair membership), where the quote shows it included in the lease payment, is counted in the amount financed at $1,126.51, Paywise's own price for it in 2024. Two quotes that include redundancy insurance in the lease payment without its price are left out. So are 5 whose residual doesn't match the ATO table for the car's price (it may be a residual below the table, for example for high kilometres): without a printed drive-away price or amount financed, their rate can't be worked out. <a href="#ref-paywise" aria-label="Back to the provider table">↩</a></p>
 
 <p id="note-remunerator" class="rate-fine"><sup>9</sup> <b>Remunerator.</b> The yearly “Lease Payment (excl GST)” is used, with the deferral taken from “Number of Lease Payments” (59 on a 60-month lease means one month). Remunerator shows no management-fee line. On the quotes checked, the pre-tax contribution is higher than the lease payment plus the listed running costs by a fixed amount each year, the same across the lease terms of one quote, so the fee is taken to sit outside the lease payment. Some quotes list “Minor Damage Repair Protection” without a price; if that is repaid through the lease payment, those rates are slightly overstated. One 60-month option with a reduced residual (“RR”, about 15%) is left out. <a href="#ref-remunerator" aria-label="Back to the provider table">↩</a></p>
+
+## Corrections
+
+Leasing companies don't all define an effective interest rate the same way, and the rate printed on a quote may be worked out differently. Every rate in this article uses one definition, so that every company's quotes can be compared on the same footing: the yearly interest rate (the monthly rate × 12) at which the payments, made monthly from the end of the deferral and before each month starts unless the quote says otherwise (for example “in arrears”), together with the residual at the end of the term, repay the amount financed. The amount financed is the car's price without GST, plus the documentation fee and anything else paid for through the finance; brokerage and commission are treated as a cost of the finance, not something financed.
+
+**Leasing companies:** if you think a quote of yours has been read wrongly, or a figure in it has been put into this definition wrongly, please [get in touch](/about/contact/) with the quote (its Reddit link) and the figures you think are right. Corrections backed by the quote's own figures or your published terms will be made, and the change noted here with its date. A different definition of the rate isn't a reason for a correction: the point of using one definition is that every company's figure can be compared like for like.
 
 ## Sources
 
