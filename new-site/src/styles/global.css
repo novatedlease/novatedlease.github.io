@@ -2564,6 +2564,8 @@ body.drawer-open {
 .boxplot .bx-whisk { stroke: var(--color-text-muted); stroke-width: 1.5; }
 .boxplot .bx-box { fill: var(--nl-blue-mid); stroke: var(--nl-blue); stroke-width: 1.2; }
 .boxplot .bx-med { stroke: var(--nl-blue); stroke-width: 3; }
+.boxplot .bx-q { stroke: var(--nl-blue); stroke-width: 1.5; opacity: 0.6; }
+.boxplot .bx-qlabel { font-size: 12px; font-weight: 500; fill: var(--color-text-soft, var(--color-text)); }
 .boxplot .bx-dot { fill: var(--nl-blue); fill-opacity: 0.55; }
 
 /* sample-selection flow chart */
