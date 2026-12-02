@@ -2,7 +2,7 @@ import { useMemo, useState } from "react";
 import type { Inputs } from "@engine/types";
 import {
   effectiveAnnualRateFromFortnightlyLease,
-  financedAmountExGstFromInputs,
+  financedForRateExGst,
   fortnightlyLeaseFromEffectiveAnnualRate,
 } from "@engine/effectiveinterest";
 import { InfoTooltip } from "../ui/InfoTooltip";
@@ -39,7 +39,7 @@ export function WhatIf({ inputs, vehicleLeasePeriodMode }: WhatIfProps) {
   const gstMult = paymentGstMult(inputs);
   const currentVehiclePerFn = Math.max(0, inputs.vehicleLeasePerFn);
 
-  const financedExGst = financedAmountExGstFromInputs(inputs);
+  const financedExGst = financedForRateExGst(inputs);
   const residualExGst = inputs.residualValueExGst;
 
   const quotedAnnualRate = useMemo(() => {

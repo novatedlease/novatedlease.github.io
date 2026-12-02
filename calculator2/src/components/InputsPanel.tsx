@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { GST_EXEMPT_CAP } from "@engine/ato";
 import type { Inputs } from "@engine/types";
-import { financedAmountExGstFromInputs } from "@engine/effectiveinterest";
+import { financedForRateExGst } from "@engine/effectiveinterest";
 import { getLeaseFbtCategory, getEvLctThresholdForLeaseStart, usedEvHistoryTestsApply, EV_TRANSITIONAL_FULL_EXEMPT_CAP } from "@engine/types";
 import { Section } from "./ui/Section";
 import { CurrencyField, PercentField, NumberField, PillGroup, YesNoToggle, SelectField, DateField } from "./ui/Field";
@@ -39,10 +39,10 @@ const FINANCED_AMOUNT_HINT =
 
 /** Says so when the figure sits above drive-away + fee − GST: items financed beyond the car (Guided's "total amount financed"). */
 export function financedAmountHint(inputs: Inputs): string {
-  const extras = inputs.financedAmountForInterestCalcExGst - financedAmountExGstFromInputs(inputs);
+  const extras = inputs.financedAmountForInterestCalcExGst - financedForRateExGst(inputs);
   if (!(extras >= 50)) return FINANCED_AMOUNT_HINT;
   const aud = `$${Math.round(extras).toLocaleString("en-AU")}`;
-  return `${FINANCED_AMOUNT_HINT} This is ${aud} above drive-away + documentation fee − GST saving, so it includes items financed beyond the car, such as accessories or lease protection insurance. They count in the effective rate and against the lease only. Anything you would have bought with cash belongs in the drive-away price.`;
+  return `${FINANCED_AMOUNT_HINT} This is ${aud} above drive-away + documentation fee + extras − GST saving. It's used only in Definition 2 of the effective rate. If the difference is insurance or protection products on your quote, enter them in “Extras financed with the car” instead, so the main rate counts them. If it is the provider's brokerage (Smart Leasing builds it into this figure), leave it out: it's a cost of the finance, not something financed for you. Anything you would have bought with cash belongs in the drive-away price.`;
 }
 
 export function InputsPanel(props: {
@@ -303,12 +303,18 @@ export function InputsPanel(props: {
       </Section>
 
       <Section title="Lease details" defaultOpen>
-        <CurrencyField label="Lease documentation fee and financed add-ons" value={inputs.leaseDocFee} onChange={(v) => set("leaseDocFee", v)} hint="Total one-off amounts financed in addition to the car, including any first-year insurance. Set to 0 if none." />
+        <CurrencyField label="Lease documentation fee" value={inputs.leaseDocFee} onChange={(v) => set("leaseDocFee", v)} hint="One-off fees financed with the car (establishment, set-up, PPSR), excluding GST. 0 if none." />
         <CurrencyField
-          label="Of that, first-year insurance already financed"
+          label="Extras financed with the car"
+          value={inputs.financedExtras ?? 0}
+          onChange={(v) => set("financedExtras", Math.max(0, v))}
+          hint="Anything else the finance repays besides the car and its fees: first-year insurance, lease protection, small damage repair and similar, as printed. Counted in the effective rate. Not the provider's brokerage or commission: that's a cost of the finance, so leave it out. 0 if none."
+        />
+        <CurrencyField
+          label="Of that, first-year insurance"
           value={inputs.insuranceFinancedFirstYear ?? 0}
           onChange={(v) => set("insuranceFinancedFirstYear", v)}
-          hint="Enter 0 unless the total above includes first-year comprehensive insurance. Use the same GST basis as annual Insurance below. Guided converts the amount when needed. This removes one premium from the lease running-cost budget; cash keeps full annual insurance."
+          hint="0 unless the extras above include first-year comprehensive insurance. Use the same GST basis as annual Insurance below (Guided converts it when needed). It takes one year's premium out of the lease running-cost budget; cash keeps full annual insurance."
         />
         <DateField
           label="Lease start date"

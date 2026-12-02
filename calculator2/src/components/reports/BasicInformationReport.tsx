@@ -3,7 +3,7 @@ import { isFbtApplicable, getLeaseFbtCategory, getEcmStatutoryRate } from "@engi
 import { residualPercentForYears, gstSaved } from "@engine/ato";
 import { taxSummaryAUResident } from "@engine/tax_au";
 import { fyForDate, parseISODate } from "@engine/lease_schedule";
-import { financedAmountExGstFromInputs, effectiveAnnualRateFromFortnightlyLease } from "@engine/effectiveinterest";
+import { financedForRateExGst, effectiveAnnualRateFromFortnightlyLease } from "@engine/effectiveinterest";
 import { estimateAnnualChargingExpense } from "@engine/charging";
 import { aud, aud0, pct } from "../../utils/format";
 import { InfoTooltip } from "../ui/InfoTooltip";
@@ -31,7 +31,7 @@ export function BasicInformationReport(props: { inputs: Inputs; taxRateInclMedic
   const fbtDeltaPerFn = ecmPerFn * taxRate + (ecmPerFn / 11) * (1 - taxRate);
 
   const vehicleGstSaved = gstSaved(i);
-  const amountFinanced = financedAmountExGstFromInputs(i);
+  const amountFinanced = financedForRateExGst(i);
   const residualPct = residualPercentForYears(i.leaseDurationYears);
   const residualPayableIncGst = i.residualValueExGst * 1.1;
 

@@ -34,13 +34,19 @@ This numbered example shows an Autopia quote layout we reviewed. Match each mark
 | 1 | base price, GST and the other vehicle price lines | “Base price” excludes GST. On this layout, use “total onroad cost” minus registration and stamp duty for the FBT base value. |
 | 2 | total onroad cost | Use “total onroad cost” in vehicle details for the drive-away price. |
 | 3 | lease term | Lease term |
-| 5 | autopia setup fee | If you see “autopia setup fee”, enter it as the documentation fee. |
+| 5 | autopia setup fee | Divide “autopia setup fee” by 1.1 and enter that as the documentation fee: it's printed including GST. |
 | 6 | residual payment (inc gst) | Residual, "Including GST" |
 | 7 | finance, under "monthly rental details" | Finance payment, per month. The lines are ex GST (GST is added as its own line below), so choose Excluding GST |
 | 8 | luxury non-deductible (payroll calcs, ANNUAL column) | Use “luxury non-deductible” in the ANNUAL column. Choose Per year and enter it as printed. |
 | 9 | maintenance, tyres, fuel, registration & ctp, insurance | Running-cost boxes, per month, ex GST |
 | 10 | management fee | Lease management fees (add administration cost and reporting services if not $0) |
 <!-- provider-table:end -->
+
+**Additional products.** If your quote lists “additional products” (small damage repair membership, lease
+protection insurance, total loss benefit insurance), add up their prices and enter the total in Guided's
+“Optional covers financed up front” box. The prices cover the whole lease, and nothing is paid upfront or
+budgeted for them, so they're repaid through the finance payment. Leave them out and the interest rate looks
+several points higher than it is.
 
 The final **FBT base value** isn't printed on this sample. Its "base price" is the vehicle price
 **excluding GST**, so use the marked breakdown to work out the GST-inclusive value before

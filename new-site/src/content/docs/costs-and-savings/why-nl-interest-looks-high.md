@@ -1,7 +1,7 @@
 ---
 title: "Novated Lease Interest Rates: Why 10 to 12% Isn't What It Seems"
 datePublished: "2026-01-06"
-dateModified: "2026-06-05"
+dateModified: "2026-12-01"
 description: "Typical novated lease effective interest rates sit at 10 to 12%, well above a 6 to 7% car loan. Why that comparison misleads once pre-tax payments are counted, how the rate is inconsistently defined between providers, and how to work out the rate hiding in your own quote."
 ---
 
@@ -122,6 +122,16 @@ Many providers charge a fixed dollar amount as brokerage regardless of the car v
 ### Some employers don't pass on GST on the lease payment itself
 
 If your employer doesn't pass on the GST credit on the lease payment, you pay GST on top of every finance payment. The finance rate doesn't change, but your cost can match a lease several points dearer: in one real quote, a 7.9% lease cost as much as an 11.0% lease would elsewhere. See [GST not passed on: a 7.9% lease that costs you like 11%](/costs-and-savings/gst-not-passed-on-inflates-eir/).
+
+---
+
+### Payment timing: in advance or in arrears
+
+Our calculator assumes each finance payment is made at the start of its period ("in advance"), as most novated leases are. Some companies appear to work out the interest rate printed on their quote as if payments are made at the end of each period ("in arrears").
+
+Paying later means holding the money longer, so the same payments work out to a slightly lower rate. That makes their figure about 0.1 to 0.3 percentage points lower than ours: for example, 7.9% on the quote versus 8.1% in our calculator.
+
+Few quotes say which timing applies, so unless yours states it, we can't tell which matches how your payments will actually be made.
 
 ---
 

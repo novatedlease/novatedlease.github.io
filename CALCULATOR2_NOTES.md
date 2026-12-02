@@ -126,8 +126,9 @@ closed, plus two follow-up UI/copy rounds tracked in `notes/archive/UI_COPY_FIXE
    price, EV premium), fuel economy (9→6 L/100km), and registration (confirmed correctly flat)
    were reviewed against real 2026 Australian benchmarks and updated in `src/assumptions.ts`.
    Each assumption in the Simple-mode UI now also shows its reasoning as a tooltip rather than
-   inline text. **Still not reviewed:** the drive-away ÷ 1.08 base-value heuristic and the 9.5%
-   p.a. assumed effective interest rate — both still set unilaterally, no owner sign-off yet.
+   inline text. **Still not reviewed:** the drive-away ÷ 1.08 base-value heuristic. The assumed
+   effective interest rate was reviewed on 2026-12-02 and raised from 9.5% to 10% (owner), in line with
+   the Reddit rate study (median about 9.7–9.8% overall, 10.0% in late 2026).
 5. **Post-cut-over housekeeping** (Prompt F, optional, low priority, deferred until after
    cut-over): converge v1 onto `engine/rfba.ts`/`engine/fbt.ts` (or document that v1 doesn't
    trust them) and derive `GST_EXEMPT_CAP` from a `CAR_LIMIT` constant instead of hardcoding it.
@@ -256,8 +257,8 @@ constraints and §4's working rules without restating them.
 ### Prompt E — Simple-mode assumption tuning (needs owner's values first)
 
 > The owner has reviewed `calculator2/src/assumptions.ts` and supplied revised values for
-> some of: the drive-away ÷ 1.08 dutiable/FBT-base heuristic, the 9.5% p.a. assumed
-> effective interest rate, and the flat rego/insurance/service running-cost estimates.
+> some of: the drive-away ÷ 1.08 dutiable/FBT-base heuristic, the 10% p.a. assumed
+> effective interest rate (reviewed 2026-12-02), and the flat rego/insurance/service running-cost estimates.
 > [OWNER: paste the revised values into this prompt when running it.]
 >
 > Apply them only in `assumptions.ts` — it is the single annotated source of truth; nothing

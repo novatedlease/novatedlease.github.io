@@ -16,12 +16,12 @@ We checked an [ORIX petrol-car quote from September 2025](https://www.reddit.com
 ## What catches people out on an ORIX quote
 
 - **FBT base value:** Use printed FBT base (inc GST) if nonzero. If $0, add retail, options and delivery, subtract discounts, then add GST. Confirm.
-- **Drive-away price:** No total printed? Add GST to the car-price rows, then add on-road costs. Confirm the result with ORIX or the dealer.
+- **Drive-away price:** No drive-away total? Add stamp duty, rego & CTP, Luxury Car Tax and “GST not recoverable” to the FBT base value, as printed (no × 1.1).
 <!-- provider-traps:end -->
 
 ![Redacted ORIX price table with FBT base value and drive-away components marked](/assets/images/quote-guide/orix/redacted-price-breakdown.webp)
 
-*An excerpt from the September 2025 quote. Field 1 is a printed nonzero FBT base value. Field 2 highlights the parts of an on-road price; the red cross marks “Capital cost for Vehicle Lease”, which is not a GST-inclusive drive-away total. All quoted amounts and identifying details were removed.*
+*An excerpt from the September 2025 quote. Field 1 is a printed nonzero FBT base value. Field 2 marks the four rows that are added to the FBT base value, as printed, to get the drive-away price; the red cross marks “Capital cost for Vehicle Lease”, which leaves out GST and so is not the drive-away price. All quoted amounts and identifying details were removed.*
 
 ![Redacted ORIX price rows grouped for the FBT base value calculation](/assets/images/quote-guide/orix/field-baseValue-calculation.webp)
 
@@ -41,7 +41,7 @@ We checked an [ORIX petrol-car quote from September 2025](https://www.reddit.com
 | # | On the quote | In Guided |
 |---|---|---|
 | 1 | FBT base value (inc GST), when nonzero | FBT base value, including GST. If ORIX prints $0.00, estimate it from the vehicle-price rows and ask ORIX to confirm. |
-| 2 | Vehicle price table, if there is no printed drive-away total | Add the GST-inclusive car price and on-road costs as a check, then confirm the total with ORIX or the dealer. “Capital cost for Vehicle Lease” is not the drive-away total. |
+| 2 | Vehicle price table, if there is no printed drive-away total | Start from the FBT base value, then add purchase stamp duty, registration & CTP, Luxury Car Tax and “GST not recoverable from Input Tax Credit” as printed. Don't multiply those rows by 1.1. “Capital cost for Vehicle Lease” is not the drive-away total. |
 | 3 | Term (months) | Lease term |
 | 5 | "Other Fees" paragraph or fine print (e.g. Non-Appointed Dealer Fee, Establishment Fee) | Documentation fee, ex GST. Check whether it is capitalised into the lease rental. |
 | 6 | Residual value (ex GST) | If you see “Residual value (ex GST)”, choose Excluding GST. |
@@ -56,7 +56,9 @@ One reviewed agreement page says “Unless clearly stated otherwise … exclusiv
 
 **ORIX is wrong to label the FBT base value as $0.00 on the reviewed EV quotes.** An eligible EV can be exempt from FBT, but that exemption does not erase the car's cost-based FBT base value. The [ATO says](https://www.ato.gov.au/businesses-and-organisations/hiring-and-paying-your-workers/fringe-benefits-tax/types-of-fringe-benefits/fbt-on-cars-other-vehicles-parking-and-tolls/electric-cars-exemption) an exempt EV benefit can still require a *notional taxable value* for reportable fringe benefits. To estimate the base value when ORIX prints $0.00, start with **retail price + options + dealer delivery − discount**. If the quote prints the discount as a negative amount, add that signed amount instead of subtracting it twice. If those rows are labelled excluding GST, multiply their *net total* by **1.10**. Do not add GST to the retail row alone. Do not include stamp duty or registration/CTP. The pictured petrol quote's nonzero printed FBT value reconciles this way. The [ATO's car base-value guidance](https://www.ato.gov.au/businesses-and-organisations/hiring-and-paying-your-workers/fringe-benefits-tax/types-of-fringe-benefits/fbt-on-cars-other-vehicles-parking-and-tolls/cars-and-fbt/taxable-value-of-a-car-fringe-benefit) includes GST in the car's cost price and excludes registration and stamp duty. Ask ORIX to confirm the estimate on your quote.
 
-To check a **drive-away price**, add purchase stamp duty and registration/CTP to that GST-inclusive car subtotal. The “GST not recoverable from Input Tax Credit” row also adds into ORIX's printed *capital cost*, but the quote does not explain whether it belongs in the dealer's drive-away price or is a separate financed cost. Ask ORIX which it is; count it once in the right place. [ATO guidance](https://www.ato.gov.au/law/view/pdf/adhoc-sgml/gstir-motor%20vehicle-ch11.pdf) says CTP insurance can include GST while government registration and stamp duty do not, but that does not identify this ORIX charge. **This is a check from the rows, not a drive-away price printed by ORIX.** Confirm the final on-road price with ORIX or the dealer, especially if luxury car tax or a different GST treatment appears. Guided's residual-based helper remains available when no total is printed.
+To work out a **drive-away price**, start from the FBT base value, which already includes GST on the car. Then add purchase stamp duty, registration & CTP, Luxury Car Tax and “GST not recoverable from Input Tax Credit”, each as printed. Don't multiply those four rows by 1.1. If ORIX printed $0 as the FBT base value, use the figure you worked out above instead. As a check, “Capital cost for Vehicle Lease” plus the FBT base value ÷ 11 gives the same total: the capital cost is the same sum without the car's GST. **This is a total worked out from the rows, not a drive-away price printed by ORIX.**
+
+![Redacted ORIX price table with the FBT base value and the four added rows outlined](/assets/images/quote-guide/orix/field-driveaway-parts.webp)
 
 In the [November sanity-check thread](https://www.reddit.com/r/NovatedLeasingAU/comments/1xo5ufn/sanity_check/), the poster later found an establishment fee in the quote's fine print. It explained a gap between the printed capital cost and the base implied by the residual. Check for such a fee on your own quote and ask ORIX whether it is financed and included in the residual calculation. That quote also labels a *discount rate*; it does not establish that the rate equals the effective interest rate calculated from the payments. Ask ORIX for the rate definition and repayment schedule if the figures differ.
 

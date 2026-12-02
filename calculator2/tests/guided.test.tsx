@@ -71,7 +71,8 @@ describe("financed first-year insurance", () => {
     expect(diagnosePayment({ financedExGst: financedExGst(d)!, residualExGst: residualExGstEntered(d)!, leaseYears: d.leaseYears!, deferMonths: d.monthsDeferred! }, quotePayment, "perFn").rate).toBeCloseTo(0.08, 3);
 
     const inputs = buildInputs(d)!;
-    expect(inputs.leaseDocFee).toBeCloseTo(395 + 1691.71, 6);
+    expect(inputs.leaseDocFee).toBeCloseTo(395, 6);
+    expect(inputs.financedExtras).toBeCloseTo(1691.71, 6);
     // Engine figures are ex GST here: the financed year is $1,537.92; the full premium is the
     // renewal budget plus that year spread over the term.
     expect(inputs.insuranceFinancedFirstYear).toBeCloseTo(1691.71 / 1.1, 6);

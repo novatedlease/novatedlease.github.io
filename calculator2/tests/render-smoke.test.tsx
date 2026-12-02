@@ -116,7 +116,7 @@ describe("render smoke test", () => {
   });
 
   test("LeaseRateGuard flags a high (but accepted, >10%) rate with the BYO-lease note", () => {
-    // 9.5% assumed rate baseline can be pushed above 10% with a higher payment that's
+    // 10% assumed rate baseline can be pushed above 10% with a higher payment that's
     // still inside the 0.1%-30% plausible band.
     const highRateInputs = withOverrides(inputs, { vehicleLeasePerFn: inputs.vehicleLeasePerFn * 1.15 });
     const html = renderToStaticMarkup(<LeaseRateGuard inputs={highRateInputs} setInputs={() => {}} vehicleLeasePeriodMode="perFn" onVehicleLeasePeriodModeChange={() => {}} />);
@@ -132,8 +132,8 @@ describe("render smoke test", () => {
       "Total taxable income",
       "Home loan offset interest rate",
       "Lease start date",
-      "Lease documentation fee and financed add-ons",
-      "Of that, first-year insurance already financed",
+      "Lease documentation fee",
+      "Of that, first-year insurance",
       "Lease duration",
       "Residual value",
       "Luxury vehicle adjustment",

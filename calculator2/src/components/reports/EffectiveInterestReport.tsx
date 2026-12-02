@@ -1,11 +1,12 @@
 import React from "react";
 import type { Inputs } from "@engine/types";
-import { effectiveAnnualRateFromFortnightlyLease, financedAmountExGstFromInputs } from "@engine/effectiveinterest";
+import { effectiveAnnualRateFromFortnightlyLease, financedForRateExGst } from "@engine/effectiveinterest";
 import { gstSaved } from "@engine/ato";
 import { InfoTooltip } from "../ui/InfoTooltip";
 import { SubHead, KV, NoteBox } from "../ui/shared";
 import { useIsMobile } from "../../hooks/useIsMobile";
-import { GST_NOT_PASSED_ARTICLE, leaseRates, paymentGstMult } from "../../financeRate";
+import { GST_NOT_PASSED_ARTICLE, PAYMENT_TIMING_NOTE, leaseRates, paymentGstMult } from "../../financeRate";
+import { HIGH_RATE_WARN } from "../../assumptions";
 
 export type EffectiveInterestReportProps = { inputs: Inputs };
 
@@ -28,7 +29,7 @@ export function EffectiveInterestReport({ inputs }: EffectiveInterestReportProps
   try {
     const years = Math.round(inputs.leaseDurationYears);
 
-    const financedStandardExGst = financedAmountExGstFromInputs(inputs);
+    const financedStandardExGst = financedForRateExGst(inputs);
     const residualStandardExGst = inputs.residualValueExGst;
 
     const financedInflatedProxyExGst = Math.max(0, inputs.driveawayCost - gstSaved(inputs)) + inputs.leaseDocFee;
@@ -172,11 +173,12 @@ export function EffectiveInterestReport({ inputs }: EffectiveInterestReportProps
           </NoteBox>
           <div style={{ marginTop: 10 }}>
             <KV label="Financed amount (standard)" value={money(financedStandardExGst)} />
+            {(inputs.financedExtras ?? 0) > 0 && <KV label="… of which extras financed with the car" value={money(inputs.financedExtras ?? 0)} />}
             <KV label="Residual value payable (ex GST)" value={money(residualStandardExGst)} />
             <KV label={gstMult > 1 ? "Fortnightly lease (ex GST)" : "Fortnightly lease"} value={money(leaseFn)} />
             <KV label={`Equivalent monthly lease over ${payableMonths} months`} value={money(monthlyEqDef1)} />
             <KV label="Months until first finance payment" value={`${deferMonths} months`} />
-            <KV label="Effective annual rate" value={pct(rateDef1)} bold highlight color="var(--nlc-acc-green)" />
+            <KV label="Effective annual rate" tooltip={<InfoTooltip text={PAYMENT_TIMING_NOTE} />} value={pct(rateDef1)} bold highlight color="var(--nlc-acc-green)" />
           </div>
           {asIfRate != null && (
             <NoteBox color="var(--nlc-acc-brown)">
@@ -253,7 +255,7 @@ export function EffectiveInterestReport({ inputs }: EffectiveInterestReportProps
           })}
         </div>
 
-        {Number.isFinite(rateDef1) && rateDef1 > 0.1 && (
+        {Number.isFinite(rateDef1) && rateDef1 > HIGH_RATE_WARN && (
           <div style={{ marginBottom: 12, padding: "9px 12px", borderRadius: 10, border: "1px solid rgba(217,119,6,0.35)", background: "rgba(217,119,6,0.06)", fontSize: 12, lineHeight: 1.45, color: "var(--nlc-text)" }}>
             <div style={{ fontWeight: 800, marginBottom: 3, color: "var(--nlc-acc-brown)" }}>High rate — is a BYO lease available?</div>
             <div>

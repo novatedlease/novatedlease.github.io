@@ -56,6 +56,10 @@
       "w": 1400,
       "h": 214
     },
+    "autopia/field-financedCovers.webp": {
+      "w": 1400,
+      "h": 221
+    },
     "autopia/field-driveaway.webp": {
       "w": 1400,
       "h": 210
@@ -1162,7 +1166,7 @@
     },
     "orix/field-driveaway-parts.webp": {
       "w": 490,
-      "h": 315
+      "h": 412
     },
     "orix/field-baseValue-zero.webp": {
       "w": 425,

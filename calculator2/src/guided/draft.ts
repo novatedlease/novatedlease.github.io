@@ -134,6 +134,8 @@ export type GuidedDraft = {
   financedInsurance: Money;
   /** Total amount financed as the quote prints it (Smart Leasing terms). Anything above the car and fees is financed extras. */
   amountFinanced: Money;
+  /** Of the amount above the car and fees, the provider's own brokerage over the whole lease (Smart Leasing). A cost of the finance, not something financed for the reader. */
+  brokerage: Money;
   /** Optional covers financed up front, itemised on Maxxia and Oly quotes (Lease Protection, Guaranteed Buy Back, Total Loss Assist, add-on lease insurances). */
   financedCovers: Money;
   /** Of the financed extras, what the reader would have bought anyway if paying cash (e.g. accessories they wanted). */
@@ -224,6 +226,7 @@ export function emptyDraft(): GuidedDraft {
     insuranceFinanced: null,
     financedInsurance: emptyMoney(),
     amountFinanced: emptyMoney(),
+    brokerage: emptyMoney(),
     financedCovers: emptyMoney(),
     extrasBoughtAnyway: emptyMoney(),
     residualBasis: null,
@@ -415,7 +418,7 @@ function pricingInputs(d: GuidedDraft): Inputs | null {
     vehicleCondition: d.vehicleCondition,
     vehicleBaseValue: base,
     driveawayCost: drive,
-    leaseDocFee: (moneyValue(d.docFee) ?? 0) + financedInsuranceAmount(d),
+    leaseDocFee: moneyValue(d.docFee) ?? 0,
   } as Inputs;
 }
 
@@ -437,18 +440,42 @@ export function asksAmountFinanced(provider: GuidedDraft["provider"]): boolean {
  * into the financed amount (Advanced's financed-amount cell), so the documentation fee stays as printed.
  */
 export function financedExtrasAmount(d: GuidedDraft): number {
-  if (!asksAmountFinanced(d.provider)) return 0;
-  const printed = moneyValue(d.amountFinanced);
+  return Math.max(0, amountAboveCarAndFees(d) - brokerageAmount(d));
+}
+
+/** What the car and its fees need financed: drive-away less the GST saving, plus the documentation fee and any financed insurance. */
+export function carAndFeesAmount(d: GuidedDraft): number | null {
   const drive = vehicleDriveawayCost(d);
   const gst = gstSavedFromDraft(d);
-  if (!printed || drive == null || gst == null) return 0;
-  const carAndFees = drive - gst + (moneyValue(d.docFee) ?? 0) + financedInsuranceAmount(d);
+  if (drive == null || gst == null) return null;
+  return drive - gst + (moneyValue(d.docFee) ?? 0) + financedInsuranceAmount(d);
+}
+
+/**
+ * The printed total amount financed less what the car and fees need. On Smart Leasing quotes this can hold
+ * financed extras (accessories, covers), Smart's own brokerage, or both (rate study, 2026-12-02: on the quotes
+ * that state their brokerage, the gap matched it to the dollar).
+ */
+export function amountAboveCarAndFees(d: GuidedDraft): number {
+  if (!asksAmountFinanced(d.provider)) return 0;
+  const printed = moneyValue(d.amountFinanced);
+  const carAndFees = carAndFeesAmount(d);
+  if (!printed || carAndFees == null) return 0;
   return Math.max(0, printed - carAndFees);
 }
 
-/** Providers whose quotes itemise optional covers financed with the car. */
+/** The brokerage the reader entered, capped at the gap it explains. It's a cost of the finance, so it stays out of the amount financed. */
+export function brokerageAmount(d: GuidedDraft): number {
+  if (!asksAmountFinanced(d.provider)) return 0;
+  return Math.min(amountAboveCarAndFees(d), Math.max(0, moneyValue(d.brokerage) ?? 0));
+}
+
+/**
+ * Providers whose quotes itemise optional covers financed with the car. Autopia's "additional products"
+ * are paid through the finance line: nothing upfront, no rental or budget line for them (rate study, 2026-12-01).
+ */
 export function asksFinancedCovers(provider: GuidedDraft["provider"]): boolean {
-  return provider === "maxxia" || provider === "oly";
+  return provider === "maxxia" || provider === "oly" || provider === "autopia";
 }
 
 /** Optional covers financed up front. Lease-side only: a cash buyer wouldn't buy them. */
@@ -479,7 +506,7 @@ export function financedInsuranceRunningBasis(d: GuidedDraft): number {
 export function financedExGst(d: GuidedDraft): number | null {
   const p = pricingInputs(d);
   // The extras sit on top of the car and fees, the way Advanced's own financed-amount cell holds them.
-  return p ? financedAmountExGstFromInputs(p) + financedExtrasAmount(d) + financedCoversAmount(d) : null;
+  return p ? financedAmountExGstFromInputs(p) + financedInsuranceAmount(d) + financedExtrasAmount(d) + financedCoversAmount(d) : null;
 }
 
 /** Typical market value at the end of the lease: about 40% of drive-away at 5 years, declining exponentially (as the engine does). */
@@ -1053,7 +1080,7 @@ export function buildInputs(d: GuidedDraft): Inputs | null {
       estMarketValueFromDriveaway(driveaway),
     annualMileageKm: km,
 
-    leaseDocFee: moneyValue(d.docFee)! + financedInsuranceAmount(d),
+    leaseDocFee: moneyValue(d.docFee)!,
     leaseStartDate: d.leaseStartDate,
     leaseDurationYears: leaseYears,
     monthsDeferred: d.monthsDeferred!,
@@ -1104,8 +1131,11 @@ export function buildInputs(d: GuidedDraft): Inputs | null {
 
   // The financed-amount cell is Advanced's own place for anything financed beyond price + fees. The
   // part the reader would have bought anyway is already in the price, so only the rest is added.
-  merged.financedAmountForInterestCalcExGst =
-    financedAmountExGstFromInputs(merged) + (financedExtrasAmount(d) - extrasBoughtAnywayAmount(d)) + financedCoversAmount(d);
+  // Extras financed beyond the car and fees (Smart Leasing's printed total, Maxxia/Oly/Autopia covers) go in
+  // Advanced's own extras box, which its headline rate counts. The part the reader would have bought anyway
+  // is already in the price, so only the rest is added. The reported-amount box then matches.
+  merged.financedExtras = financedInsuranceAmount(d) + Math.max(0, financedExtrasAmount(d) - extrasBoughtAnywayAmount(d)) + financedCoversAmount(d);
+  merged.financedAmountForInterestCalcExGst = financedAmountExGstFromInputs(merged) + merged.financedExtras;
   merged.residualValueExGst = residualExGstEntered(d)!;
   merged.vehicleLeasePerFn = paymentPerFn(d)!;
   return merged;
@@ -1123,7 +1153,7 @@ export const STEP_DRAFT_FIELDS: Partial<Record<StepId, (keyof GuidedDraft)[]>> =
   price: ["baseValue", "driveaway", "remservPriceSource"],
   lease: [
     "leaseYears", "monthsDeferred", "monthsDeferredUnsure", "docFee",
-    "insuranceFinanced", "financedInsurance", "amountFinanced", "financedCovers", "extrasBoughtAnyway", "residual", "residualBasis",
+    "insuranceFinanced", "financedInsurance", "amountFinanced", "brokerage", "financedCovers", "extrasBoughtAnyway", "residual", "residualBasis",
   ],
   payment: ["payment", "paymentPeriod", "paymentBasis", "paymentCorrected", "luxAdj", "luxAdjPeriod", "smartMillarx"],
   running: [

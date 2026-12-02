@@ -66,6 +66,9 @@ const DRIVEAWAY_QUOTE_METHOD = new Set<ProviderId>([
   "easi", "autopia", "clearlease", "customfleet", "spa", "driva", "fingo",
   "toyotafleet", "simplygreen", "vehiclesolutions", "lendly", "leaselab", "nla",
   "insideedge", "statewide",
+  // ORIX: the drive-away is the sum of its price rows (see its pointer). Its residual is set on the capital cost *including* the fee,
+  // so backing the drive-away out of the residual would count the fee twice (owner decision 2026-12-01).
+  "orix",
 ]);
 
 export function showResidualDriveawayHelper(provider: ProviderId | null): boolean {
@@ -108,7 +111,7 @@ export function isNamedProvider(id: ProviderId | null): id is ProviderId {
 }
 
 /** "mileage" has a marked crop and a text line (mileageLine.ts) but no written pointer in the guides. */
-export type GuideField = QuoteKey | "insurance" | "fees" | "mileage" | "financedInsurance" | "amountFinanced" | "financedCovers";
+export type GuideField = QuoteKey | "insurance" | "fees" | "mileage" | "financedInsurance" | "amountFinanced" | "brokerage" | "financedCovers";
 
 export type Pointer = {
   field: GuideField;
@@ -263,7 +266,7 @@ export const GUIDES: ProviderGuide[] = [
         field: "amountFinanced",
         text: "Find “total amount financed” at the start of the same terms clause.",
         boilerplate: true,
-        more: "Optional but worth entering. It includes accessories and covers that aren't itemised on the quote, and they raise the rate you are really paying. We work out the extra from it. Leave it blank if you can't find it.",
+        more: "Optional but worth entering. It can include accessories and covers that aren't itemised on the quote, and Smart's own brokerage. We work out how much sits above the car and fee, then ask how much of it is brokerage. Leave it blank if you can't find it.",
       },
       {
         field: "residual",
@@ -564,7 +567,13 @@ export const GUIDES: ProviderGuide[] = [
       },
       {
         field: "docFee",
-        text: "If you see “autopia setup fee”, enter it as the documentation fee.",
+        text: "Divide “autopia setup fee” by 1.1 and enter that as the documentation fee: it's printed including GST.",
+        more: "On the quotes we've seen it's a round amount plus GST (e.g. $660 = $600 + GST). The calculator wants it excluding GST, like the other figures.",
+      },
+      {
+        field: "financedCovers",
+        text: "Add up the prices under “additional products” (small damage repair, lease protection and so on). Leave blank if that list is empty.",
+        more: "Their prices cover the whole lease. Nothing is paid upfront and there's no budget line for them, so they're repaid through the finance payment.",
       },
       {
         field: "luxAdj",
@@ -742,11 +751,11 @@ export const GUIDES: ProviderGuide[] = [
     seen: "2026-11",
     sources: ["1xp2oq9", "1nnfgrg", "1xo5ufn", "1wb57rl"],
     pointers: [
-      { field: "driveaway", text: "No total printed? Add GST to the car-price rows, then add on-road costs. Confirm the result with ORIX or the dealer.", more: "Add retail price, options and dealer delivery, then subtract discounts. If the discount is printed as a negative amount, add it with its minus sign instead; do not subtract twice. Add GST if those rows are ex GST, then add stamp duty and registration/CTP. “GST not recoverable from Input Tax Credit” is in ORIX's capital cost, but the quote doesn't say whether it is part of the dealer's on-road price. Ask ORIX where it belongs and count it only once. “Capital cost for Vehicle Lease” is an ex-GST financing figure, not the drive-away total.", example: {
+      { field: "driveaway", text: "No drive-away total? Add stamp duty, rego & CTP, Luxury Car Tax and “GST not recoverable” to the FBT base value, as printed (no × 1.1).", more: "The FBT base value already includes GST on the car, so the four rows (the last of them is “GST not recoverable from Input Tax Credit”) are added as they are. If ORIX printed $0 as the FBT base value, use the figure you worked out for that field instead. Don't use “Capital cost for Vehicle Lease”: it leaves out the GST, so it isn't the drive-away price. As a check, the capital cost plus the FBT base value ÷ 11 should give the same total.", example: {
         image: "/assets/images/quote-guide/orix/field-driveaway-parts.webp",
         fullPage: "/assets/images/quote-guide/orix/redacted-price-breakdown.webp",
-        alt: "Redacted ORIX price table with component rows marked 2 and capital cost crossed out",
-        caption: "Field 2 marks the rows used to check an on-road total. The red cross marks the GST-exclusive capital cost, not a printed drive-away price.",
+        alt: "Redacted ORIX price table with the FBT base value and the four on-road rows above it outlined, and the capital cost crossed out",
+        caption: "Drive-away = the FBT base value plus the four outlined rows, as printed. The red cross marks the capital cost, which leaves out GST.",
       } },
       { field: "baseValue", text: "Use printed FBT base (inc GST) if nonzero. If $0, add retail, options and delivery, subtract discounts, then add GST. Confirm.", more: "ORIX incorrectly prints $0 as the FBT base value on some reviewed EV quotes. An FBT exemption does not make the car's cost-based FBT base value zero; a notional taxable value is still calculated for reportable benefits. If the discount is printed as a negative amount, add it with its minus sign instead; do not subtract twice. The pictured car-price rows are ex GST: multiply their net amount by 1.10, and exclude stamp duty and registration/CTP. Ask ORIX to confirm your estimate.", example: {
         image: "/assets/images/quote-guide/orix/field-baseValue-calculation.webp",
@@ -1075,6 +1084,11 @@ export type FieldExample = {
 
 /** Marked examples from a page other than the provider's main sample. */
 const FIELD_EXAMPLES: { id: ProviderId; field: GuideField; example: FieldExample }[] = [
+  { id: "autopia", field: "financedCovers", example: {
+    image: "/assets/images/quote-guide/autopia/field-financedCovers.webp",
+    alt: "Redacted “additional products” list on an Autopia quote, with the three products and their prices outlined",
+    caption: "From a different Autopia quote, prices removed. Add up the outlined prices.",
+  } },
   ...(["driveaway", "term", "payment", "running", "fees", "docFee", "baseValue", "residual", "mileage"] as GuideField[]).map((field) => ({
     id: "insideedge" as const,
     field,
@@ -1104,6 +1118,11 @@ const FIELD_EXAMPLES: { id: ProviderId; field: GuideField; example: FieldExample
     image: "/assets/images/quote-guide/sgfleet/driveaway-example.webp",
     alt: "Redacted SG Fleet Lease details with Vehicle on-road cost and Accessories marked 2",
     caption: "Lease details from an SG Fleet quote, with values removed. The line to use is marked 2.",
+  } },
+  { id: "smartleasing", field: "brokerage", example: {
+    image: "/assets/images/quote-guide/smartleasing/field-brokerage.webp",
+    alt: "Smart Leasing's estimated commissions table from a redacted quote, with the Brokerage Ex GST row ticked",
+    caption: "From a separate Smart Leasing quote, with the value removed. “Brokerage Ex GST” is a yearly figure: multiply it by the lease years. Other Smart quotes state it in the fine print as “equivalent to $X per month”: multiply that by the lease months.",
   } },
   { id: "smartleasing", field: "amountFinanced", example: {
     image: "/assets/images/quote-guide/smartleasing/field-amountFinanced.webp",
@@ -1239,6 +1258,7 @@ export const FIELD_NAMES: Record<GuideField, string> = {
   running: "Running costs", insurance: "Insurance", fees: "Management fees", mileage: "Kilometres per year",
   financedInsurance: "First-year insurance financed up front",
   amountFinanced: "Total amount financed",
+  brokerage: "Brokerage",
   financedCovers: "Optional covers financed up front",
 };
 

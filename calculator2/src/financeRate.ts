@@ -1,5 +1,5 @@
 import type { Inputs } from "@engine/types";
-import { effectiveAnnualRateFromFortnightlyLease, financedAmountExGstFromInputs } from "@engine/effectiveinterest";
+import { effectiveAnnualRateFromFortnightlyLease, financedForRateExGst } from "@engine/effectiveinterest";
 
 /**
  * The finance payment and GST.
@@ -31,7 +31,7 @@ function rateFor(i: Inputs, perFn: number): number {
   try {
     if (perFn <= 0) return NaN;
     return effectiveAnnualRateFromFortnightlyLease({
-      financedAmountExGst: financedAmountExGstFromInputs(i),
+      financedAmountExGst: financedForRateExGst(i),
       residualValueExGst: i.residualValueExGst,
       leaseYears: Math.max(1, Math.min(5, Math.round(i.leaseDurationYears))),
       deferMonths: Math.max(0, Math.round(i.monthsDeferred)),
@@ -54,3 +54,11 @@ export function leaseRates(i: Inputs): { rate: number; asIfPassedOn: number | nu
 }
 
 export const GST_NOT_PASSED_ARTICLE = "https://novatedlease.guide/costs-and-savings/gst-not-passed-on-inflates-eir/";
+
+/** Shown next to the effective interest rate in Guided and Advanced: the calculator assumes payments in advance. */
+export const PAYMENT_TIMING_NOTE =
+  "Our calculator assumes each finance payment is made at the start of its period (\u201cin advance\u201d), as most novated leases are. " +
+  "Some companies appear to work out the interest rate printed on their quote as if payments are made at the end of each period (\u201cin arrears\u201d). " +
+  "That makes their figure about 0.1 to 0.3 percentage points lower than ours: for example, 7.9% on the quote versus 8.1% here. " +
+  "Few quotes say which timing applies, so unless yours states it, we can't tell which matches how your payments will actually be made.\n\n" +
+  "[Read more](https://novatedlease.guide/costs-and-savings/why-nl-interest-looks-high/#payment-timing-in-advance-or-in-arrears)";

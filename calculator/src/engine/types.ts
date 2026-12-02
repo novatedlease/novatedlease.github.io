@@ -45,6 +45,12 @@ export type Inputs = {
   insuranceAnnual: number;
   /** Part of year-one insurance already repaid through finance; spread over the lease for the NL running-cost budget only. */
   insuranceFinancedFirstYear?: number;
+  /**
+   * Genuine extras financed with the car (optional covers, protection products), as printed on the
+   * quote. Counted in the effective rate's financed amount, unlike financedAmountForInterestCalcExGst,
+   * which is the provider-reported figure (Definition 2). Not part of the residual base.
+   */
+  financedExtras?: number;
   managementFeesAnnual: number;
 
   avgAudPerKwh: number;

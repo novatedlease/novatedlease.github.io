@@ -33,18 +33,35 @@ assert petrol_src.size == (1050, 496), 'Review redaction if source dimensions ch
 petrol = petrol_src.crop((0, 0, 490, 348))
 d = ImageDraw.Draw(petrol)
 d.rectangle((362, 36, 465, 336), fill=WHITE)  # every price and the FBT amount
-d.rounded_rectangle((10, 301, 462, 343), radius=5, outline=ORANGE, width=3)
-marker(d, 472, 322, '1')  # printed, nonzero FBT base value
-# For the calculated drive-away, mark the component rows and cross out the
-# GST-exclusive capital cost, which is an attractive but wrong shortcut.
-d.rounded_rectangle((10, 37, 462, 275), radius=5, outline=ORANGE, width=3)
-marker(d, 472, 54, '2')
-d.rounded_rectangle((10, 276, 462, 307), radius=5, outline=ORANGE, width=3)
+d.rounded_rectangle((10, 309, 462, 343), radius=5, outline=ORANGE, width=3)
+marker(d, 472, 326, '1')  # printed, nonzero FBT base value
+# Drive-away = FBT base value (inc GST) + the four rows that are added as printed
+# (stamp duty, registration & CTP, Luxury Car Tax, GST not recoverable). The
+# car-price rows above them are already inside the FBT base value, so they stay
+# unmarked. Cross out the GST-exclusive capital cost, a tempting wrong shortcut.
+d.rounded_rectangle((10, 151, 462, 274), radius=5, outline=ORANGE, width=3)
+marker(d, 472, 168, '2')
+d.rounded_rectangle((10, 277, 462, 305), radius=5, outline=RED, width=2)
 marker(d, 472, 291, avoid=True)
 petrol.save(OUT / 'redacted-price-breakdown.webp', quality=90)
 base = petrol.crop((0, 274, 490, 348))
 base.save(OUT / 'field-baseValue-nonzero.webp', quality=90)
-parts = petrol.crop((0, 0, 490, 315))
+
+# The drive-away view: the same table with the FBT base value and the four
+# added rows both marked 2, joined by "+", and the sum spelled out underneath.
+parts = Image.new('RGB', (490, 412), WHITE)
+parts.paste(petrol_src.crop((0, 0, 490, 348)), (0, 0))
+d = ImageDraw.Draw(parts)
+d.rectangle((362, 36, 465, 346), fill=WHITE)
+d.rounded_rectangle((10, 151, 462, 274), radius=5, outline=ORANGE, width=3)
+marker(d, 472, 168, '2')
+d.rounded_rectangle((10, 309, 462, 343), radius=5, outline=ORANGE, width=3)
+marker(d, 472, 326, '2')
+d.rounded_rectangle((10, 277, 462, 305), radius=5, outline=RED, width=2)
+marker(d, 472, 291, avoid=True)
+d.rectangle((0, 348, 489, 411), fill='#e6f1ff')
+d.text((13, 353), 'Drive-away = add up both outlined boxes', font=CALC_FONT, fill='#064b89')
+d.text((13, 381), 'Add the four rows as printed (no × 1.10)', font=CALC_FONT, fill='#064b89')
 parts.save(OUT / 'field-driveaway-parts.webp', quality=90)
 
 # The focused FBT view groups only the four ex-GST vehicle-price rows. Prices

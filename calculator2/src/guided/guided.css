@@ -159,6 +159,7 @@
 /* Findings */
 .gd-findings { display: flex; flex-direction: column; gap: 8px; margin-top: 10px; }
 .gd-finding { display: flex; gap: 10px; padding: 10px 12px; border-radius: var(--nlc-radius-md); font-size: 13.5px; line-height: 1.45; border: 1px solid; }
+.gd-finding > div { white-space: pre-line; }
 .gd-finding__icon { flex: none; width: 20px; height: 20px; border-radius: 50%; display: grid; place-items: center; font-size: 12px; font-weight: 800; color: #fff; margin-top: 1px; }
 .gd-finding--error { background: var(--nlc-bad-light); border-color: var(--nlc-bad); color: var(--nlc-text); }
 .gd-finding--error .gd-finding__icon { background: var(--nlc-bad); }
