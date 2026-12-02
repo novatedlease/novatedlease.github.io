@@ -71,7 +71,7 @@ Let's test that with the quotes. Car value here is the FBT base value.
 | $75k and over | 133 | 9.4% | 8.3–10.7% | 82% |
 
 
-Across all quotes, cheaper cars pay only a slightly higher rate, by just under a point from the cheapest band to the dearest.
+Across all quotes, the median barely moves: cheaper cars pay just under a point more than the dearest band. As with lease term, the dearer end tells a different story. The top quarter of quotes on cars under $45k starts at about 12.9%, against about 10.7% for cars at $75k and over, and it falls steadily in between.
 
 Looking within each provider shows the same split as lease term. Comparing quotes from the same provider, halving the car's value added about 0.9 points to the rate on average, but that average hides a wide range. For most providers the difference between cheap and dear cars is a point or two at most, and for some it's close to nothing; one provider's rate climbs steeply on cheaper cars. So the fixed-dollar pattern shows up clearly in one provider's quotes, and only faintly in the rest.
 
