@@ -2553,6 +2553,10 @@ body.drawer-open {
 .article-content .rate-prov td, .article-content .rate-prov tbody th { padding: 5px 12px; line-height: 1.25; }
 .article-content .rate-prov td small { line-height: 1.15; margin-top: 1px; }
 .article-content .rate-table table.rate-prov { min-width: 640px; }
+/* Provider column shaded with the rest of its row; same-width digits so figures line up (2026-12-02) */
+.article-content .rate-prov tbody tr:nth-child(even) th { background: var(--color-bg-subtle); }
+.article-content .rate-prov tbody tr:hover th { background: var(--nl-blue-light); }
+.article-content .rate-prov td { font-variant-numeric: tabular-nums; }
 .article-content .rate-grid td.g1 { background: color-mix(in srgb, var(--nl-blue) 10%, transparent); }
 .article-content .rate-grid td.g2 { background: color-mix(in srgb, var(--nl-blue) 24%, transparent); }
 .article-content .rate-grid td.g3 { background: color-mix(in srgb, var(--nl-blue) 42%, transparent); }
