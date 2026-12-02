@@ -29,7 +29,7 @@ Sorted by median rate. The bar shows the middle half of each provider's quotes, 
 
 
 
-Management fee is the median yearly fee ex GST, as printed; the small figures under it are the middle half of that provider's quotes, shown where at least 4 quotes print a fee and they differ. Dollar figures aren't compared by provider: they depend mostly on each provider's mix of car prices and lease lengths, so the rate is the fairer comparison.
+Management fee is the median yearly fee ex GST, as printed; the small figures under it are the middle half of that provider's quotes, shown where at least 4 quotes print a fee and they differ. The management fee is charged separately, alongside the running-cost budget, so it isn't part of the effective interest rate. It comes on top of any commission built into the finance.
 
 ## Car value × lease term
 
