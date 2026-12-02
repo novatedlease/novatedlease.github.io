@@ -48,7 +48,7 @@ export const navigation: NavEntry[] = [
       { label: 'Smartleasing quote: $22,000 cheaper', href: '/costs-and-savings/real-example-smartleasing-22000-cheaper/' },
       { label: '$81k Tesla cost-neutral to $25k Mazda', href: '/costs-and-savings/ev-nl-vs-keeping-petrol-car/' },
       { label: 'The "$70k too low" myth — corrected', href: '/costs-and-savings/low-income-novated-lease-savings/' },
-      { label: 'What 847 real quotes charge', href: '/costs-and-savings/novated-lease-interest-rates-reddit-quotes/', heading: 'Interest Rates' },
+      { label: 'What 846 real quotes charge', href: '/costs-and-savings/novated-lease-interest-rates-reddit-quotes/', heading: 'Interest Rates' },
       { label: 'Why interest rates look high', href: '/costs-and-savings/why-nl-interest-looks-high/' },
       { label: 'Effective rates on short leases & cheap cars', href: '/costs-and-savings/effective-interest-rate-short-leases-cheaper-cars/' },
       { label: 'GST not passed on: 7.9% that costs like 11%', href: '/costs-and-savings/gst-not-passed-on-inflates-eir/' },
