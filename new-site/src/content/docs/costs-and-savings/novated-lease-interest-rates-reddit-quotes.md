@@ -120,7 +120,7 @@ Median effective interest rate by provider and quarter posted, for the 7 provide
 
 ## What disclosed commissions say about the financier's rate
 
-Queensland publishes providers' commissions in a Provider Pricing Fact Sheet on an employee-only site, which we couldn't read; South Australia has no equivalent we found. Some Queensland-style quotes print a finance base rate, a finance commission and a comparison rate anyway. For seven of them, working the rate out from the quote's own figures reproduces its printed comparison rate to within 0.01 percentage points, so the split below can be trusted. (A "point" here is a percentage point: 7.8% to 8.6% is 0.8 points.)
+Queensland publishes providers' commissions in a Provider Pricing Fact Sheet on an employee-only site, which we couldn't read; South Australia has no equivalent we found. Some Queensland-style quotes print a finance base rate, a finance commission and a comparison rate anyway. For seven of them, working the rate out from the quote's own figures reproduces its printed comparison rate to within 0.01 percentage points, so the split below can be trusted. The quotes print the base rate, the commission (in dollars per fortnight, paid by the financier to the provider) and the effective rate; splitting the difference into points is our own calculation. "Commission adds" is what the commission does to the rate. "Timing adds" is the effect of paying at the start of each month, as our rate assumes, rather than at the end, as the base rate assumes. (A "point" here is a percentage point: 7.8% to 8.6% is 0.8 points.)
 
 | Quote | Printed base rate | Commission adds (points) | Timing adds (points) | Customer rate |
 |---|---:|---:|---:|---:|
