@@ -120,18 +120,18 @@ Median effective interest rate by provider and quarter posted, for the 7 provide
 
 ## What disclosed commissions say about the financier's rate
 
-Queensland publishes providers' commissions in a Provider Pricing Fact Sheet on an employee-only site, which we couldn't read; South Australia has no equivalent we found. Some Queensland-style quotes print a finance base rate, a finance commission and a comparison rate anyway. For seven of them, working the rate out from the quote's own figures reproduces its printed comparison rate to within 0.01 percentage points, so the split below can be trusted. The quotes print the base rate, the commission (in dollars per fortnight, paid by the financier to the provider) and the effective rate; splitting the difference into points is our own calculation. "Commission adds" is what the commission does to the rate. "Timing adds" is the effect of paying at the start of each month, as our rate assumes, rather than at the end, as the base rate assumes. (A "point" here is a percentage point: 7.8% to 8.6% is 0.8 points.)
+Queensland publishes providers' commissions in a Provider Pricing Fact Sheet on an employee-only site, which we couldn't read; South Australia has no equivalent we found. Some Queensland-style quotes print a finance base rate, a finance commission and a comparison rate anyway. For seven of them, working the rate out from the quote's own figures reproduces its printed comparison rate to within 0.01 percentage points, so the split below can be trusted. The quotes print the base rate, the commission (in dollars per fortnight, paid by the financier to the provider) and the effective rate; splitting the difference into points is our own calculation. "Commission over the lease" is the printed fortnightly amount times the 130 fortnights of a five-year lease (all seven are five-year quotes), so it's approximate. "Commission adds" is what the commission does to the rate. "Timing adds" is the effect of paying at the start of each month, as our rate assumes, rather than at the end, as the base rate assumes. (A "point" here is a percentage point: 7.8% to 8.6% is 0.8 points.)
 
-| Quote | Printed base rate | Commission adds (points) | Timing adds (points) | Customer rate |
-|---|---:|---:|---:|---:|
-| Qld-style (1ov1e8a) | 7.29% | +0.81 | +0.16 | 8.26% |
-| Easi (1rypagr) | 7.74% | +0.49 | +0.11 | 8.33% |
-| Easi (1s367uc) | 7.74% | +0.57 | +0.12 | 8.44% |
-| EasiFleet (1v9lvr2) | 8.24% | +0.30 | +0.07 | 8.61% |
-| Alliance (1xtccyu) | 8.55% | +0.85 | +0.20 | 9.60% |
-| SPA (1xtccyu) | 7.80% | +0.65 | +0.56 | 9.01% |
-| EasiFleet (1xtccyu) | 8.61% | +0.73 | +0.27 | 9.61% |
-| **Median** | **7.80%** | **+0.65** | **+0.16** | **8.61%** |
+| Quote | Printed base rate | Printed commission per fortnight | Commission over the lease | Commission adds (points) | Timing adds (points) | Customer rate |
+|---|---:|---:|---:|---:|---:|---:|
+| Qld-style (1ov1e8a) | 7.29% | $11.55 | $1,502 | +0.81 | +0.16 | 8.26% |
+| Easi (1rypagr) | 7.74% | $7.50 | $975 | +0.49 | +0.11 | 8.33% |
+| Easi (1s367uc) | 7.74% | $8.83 | $1,148 | +0.57 | +0.12 | 8.44% |
+| EasiFleet (1v9lvr2) | 8.24% | $5.85 | $760 | +0.30 | +0.07 | 8.61% |
+| Alliance (1xtccyu) | 8.55% | $10.18 | $1,323 | +0.85 | +0.20 | 9.60% |
+| SPA (1xtccyu) | 7.80% | $8.15 | $1,060 | +0.65 | +0.56 | 9.01% |
+| EasiFleet (1xtccyu) | 8.61% | $8.84 | $1,149 | +0.73 | +0.27 | 9.61% |
+| **Median** | **7.80%** | **$8.83** | **$1,148** | **+0.65** | **+0.16** | **8.61%** |
 
 On these quotes the financier's own rate is 7.3–8.6% (median 7.8%), not 7%. The customer's rate ends up a median 1.6 points above 7%: about 0.8 of that is the financier's base rate, 0.65 is the disclosed commission and 0.16 is payment timing (the base rate assumes payments at the end of each month, the customer rate at the start). So roughly half of the gap over 7% is not commission.
 
