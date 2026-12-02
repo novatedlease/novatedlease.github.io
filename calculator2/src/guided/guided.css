@@ -318,6 +318,10 @@
 .gd-assumed + .gd-assumed { margin-top: 12px; }
 .gd-assumed__group { font-size: 12px; font-weight: 600; color: var(--nlc-text-muted); margin-bottom: 4px; }
 .gd-headline__rate { margin: 4px 0 0; font-size: 13px; line-height: 1.45; color: var(--nlc-text-muted); font-variant-numeric: tabular-nums; }
+/* Rate study comparison line (components/RateComparison.tsx): under the payment step's rate box, and under the result's rate byline. */
+.gd-rate-compare { margin: -10px 0 18px; font-size: 13px; line-height: 1.45; color: var(--nlc-text-muted); }
+.gd-headline__rate.gd-rate-compare { margin: 2px 0 0; }
+.gd-rate-compare strong { color: var(--nlc-text); }
 .gd-headline__pay-sub { display: block; font-size: 13px; color: var(--nlc-text-muted); }
 .gd-headline__decide { margin: 12px 0 0; padding: 10px 12px; border-left: 3px solid var(--nlc-warn, #d97706); background: var(--nlc-bg-subtle); border-radius: 0 var(--nlc-radius-sm) var(--nlc-radius-sm) 0; font-size: 14px; line-height: 1.5; }
 .gd-headline__caveat { margin: 12px 0 0; font-size: 13px; line-height: 1.5; color: var(--nlc-text-muted); }

@@ -1483,6 +1483,10 @@ details.admonition--collapsible > *:last-child { padding-bottom: 20px !important
 @media (max-width: 580px) {
   .home-status { flex-direction: column; gap: 6px; }
 }
+/* Rate study line above the rules-status line (Dec 2026): blue pill, shared rule between the two */
+.home-status--study .home-status__pill { color: var(--nl-blue); }
+.home-status--study .home-status__dot { background: var(--nl-blue); box-shadow: 0 0 0 3px rgba(11, 92, 171, 0.18); }
+.home-status--study + .home-status { margin-top: 0; border-top: none; }
 
 /* Grid cards */
 .home-grid-cards {

@@ -61,6 +61,7 @@ import { quoteAssumptions } from "./quoteAssumptions";
 import { RUNNING_LAYOUT, runLabelText, runningOrder } from "./runningLayout";
 import { MILEAGE_LINE } from "./mileageLine";
 import { ASSUMED_EFFECTIVE_RATE, evElectricityClaimAnnual } from "../assumptions";
+import { RateComparison } from "../components/RateComparison";
 import { GST_NOT_PASSED_ARTICLE, PAYMENT_TIMING_NOTE, leaseRates } from "../financeRate";
 import { COFFEE_NUDGE_GUIDED_RESULTS_DWELL_MS, noteInputChange } from "../state/engagement";
 import { newQuoteId, safeSaveQuotes, type SavedQuoteV1 } from "../state/savedQuotes";
@@ -1809,6 +1810,9 @@ function PaymentStep({ d, set, f }: StepPropsF) {
             {(diag.rate * 100).toFixed(2)}%
           </span>
         </div>
+      )}
+      {diag?.status === "ok" && diag.rate !== null && (
+        <RateComparison className="gd-rate-compare" ratePct={diag.rate * 100} value={moneyValue(d.baseValue)} leaseYears={d.leaseYears} />
       )}
       <FindingList findings={rateNotes} />
       {luxury && (
@@ -3794,6 +3798,9 @@ function ResultHeadline({
             </>
           )}
         </p>
+      )}
+      {ratePct !== null && Number.isFinite(ratePct) && (
+        <RateComparison className="gd-headline__rate gd-rate-compare" ratePct={ratePct} value={inputs.vehicleBaseValue} leaseYears={leaseYears} assumed={approx} />
       )}
       {/* Not in the saving above: super is still the reader's money, only locked away (UX 3). */}
       {lostSuper >= 50 && (

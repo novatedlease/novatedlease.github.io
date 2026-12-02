@@ -7,6 +7,7 @@ import { SubHead, KV, NoteBox } from "../ui/shared";
 import { useIsMobile } from "../../hooks/useIsMobile";
 import { GST_NOT_PASSED_ARTICLE, PAYMENT_TIMING_NOTE, leaseRates, paymentGstMult } from "../../financeRate";
 import { HIGH_RATE_WARN } from "../../assumptions";
+import { RateComparison } from "../RateComparison";
 
 export type EffectiveInterestReportProps = { inputs: Inputs };
 
@@ -180,6 +181,12 @@ export function EffectiveInterestReport({ inputs }: EffectiveInterestReportProps
             <KV label="Months until first finance payment" value={`${deferMonths} months`} />
             <KV label="Effective annual rate" tooltip={<InfoTooltip text={PAYMENT_TIMING_NOTE} />} value={pct(rateDef1)} bold highlight color="var(--nlc-acc-green)" />
           </div>
+          <RateComparison
+            ratePct={Number.isFinite(rateDef1) ? rateDef1 * 100 : null}
+            value={inputs.vehicleBaseValue}
+            leaseYears={years}
+            style={{ margin: "8px 0 0", fontSize: 12.5, lineHeight: 1.45 }}
+          />
           {asIfRate != null && (
             <NoteBox color="var(--nlc-acc-brown)">
               <strong>GST not passed on:</strong> you pay {money(leaseFn * gstMult)} a fortnight including GST. Someone whose employer passes on GST would pay that
