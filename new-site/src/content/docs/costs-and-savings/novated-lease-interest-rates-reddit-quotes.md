@@ -41,11 +41,17 @@ To see the individual quotes behind a cell, use the [quote lookup](/tools/quote-
 
 ## By lease term
 
-Across all quotes, the median stays within about a point across terms, but short leases have more of the dear ones: the top quarter of 12- and 24-month quotes starts about 2 points higher than at 60 months. That's partly because different providers and cars turn up at different terms. Comparing quotes from the same provider instead, 12-month leases came out about 2 points higher than 60-month ones, and 24-month leases about 1 point higher; 36 and 48 months were within half a point of 60. A fixed dollar margin spread over a shorter lease shows up as a higher rate ([why](/costs-and-savings/effective-interest-rate-short-leases-cheaper-cars/)).
+In [another article](/costs-and-savings/effective-interest-rate-short-leases-cheaper-cars/), I worked through why a short lease can end up with a higher effective interest rate. Suppose a provider wants about the same dollar margin, say $3,000, whether the lease runs for one year or five. Squeezed into one year of repayments, that $3,000 shows up as a much higher rate than the same $3,000 spread over five years.
 
-The dollars above the benchmark still grow with term, because interest runs for longer.
+So what do the quotes say?
 
-"Excess" is the median extra paid over the whole lease compared with the same lease financed at 7% or 8%. A negative figure means the median quote is cheaper than that benchmark.
+The median on its own isn't convincing. It moves around within about a point between 12 and 60 months, with no steady climb towards the short end. The dearer end of each term tells a different story: a quarter of 12- and 24-month quotes come in above about 13%, against about 11.4% for 60-month leases.
+
+Looking within each provider sharpens the picture. Some price every term much the same: SG Fleet's shorter leases, and Smart Leasing's 24- to 48-month ones, sit within about half a point of their 60-month quotes. Others climb as the lease gets shorter: Paywise's 24-month quotes run almost 3 points above its 60-month ones, and ORIX's about 1.6 points.
+
+That fits the idea in the other article. Some providers seem to price to a percentage rate, while others aim for a roughly fixed dollar margin whatever the length of the lease. There are only 29 quotes at 12 months and 61 at 24, so read this as a pattern rather than proof.
+
+In the table, "excess" is the median extra paid over the whole lease compared with the same lease financed at 7% or 8%; a negative figure means the median quote is cheaper than that benchmark. The dollars grow with term even where the rate doesn't, because interest runs for longer.
 
 | Term | Quotes | Median | Middle half | Excess vs 7% | Excess vs 8% | Above 8% |
 |---|---:|---:|---:|---:|---:|---:|
