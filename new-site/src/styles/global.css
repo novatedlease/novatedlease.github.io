@@ -2523,7 +2523,7 @@ body.drawer-open {
 .article-content .rate-table table { margin: 0; min-width: 760px; display: table; }
 .article-content .rate-prov td { white-space: nowrap; vertical-align: middle; }
 .article-content .rate-prov tbody th { background: transparent; color: var(--color-text); text-align: left; white-space: nowrap; border-top: 1px solid var(--color-border); font-size: 0.85rem; }
-.article-content .rate-prov td.rb-cell { width: 24%; min-width: 160px; padding-block: 4px; }
+.article-content .rate-prov td.rb-cell { width: 30%; min-width: 200px; padding-block: 4px; }
 .rb { position: relative; height: 16px; }
 .rb-ref { position: absolute; top: 0; bottom: 0; width: 1px; background: var(--color-text-faint); }
 .rb-ref.r8 { opacity: 0.55; }
