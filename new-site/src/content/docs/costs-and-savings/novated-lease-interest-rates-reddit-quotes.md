@@ -95,16 +95,20 @@ We can only see the prices, not how each provider sets them, and some of the pro
 
 ## By quarter posted
 
-The median rose from about 9% in mid-2025 to about 10% by late 2026. Part of that may reflect financiers' own funding costs, which a fixed 7% or 8% benchmark doesn't follow, so read the later quarters' rates with that in mind. The earliest quarter also has the fewest quotes.
+The median rose from about 9% in mid-2025 to about 10% by late 2026. Over the same period the Reserve Bank cut the cash rate once, to 3.60% in August 2025, then raised it five times from February 2026, reaching 4.85% in November; the table shows when.
 
-| Quarter | Quotes | Median | Middle half | Above 8% |
-|---|---:|---:|---:|---:|
-| 2025 Q3 | 60 | 9.0% | 7.3–10.9% | 62% |
-| 2025 Q4 | 105 | 9.6% | 8.3–11.4% | 81% |
-| 2026 Q1 | 130 | 9.6% | 8.3–11.7% | 80% |
-| 2026 Q2 | 155 | 9.9% | 8.9–11.5% | 92% |
-| 2026 Q3 | 201 | 9.8% | 8.3–11.7% | 79% |
-| 2026 Q4 | 196 | 10.1% | 8.8–12.0% | 91% |
+Novated lease rates moved with it only partly. From the end of 2025 to November 2026 the cash rate rose 1.25 points, while the median quote rose about half a point. And the median rose in late 2025, when the cash rate was falling or flat. Lease finance is generally priced off longer-term market rates, which often move ahead of the cash rate, and a quote may have been issued some weeks before it was posted, so don't expect quarter-by-quarter moves to line up. The fixed 7% and 8% benchmarks don't move at all, so read the later quarters with that in mind. The earliest quarter has the fewest quotes, and the last covers October and November only.
+
+| Quarter | Quotes | Median | Middle half | Above 8% | RBA cash rate |
+|---|---:|---:|---:|---:|---|
+| 2025 Q3 | 60 | 9.0% | 7.3–10.9% | 62% | 3.85% → 3.60% (cut 12 Aug) |
+| 2025 Q4 | 105 | 9.6% | 8.3–11.4% | 81% | 3.60%, unchanged |
+| 2026 Q1 | 130 | 9.6% | 8.3–11.7% | 80% | 3.60% → 4.10% (rises 3 Feb, 17 Mar) |
+| 2026 Q2 | 155 | 9.9% | 8.9–11.5% | 92% | 4.10% → 4.35% (rise 5 May) |
+| 2026 Q3 | 201 | 9.8% | 8.3–11.7% | 79% | 4.35% → 4.60% (rise 29 Sep) |
+| 2026 Q4 | 196 | 10.1% | 8.8–12.0% | 91% | 4.60% → 4.85% (rise 3 Nov) |
+
+Cash rate decisions are dated by the Reserve Bank's announcement; source: [Reserve Bank of Australia, cash rate target](https://www.rba.gov.au/statistics/cash-rate/).
 
 ## What disclosed commissions say about the financier's rate
 
