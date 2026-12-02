@@ -6,7 +6,7 @@ description: "Effective interest rates implied by 847 verified novated lease quo
 
 # What are novated leases really charging? 847 real quotes compared
 
-I worked out the effective interest rate behind the novated lease quotes posted on r/NovatedLeasingAU between July 2025 and November 2026, using the calculator's provider-by-provider quote guides. The questions: what rates are people really paying, how much margin is left over a 7 to 8% funding rate, how do providers compare, and do car price and lease length matter?
+I worked out the effective interest rate behind the novated lease quotes posted on [r/NovatedLeasingAU](https://www.reddit.com/r/NovatedLeasingAU/) between July 2025 and November 2026, using the calculator's provider-by-provider quote guides. The questions: what rates are people really paying, how much margin is left over a 7 to 8% funding rate, how do providers compare, and do car price and lease length matter?
 
 ## The headline figures
 
