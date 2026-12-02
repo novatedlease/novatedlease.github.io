@@ -85,7 +85,7 @@ To see the quotes for a car and lease term like yours, use the [quote lookup](/t
 
 ## Lease term and car value together
 
-Putting the two sections together, the quotes are consistent with three broad ways of pricing:
+Putting the last two sections together, the quotes are consistent with three broad ways of pricing:
 
 - **A roughly fixed dollar margin per lease.** Rates rise on both shorter leases and cheaper cars, while the dollar cost over an 8% loan stays much the same whatever the car or the term.
 - **A margin that grows with the car's price but not with the length of the lease.** Rates rise on shorter leases but barely move with the car's price.
