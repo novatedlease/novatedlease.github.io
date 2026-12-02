@@ -135,20 +135,7 @@ Queensland publishes providers' commissions in a Provider Pricing Fact Sheet on 
 
 On these quotes the financier's own rate is 7.3–8.6% (median 7.8%), not 7%. The customer's rate ends up a median 1.6 points above 7%: about 0.8 of that is the financier's base rate, 0.65 is the disclosed commission and 0.16 is payment timing (the base rate assumes payments at the end of each month, the customer rate at the start). So roughly half of the gap over 7% is not commission.
 
-## Why 7% and 8% are used as the benchmark
-
-The headline's two extra-cost figures, over 7% and over 8%, are a rough stand-in for how much margin is built into a lease. They only mean something if the financier's own cost of money really sits around 7 to 8%, so here is the evidence for that.
-
-- **The cheapest quotes sit at about 7.2 to 7.8%.** Commonwealth Bank (median 7.2%), Toyota Fleet (7.6%), Driva (7.7%) and ORIX (7.8%) are the lowest-priced providers in the tables, and the lower end of ORIX's quotes reaches 6.9%. Only about 1 in 38 verified quotes is priced below 7%, and about 1 in 6 below 8%. A provider selling a lease with any margin at all is unlikely to be pricing far below its own cost of funds, so the true base rate is probably no higher than this region, and may be lower.
-- **Disclosed Queensland quotes show the financier's rate directly.** In the seven quotes [above](#what-disclosed-commissions-say-about-the-financiers-rate), the printed base rate runs from 7.29% to 8.61% (median 7.80%).
-- **What that implies.** About half the gap above 7% is the financier's own cost of money, so the extra cost over 7% overstates what the provider adds, and the extra cost over 8% is closer to the commission and fees layered on top. For any one quote the truth probably sits between the two, which is why both are given.
-
-Caveats:
-
-- The Queensland sample is only seven quotes.
-- The printed base rate may already include a financier margin, so it is an upper bound on the true cost of funds, which is another reason the base rate could be below 8%.
-- That extra cost is a gross figure that may be shared between the provider and the financier. Management fees, insurance commissions and add-on mark-ups come on top and are not captured by it.
-- Other providers (Smart Leasing, Maxxia, RemServ) print brokerage differently, so I haven't been able to repeat the Queensland back-calculation for them.
+Financiers' own rates aren't all the same, either. People in the industry I've spoken to put the base rate charged by different financiers anywhere from the low 7s to the mid 8s, which matches the range on these quotes. Some providers work with only some financiers, and financiers differ in how strictly they approve a lease: those with a higher base rate are said to approve applicants more readily. So part of the gap between providers, and between one person's quote and another's, may come from the financier behind the lease and how readily it approves, not only from the provider's margin.
 
 <!--yourquote:start-->
 ## What this means for your own quote
@@ -171,7 +158,7 @@ From the images posted to the subreddit to the quotes in the tables:
 - **Amount financed and payment timing.** Where a quote prints the amount financed and it fits the residual, that figure is used. Otherwise it is worked out the way the calculator does: the residual divided by the ATO residual percentage for the term (or by the residual percentage the quote prints, where it differs: 3 quotes), plus the documentation fee. Payments are taken as made at the start of each month, with the first one two months after the lease starts (the calculator's default), unless the quote says otherwise, for example with a payment count ("payable as 58 payments") or "in arrears". Where a payment is the amount of each payment actually made rather than an average over the whole term, and the quote's own printed rate confirms it, it is taken that way (13 quotes). A brokerage that a quote states inside its amount financed is taken off: it's a cost of the finance, not something financed (see [Corrections](#corrections)). Rules for particular providers are in the [provider notes](#provider-notes).
 - **Provider.** The provider is taken from the quote or the post. Where neither names it, the quote's layout was compared with quotes that do (for example Paywise's “Clipped Assist” rows, or Commonwealth Bank's asset finance form), and each match was checked by eye: 82 quotes were identified this way. The other 17 count in the overall figures but not in the provider table.
 - **Car value.** The car-value tables use the FBT base value. 739 quotes print it. For another 42 it's worked out from figures printed on the quote, the way the calculator's Guided mode tells readers to (for example the "GST savings on car" × 11 on SG Fleet quotes). The 66 quotes with neither are left out of the car-value tables and the grid, but counted everywhere else.
-- **Benchmarks.** 7% and 8% bracket the likely funding cost; see [Why 7% and 8% are used as the benchmark](#why-7-and-8-are-used-as-the-benchmark).
+- **Benchmarks.** 7% and 8% stand in for the financier's own cost of money. The cheapest providers' median rates sit at 7.2–7.8%, and the Queensland quotes that disclose it show a financier's base rate of 7.3–8.6% ([details](#what-disclosed-commissions-say-about-the-financiers-rate)). So the extra cost over 8% is closer to the provider's commission and fees, and the extra cost over 7% overstates them. Neither captures management fees or insurance commissions, which come on top.
 
 <details class="rate-tech"><summary>Technical details</summary>
 
