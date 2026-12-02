@@ -59,7 +59,7 @@ That fits the idea in the other article. Some providers seem to price to a perce
 
 ## By car value
 
-Car value is the FBT base value. Cheaper cars pay a slightly higher rate; dearer cars pay more dollars. Comparing quotes from the same provider, halving the car's value added about 0.9 points to the rate on average. The effect was strongest in the Easi, Paywise and Autopia quotes, and the SG Fleet quotes showed little. To see the quotes for a car and lease term like yours, use the [quote lookup](/tools/quote-lookup/).
+Car value here is the FBT base value. Across all quotes, cheaper cars pay a slightly higher rate, by just under a point from the cheapest band to the dearest.
 
 | Car value | Quotes | Median | Middle half | Above 8% |
 |---|---:|---:|---:|---:|
@@ -67,6 +67,17 @@ Car value is the FBT base value. Cheaper cars pay a slightly higher rate; dearer
 | $45k–60k | 246 | 10.0% | 8.6–11.9% | 86% |
 | $60k–75k | 236 | 9.7% | 8.3–11.4% | 82% |
 | $75k and over | 133 | 9.4% | 8.3–10.7% | 82% |
+
+
+Looking within each provider shows the same split as lease term. Comparing quotes from the same provider, halving the car's value added about 0.9 points to the rate on average, but that average hides a wide range: some providers charge much the same rate whatever the car's price, while for others the rate climbs noticeably on cheaper cars. That fits the same idea of a margin set in dollars rather than as a rate, since the same dollar margin is a bigger share of a cheaper car.
+
+<!--provvalue:start-->
+<div class="rate-table"><table class="rate-grid rate-provvalue"><thead><tr><th>Provider</th><th>Under $45k</th><th>$45k–60k</th><th>$60k–75k</th><th>$75k and over</th></tr></thead><tbody><tr><th scope="row">ORIX</th><td class="g g1">7.9%<small>n=5</small></td><td class="g g1">9.1%<small>n=5</small></td><td class="g g1">6.9%<small>n=5</small></td><td class="g thin">6.8%<small>n=2</small></td></tr><tr><th scope="row">SG Fleet</th><td class="g g1">9.1%<small>n=29</small></td><td class="g g1">8.8%<small>n=43</small></td><td class="g g1">8.3%<small>n=51</small></td><td class="g g1">8.9%<small>n=28</small></td></tr><tr><th scope="row">FleetPartners</th><td class="g g1">9.2%<small>n=8</small></td><td class="g g1">8.1%<small>n=7</small></td><td class="g g1">9.0%<small>n=11</small></td><td class="g g2">9.3%<small>n=8</small></td></tr><tr><th scope="row">Smart Leasing</th><td class="g g2">9.8%<small>n=30</small></td><td class="g g2">10.2%<small>n=43</small></td><td class="g g2">9.7%<small>n=52</small></td><td class="g g1">8.8%<small>n=22</small></td></tr><tr><th scope="row">NLA</th><td class="g g3">10.6%<small>n=8</small></td><td class="g g2">9.9%<small>n=13</small></td><td class="g g2">10.0%<small>n=11</small></td><td class="g g3">10.6%<small>n=5</small></td></tr><tr><th scope="row">Maxxia</th><td class="g g3">11.9%<small>n=5</small></td><td class="g g3">11.9%<small>n=9</small></td><td class="g g3">11.3%<small>n=19</small></td><td class="g g3">10.9%<small>n=9</small></td></tr><tr><th scope="row">Flare</th><td class="g g3">12.8%<small>n=11</small></td><td class="g g3">11.5%<small>n=13</small></td><td class="g g3">11.5%<small>n=15</small></td><td class="g thin">11.1%<small>n=4</small></td></tr><tr><th scope="row">Paywise</th><td class="g g3">15.1%<small>n=13</small></td><td class="g g3">12.9%<small>n=21</small></td><td class="g g3">11.7%<small>n=9</small></td><td class="g g3">10.8%<small>n=10</small></td></tr></tbody></table></div>
+
+Median effective interest rate by provider and car value (FBT base value), for the 8 providers with at least 5 quotes in at least three of the four bands. Darker cells mean a higher rate (light: under 9.25%, mid: 9.25 to 10.25%, dark: above 10.25%); cells with fewer than 5 quotes are shown faded.
+<!--provvalue:end-->
+
+To see the quotes for a car and lease term like yours, use the [quote lookup](/tools/quote-lookup/).
 
 ## By quarter posted
 
