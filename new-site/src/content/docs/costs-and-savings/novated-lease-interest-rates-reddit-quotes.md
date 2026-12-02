@@ -50,10 +50,10 @@ The dollars above the benchmark still grow with term, because interest runs for 
 | Term | Quotes | Median | Middle half | Excess vs 7% | Excess vs 8% | Above 8% |
 |---|---:|---:|---:|---:|---:|---:|
 | 12 months | 29 | 10.6% | 9.0–13.7% | $1,315 | $777 | 83% |
-| 24 months | 61 | 9.6% | 8.3–13.2% | $2,400 | $1,363 | 82% |
+| 24 months | 61 | 9.6% | 8.3–13.2% | $2,348 | $1,363 | 82% |
 | 36 months | 186 | 10.2% | 8.5–12.2% | $3,755 | $2,789 | 83% |
-| 48 months | 85 | 9.5% | 8.3–10.8% | $4,442 | $2,709 | 85% |
-| 60 months | 487 | 9.7% | 8.5–11.4% | $5,250 | $3,349 | 84% |
+| 48 months | 85 | 9.5% | 8.3–10.8% | $4,442 | $2,698 | 85% |
+| 60 months | 487 | 9.7% | 8.5–11.4% | $5,232 | $3,293 | 84% |
 
 <!--boxplot:start-->
 <figure class="boxfig"><svg class="boxplot" viewBox="0 0 760 270" role="img" aria-label="Box plot of effective interest rate by lease term: median between 9.5 and 10.5 percent at every term, with a long upper tail, longest for 12 and 24 months of outliers up to 20 percent or more."><line class="bx-grid" x1="116.5" y1="14" x2="116.5" y2="244"/><text class="bx-axis" x="116.5" y="262" text-anchor="middle">5%</text><line class="bx-grid" x1="279.0" y1="14" x2="279.0" y2="244"/><text class="bx-axis" x="279.0" y="262" text-anchor="middle">10%</text><line class="bx-grid" x1="441.5" y1="14" x2="441.5" y2="244"/><text class="bx-axis" x="441.5" y="262" text-anchor="middle">15%</text><line class="bx-grid" x1="604.0" y1="14" x2="604.0" y2="244"/><text class="bx-axis" x="604.0" y="262" text-anchor="middle">20%</text><line class="bx-ref" x1="181.5" y1="14" x2="181.5" y2="244"/><line class="bx-ref r8" x1="214.0" y1="14" x2="214.0" y2="244"/><text class="bx-label" x="72" y="40" text-anchor="end">12 months</text><text class="bx-n" x="72" y="53" text-anchor="end">n=29</text><line class="bx-whisk" x1="156.1" y1="36" x2="621.5" y2="36"/><line class="bx-whisk" x1="156.1" y1="30" x2="156.1" y2="42"/><line class="bx-whisk" x1="621.5" y1="30" x2="621.5" y2="42"/><rect class="bx-box" x="246.2" y="25" width="152.4" height="22" rx="3"/><line class="bx-med" x1="297.1" y1="25" x2="297.1" y2="47"/><circle class="bx-dot" cx="651.9" cy="36" r="3"><title>21.5%</title></circle><circle class="bx-dot" cx="734.0" cy="36" r="3"><title>24.6%</title></circle><text class="bx-label" x="72" y="86" text-anchor="end">24 months</text><text class="bx-n" x="72" y="99" text-anchor="end">n=61</text><line class="bx-whisk" x1="159.9" y1="82" x2="600.8" y2="82"/><line class="bx-whisk" x1="159.9" y1="76" x2="159.9" y2="88"/><line class="bx-whisk" x1="600.8" y1="76" x2="600.8" y2="88"/><rect class="bx-box" x="222.4" y="71" width="158.9" height="22" rx="3"/><line class="bx-med" x1="266.7" y1="71" x2="266.7" y2="93"/><text class="bx-label" x="72" y="132" text-anchor="end">36 months</text><text class="bx-n" x="72" y="145" text-anchor="end">n=186</text><line class="bx-whisk" x1="147.0" y1="128" x2="476.6" y2="128"/><line class="bx-whisk" x1="147.0" y1="122" x2="147.0" y2="134"/><line class="bx-whisk" x1="476.6" y1="122" x2="476.6" y2="134"/><rect class="bx-box" x="230.6" y="117" width="120.2" height="22" rx="3"/><line class="bx-med" x1="286.0" y1="117" x2="286.0" y2="139"/><circle class="bx-dot" cx="598.4" cy="128" r="3"><title>19.8%</title></circle><text class="bx-label" x="72" y="178" text-anchor="end">48 months</text><text class="bx-n" x="72" y="191" text-anchor="end">n=85</text><line class="bx-whisk" x1="174.7" y1="174" x2="418.6" y2="174"/><line class="bx-whisk" x1="174.7" y1="168" x2="174.7" y2="180"/><line class="bx-whisk" x1="418.6" y1="168" x2="418.6" y2="180"/><rect class="bx-box" x="224.2" y="163" width="82.1" height="22" rx="3"/><line class="bx-med" x1="264.0" y1="163" x2="264.0" y2="185"/><text class="bx-label" x="72" y="224" text-anchor="end">60 months</text><text class="bx-n" x="72" y="237" text-anchor="end">n=487</text><line class="bx-whisk" x1="154.1" y1="220" x2="455.3" y2="220"/><line class="bx-whisk" x1="154.1" y1="214" x2="154.1" y2="226"/><line class="bx-whisk" x1="455.3" y1="214" x2="455.3" y2="226"/><rect class="bx-box" x="230.3" y="209" width="93.5" height="22" rx="3"/><line class="bx-med" x1="267.8" y1="209" x2="267.8" y2="231"/><circle class="bx-dot" cx="471.1" cy="220" r="3"><title>15.9%</title></circle><circle class="bx-dot" cx="471.2" cy="220" r="3"><title>15.9%</title></circle><circle class="bx-dot" cx="504.9" cy="220" r="3"><title>17.0%</title></circle><circle class="bx-dot" cx="520.5" cy="220" r="3"><title>17.4%</title></circle></svg><figcaption>Each box covers the middle half of that term's quotes, the dark line is the median, and the whiskers reach the most extreme quote within 1.5 box-widths. Dots are individual quotes beyond that. Grey lines mark 7% and 8%.</figcaption></figure>
@@ -65,9 +65,9 @@ Car value is the FBT base value. Cheaper cars pay a slightly higher rate; dearer
 
 | Car value | Quotes | Median | Middle half | Excess vs 7% | Excess vs 8% | Above 8% |
 |---|---:|---:|---:|---:|---:|---:|
-| Under $45k | 166 | 10.2% | 8.8–12.9% | $2,933 | $2,107 | 86% |
-| $45k–60k | 246 | 10.1% | 8.6–11.9% | $4,505 | $2,899 | 86% |
-| $60k–75k | 237 | 9.7% | 8.3–11.4% | $5,390 | $3,296 | 82% |
+| Under $45k | 166 | 10.2% | 8.8–12.9% | $2,894 | $2,104 | 86% |
+| $45k–60k | 246 | 10.1% | 8.6–11.9% | $4,477 | $2,899 | 86% |
+| $60k–75k | 237 | 9.7% | 8.3–11.4% | $5,329 | $3,214 | 82% |
 | $75k and over | 133 | 9.4% | 8.3–10.7% | $5,930 | $3,711 | 82% |
 
 ## By quarter posted
@@ -79,8 +79,8 @@ The median rose from just under 9% in the second half of 2025 to about 10% by la
 | 2025 Q3 | 60 | 9.0% | 7.3–11.9% | $2,905 | $1,516 | 62% |
 | 2025 Q4 | 105 | 9.6% | 8.3–11.4% | $4,302 | $2,498 | 81% |
 | 2026 Q1 | 130 | 9.6% | 8.3–11.7% | $3,552 | $2,146 | 80% |
-| 2026 Q2 | 155 | 9.9% | 8.9–11.5% | $5,118 | $3,523 | 92% |
-| 2026 Q3 | 202 | 9.8% | 8.3–11.7% | $4,615 | $3,089 | 79% |
+| 2026 Q2 | 155 | 9.9% | 8.9–11.5% | $5,116 | $3,436 | 92% |
+| 2026 Q3 | 202 | 9.8% | 8.3–11.7% | $4,566 | $2,885 | 79% |
 | 2026 Q4 | 196 | 10.1% | 8.8–12.0% | $4,815 | $3,126 | 91% |
 
 ## What disclosed commissions say about the financier's rate
