@@ -45,6 +45,16 @@ In [another article](/costs-and-savings/effective-interest-rate-short-leases-che
 
 So what do the quotes say?
 
+| Term | Quotes | Median | Middle half | Excess vs 7% | Excess vs 8% | Above 8% |
+|---|---:|---:|---:|---:|---:|---:|
+| 12 months | 29 | 10.6% | 9.0–13.7% | $1,315 | $777 | 83% |
+| 24 months | 61 | 9.6% | 8.3–13.2% | $2,348 | $1,363 | 82% |
+| 36 months | 186 | 10.2% | 8.5–12.2% | $3,755 | $2,789 | 83% |
+| 48 months | 85 | 9.5% | 8.3–10.6% | $4,442 | $2,698 | 85% |
+| 60 months | 486 | 9.7% | 8.5–11.4% | $5,219 | $3,289 | 84% |
+
+"Excess" is the median extra paid over the whole lease compared with the same lease financed at 7% or 8%; a negative figure means the median quote is cheaper than that benchmark. The dollars grow with term even where the rate doesn't, because interest runs for longer.
+
 The median on its own isn't convincing. It moves around within about a point between 12 and 60 months, with no steady climb towards the short end. The dearer end of each term tells a different story: a quarter of 12- and 24-month quotes come in above about 13%, against about 11.4% for 60-month leases.
 
 Looking within each provider sharpens the picture. Some price every term much the same: SG Fleet's shorter leases, and Smart Leasing's 24- to 48-month ones, sit within about half a point of their 60-month quotes. Others climb as the lease gets shorter: Paywise's 24-month quotes run almost 3 points above its 60-month ones, and ORIX's about 1.6 points.
@@ -56,17 +66,6 @@ Median effective interest rate by provider and lease term, for the 10 providers 
 <!--provterm:end-->
 
 That fits the idea in the other article. Some providers seem to price to a percentage rate, while others aim for a roughly fixed dollar margin whatever the length of the lease. There are only 29 quotes at 12 months and 61 at 24, so read this as a pattern rather than proof.
-
-In the table below, "excess" is the median extra paid over the whole lease compared with the same lease financed at 7% or 8%; a negative figure means the median quote is cheaper than that benchmark. The dollars grow with term even where the rate doesn't, because interest runs for longer.
-
-| Term | Quotes | Median | Middle half | Excess vs 7% | Excess vs 8% | Above 8% |
-|---|---:|---:|---:|---:|---:|---:|
-| 12 months | 29 | 10.6% | 9.0–13.7% | $1,315 | $777 | 83% |
-| 24 months | 61 | 9.6% | 8.3–13.2% | $2,348 | $1,363 | 82% |
-| 36 months | 186 | 10.2% | 8.5–12.2% | $3,755 | $2,789 | 83% |
-| 48 months | 85 | 9.5% | 8.3–10.6% | $4,442 | $2,698 | 85% |
-| 60 months | 486 | 9.7% | 8.5–11.4% | $5,219 | $3,289 | 84% |
-
 
 ## By car value
 
