@@ -83,6 +83,16 @@ Median effective interest rate by provider and car value (FBT base value), for t
 
 To see the quotes for a car and lease term like yours, use the [quote lookup](/tools/quote-lookup/).
 
+## Lease term and car value together
+
+Putting the two sections together, the quotes are consistent with three broad ways of pricing:
+
+- **A roughly fixed dollar margin per lease.** Rates rise on both shorter leases and cheaper cars, while the dollar cost over an 8% loan stays much the same whatever the car or the term.
+- **A margin that grows with the car's price but not with the length of the lease.** Rates rise on shorter leases but barely move with the car's price.
+- **A target rate.** Rates stay much the same whatever the term or the car. Most providers look like this.
+
+We can only see the prices, not how each provider sets them, and some of the provider-by-term cells hold only a handful of quotes. So treat this as a reading of the patterns, not a statement of any provider's pricing policy.
+
 ## By quarter posted
 
 The median rose from about 9% in mid-2025 to about 10% by late 2026. Part of that may reflect financiers' own funding costs, which a fixed 7% or 8% benchmark doesn't follow, so read the later quarters' rates with that in mind. The earliest quarter also has the fewest quotes.
