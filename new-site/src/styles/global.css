@@ -2529,6 +2529,11 @@ body.drawer-open {
 .rb-ref.r8 { opacity: 0.55; }
 .rb-iqr { position: absolute; top: 5px; height: 6px; border-radius: 3px; background: var(--nl-blue-mid); }
 .rb-med { position: absolute; top: 1px; width: 3px; height: 14px; margin-left: -1px; border-radius: 2px; background: var(--nl-blue); }
+/* One faint dot per quote behind the middle-half bar; quotes outside 5–15% sit at the edge, slightly stronger (2026-12-02) */
+.rb-dot { position: absolute; top: 5px; width: 6px; height: 6px; margin-left: -3px; border-radius: 50%; background: var(--nl-blue); opacity: 0.16; }
+.rb-dot.out { opacity: 0.45; }
+.rb-iqr, .rb-med { z-index: 1; }
+.rb-iqr { background: color-mix(in srgb, var(--color-text) 38%, transparent); box-shadow: 0 0 0 1px color-mix(in srgb, var(--color-bg) 60%, transparent); }
 .article-content .rate-prov tr.axisrow td { padding-block: 0 6px; border-top: 0; background: transparent; }
 .article-content .rate-prov tr.axisrow:hover td { background: transparent; }
 .rate-prov .axis { position: relative; height: 16px; font-family: var(--font-mono); font-size: 10.5px; color: var(--color-text-muted); }
