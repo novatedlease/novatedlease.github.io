@@ -25,9 +25,7 @@ A reader leased a new Zeekr EV through a workplace that deals with **only one no
 
 Same car, same five-year term. The final quote costs **$22,265 less** over the lease than the first.
 
-The rates count Smart's brokerage as a cost of the finance, not as something financed for him, and they match the comparison rates printed on Smart's own quotes.[^brokerage]
-
-[^brokerage]: Smart builds its brokerage into the "total amount financed" on its quotes and states it in the terms: $97.29 a month on quote 1, $34.66 on quote 2 and $21.43 on quote 3 ($5,837, $2,080 and $1,286 over five years). An earlier version of this article counted the brokerage as part of the amount financed, which made the rates look lower: 10.79%, 10.79% and 7.30%. The dollar costs were not affected.
+The rates count Smart's brokerage as a cost of the finance, not as something financed for him, and they match the comparison rates printed on Smart's own quotes.
 [^cash]: The cash row counts money spent, but has not yet included the impact of home loan interest. Counting his home-loan offset (6.22%), paying cash costs about **$18,700 more in interest** over the five years, so the final quote comes out about $34,100 ahead of cash, not $15,400.
 
 Not all of the $22,265 is a real saving:
