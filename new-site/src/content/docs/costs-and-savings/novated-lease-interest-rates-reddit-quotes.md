@@ -41,7 +41,7 @@ To see the individual quotes behind a cell, use the [quote lookup](/tools/quote-
 
 ## By lease term
 
-Across all quotes, the median barely moves with term, but short leases have more of the dear ones: the top quarter of 12- and 24-month quotes starts higher than at 60 months. That's partly because different providers and cars turn up at different terms. Comparing quotes from the same provider instead, 12-month leases came out about 1 to 2 points higher than 60-month ones, and 24-month leases about 0.8 points higher; 36 and 48 months were about the same as 60. A fixed dollar margin spread over a shorter lease shows up as a higher rate ([why](/costs-and-savings/effective-interest-rate-short-leases-cheaper-cars/)).
+Across all quotes, the median stays within about a point across terms, but short leases have more of the dear ones: the top quarter of 12- and 24-month quotes starts about 2 points higher than at 60 months. That's partly because different providers and cars turn up at different terms. Comparing quotes from the same provider instead, 12-month leases came out about 2 points higher than 60-month ones, and 24-month leases about 1 point higher; 36 and 48 months were within half a point of 60. A fixed dollar margin spread over a shorter lease shows up as a higher rate ([why](/costs-and-savings/effective-interest-rate-short-leases-cheaper-cars/)).
 
 The dollars above the benchmark still grow with term, because interest runs for longer.
 
@@ -61,7 +61,7 @@ The dollars above the benchmark still grow with term, because interest runs for 
 
 ## By car value
 
-Car value is the FBT base value. Cheaper cars pay a slightly higher rate; dearer cars pay more dollars. Comparing quotes from the same provider, halving the car's value added about 0.9 points to the rate on average. The effect was strongest in the Paywise, Easi and Alliance quotes, and the SG Fleet quotes showed none.
+Car value is the FBT base value. Cheaper cars pay a slightly higher rate; dearer cars pay more dollars. Comparing quotes from the same provider, halving the car's value added about 0.9 points to the rate on average. The effect was strongest in the Easi, Paywise and Autopia quotes, and the SG Fleet quotes showed little.
 
 | Car value | Quotes | Median | Middle half | Excess vs 7% | Excess vs 8% | Above 8% |
 |---|---:|---:|---:|---:|---:|---:|
@@ -72,7 +72,7 @@ Car value is the FBT base value. Cheaper cars pay a slightly higher rate; dearer
 
 ## By quarter posted
 
-The median rose from just under 9% in the second half of 2025 to about 10% by late 2026. Part of that may reflect financiers' own funding costs, which a fixed 7% or 8% benchmark doesn't follow, so read the later quarters' excess with that in mind. The earliest quarter also has the fewest quotes.
+The median rose from about 9% in mid-2025 to about 10% by late 2026. Part of that may reflect financiers' own funding costs, which a fixed 7% or 8% benchmark doesn't follow, so read the later quarters' excess with that in mind. The earliest quarter also has the fewest quotes.
 
 | Quarter | Quotes | Median | Middle half | Excess vs 7% | Excess vs 8% | Above 8% |
 |---|---:|---:|---:|---:|---:|---:|
