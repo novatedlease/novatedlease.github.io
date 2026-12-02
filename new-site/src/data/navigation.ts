@@ -23,7 +23,7 @@ export const navigation: NavEntry[] = [
       { label: 'Novated Lease Calculator', href: '/calculator/' },
       { label: 'Employer BYO Checker', href: '/tools/byo-employer-check/', heading: 'Other Tools' },
       { label: 'Checklist', href: '/tools/checklist/' },
-      { label: 'Real Quotes for Your Car', href: '/tools/quote-lookup/' },
+      { label: 'Find Similar Quotes', href: '/tools/quote-lookup/' },
     ],
   },
   {
