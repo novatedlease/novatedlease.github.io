@@ -97,7 +97,7 @@ We can only see the prices, not how each provider sets them, and some of the pro
 
 The median rose from about 9% in mid-2025 to about 10% by late 2026. Over the same period the Reserve Bank cut the cash rate once, to 3.60% in August 2025, then raised it five times from February 2026, reaching 4.85% in November; the table shows when.
 
-Novated lease rates moved with it only partly. From the end of 2025 to November 2026 the cash rate rose 1.25 points, while the median quote rose about half a point. And the median rose in late 2025, when the cash rate was falling or flat. Lease finance is generally priced off longer-term market rates, which often move ahead of the cash rate, and a quote may have been issued some weeks before it was posted, so don't expect quarter-by-quarter moves to line up. The fixed 7% and 8% benchmarks don't move at all, so read the later quarters with that in mind. The earliest quarter has the fewest quotes, and the last covers October and November only.
+Novated lease rates moved with it only partly. From the end of 2025 to November 2026 the cash rate rose 1.25 points, while the median quote rose about half a point. And the median rose in late 2025, when the cash rate was falling or flat. Lease finance is generally priced off longer-term market rates, which often move ahead of the cash rate, and a quote may have been issued some weeks before it was posted, so don't expect quarter-by-quarter moves to line up. The earliest quarter has the fewest quotes, and the last covers October and November only.
 
 | Quarter | Quotes | Median | Middle half | Above 8% | RBA cash rate |
 |---|---:|---:|---:|---:|---|
