@@ -150,13 +150,11 @@ Median effective interest rate by provider and quarter posted, for the 7 provide
 
 ## What disclosed commissions say about the financier's rate
 
-**In short: on the 18 quotes that state the provider's brokerage in dollars, it adds about 0.7 of a point to the rate. What's left, roughly the financier's own rate, is 7.4–8.6%.**
+**In short: on the 18 quotes that state the provider's brokerage in dollars, it adds about 0.7 percentage points to the rate. What's left, roughly the financier's own rate, is 7.4–8.6%.**
 
 On these quotes, the finance payment reflects two charges on top of repaying the car: the financier's charge for lending the money, and the novated lease provider's commission for arranging the finance. We use that single payment, the amount financed and the residual to calculate the customer's effective interest rate.
 
-Quotes for Queensland Government employees have to include a standard disclosure: the finance rate, and the brokerage and any commission the provider earns from the finance, in dollars per fortnight. One provider's version reads: “The quote includes finance brokerage of $14.64 inc GST per fortnight and a commission of $0.00 inc GST per fortnight from relevant suppliers.” Some providers print the same wording for other employers. 18 quotes in this study show it: 9 from SPA, 5 from Easi, 3 from Alliance, 1 from Smart Leasing.
-
-Because these quotes state the brokerage in dollars, we can take it out of the finance payment and work out a “rate before brokerage” on the same basis as the customer EIR. The printed finance rate is shown for reference.[^printed-finance-rate] Most quotes print brokerage per fortnight; one prints a total for the lease. “Brokerage over the lease” converts the fortnightly amounts to approximate lease totals, rounded to the nearest $10. (A “point” here is a percentage point: 7.8% to 8.6% is 0.8 points.)
+Queensland Government requires its panel providers to use a standard Quote Summary Table. The 18 quotes below disclose brokerage or commission in dollars, and most also print a finance rate.[^printed-finance-rate] That lets us estimate the financier's rate before brokerage and see how much the novated lease provider earns from the finance on each quote. It also gives a rough idea of what brokerage might look like elsewhere in Australia, though we cannot tell what another provider earns without knowing the base rate charged by that provider's financier.
 
 | Quote | Posted | Term | Printed finance rate | Brokerage as printed | Brokerage over the lease | Rate before brokerage (ours) | Customer EIR (ours) |
 |---|---|---:|---:|---:|---:|---:|---:|
