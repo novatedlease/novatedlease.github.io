@@ -745,7 +745,12 @@ export const GUIDES: ProviderGuide[] = [
     sources: ["1xob46m"],
     pointers: [
       { field: "luxAdj", text: "If you see “Luxury Car Charge” under “Package Inclusions”, that's this line." },
-      { field: "driveaway", text: "Can’t find a drive-away total? Use the dealer’s full on-road price including GST, or work it out from the residual." },
+      {
+        field: "driveaway",
+        text: "Paywise quotes don't show a drive-away total. Get it from your car invoice, or work it out from the residual.",
+        more: "Use the dealer's full on-road price including GST. Do not substitute the FBT value, a GST saving or a lease payment.",
+        notShown: true,
+      },
       { field: "baseValue", text: "If you see “FBT value”, that's the FBT base value." },
       { field: "payment", text: "Use “Lease Payment” under “Package Inclusions (ex. GST) – Fortnightly”, not the package total. If you see “(ex. GST)”, choose Excluding GST.", more: "Enter it per fortnight. The package total adds running costs and fees." },
       { field: "fees", text: "If you see separate “Lease Management” and “Salary Packaging” lines, add both under lease management fees using the quote's period." },

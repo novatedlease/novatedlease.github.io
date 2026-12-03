@@ -37,6 +37,7 @@ Nothing on the Paywise quotes we checked looked easy to misread. The table below
 <!-- provider-missing:begin -->
 ## If a figure isn't on your quote
 
+- **Drive-away price:** Paywise quotes don't show a drive-away total. Get it from your car invoice, or work it out from the residual. Use the dealer's full on-road price including GST. Do not substitute the FBT value, a GST saving or a lease payment.
 - **Months deferred:** Can’t find months deferred on your Paywise quote? Choose “Not sure” (we’ll assume 2) unless told otherwise.
 - **Documentation fee:** Can’t find a documentation or establishment fee on your Paywise quote? Leave this at $0 unless yours lists one.
 <!-- provider-missing:end -->
