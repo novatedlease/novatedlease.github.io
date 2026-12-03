@@ -1,6 +1,6 @@
 ---
 title: "What Interest Rates Are Novated Leases Really Charging? 833 Reddit Quotes Compared"
-datePublished: "2026-12-03"
+datePublished: "2026-12-04"
 description: "Effective interest rates implied by 833 verified novated lease quotes posted on r/NovatedLeasingAU, by provider, car value, lease term and quarter, with 7% and 8% comparison benchmarks."
 ---
 
