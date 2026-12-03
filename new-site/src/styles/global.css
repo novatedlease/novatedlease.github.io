@@ -2589,9 +2589,13 @@ body.drawer-open {
 .boxplot .bx-q { stroke: var(--nl-blue); stroke-width: 1.5; opacity: 0.6; }
 .boxplot .bx-qlabel { font-size: 12px; font-weight: 500; fill: var(--color-text-soft, var(--color-text)); }
 .boxplot .bx-dot { fill: var(--nl-blue); fill-opacity: 0.55; }
-/* Rate study provider table: providers with fewer than 10 quotes (gen_md3.py) */
-.rate-prov tr.fewq > * { opacity: 0.62; }
-.rate-prov tr.fewq th small { display: block; font-weight: 400; font-size: 0.72em; color: var(--color-text-muted); }
+/* Shortened provider names: dotted underline, full name on hover or tap (focus) */
+.rate-prov .pv-abbr { text-decoration: underline dotted; text-underline-offset: 3px; cursor: help; position: relative; outline: none; }
+.rate-prov .pv-abbr:hover::after, .rate-prov .pv-abbr:focus::after {
+  content: attr(data-full); position: absolute; left: 0; bottom: calc(100% + 6px); z-index: 5; white-space: nowrap;
+  padding: 4px 8px; border-radius: 6px; font-size: 0.8rem; font-weight: 500;
+  background: var(--color-text); color: var(--color-bg); box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
 /* Rate study: quarter chart and commission chart (gen_charts.py, 2026-12-03) */
 .boxplot .bx-band { fill: var(--nl-blue-mid); stroke: none; }
 .boxplot .bx-medline { fill: none; stroke: var(--nl-blue); stroke-width: 2.5; }
