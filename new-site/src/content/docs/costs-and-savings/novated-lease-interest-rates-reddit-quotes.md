@@ -11,14 +11,14 @@ Is your novated lease quote a good deal? I worked out the real interest rate on 
 ## The headline figures
 
 :::note[In short]
-- **The typical quote works out at 9.7%.** Only 3% of the 847 quotes beat 7%, and about 1 in 5 is 12% or more.
+- **The typical quote works out at 9.7%.** 17% of the 847 quotes are under 8%, and 21% are 12% or more.
 - **Where your quote lands matters.** On a typical five-year lease (about $59,000 financed), a quote at the dearer end (11.6%) costs about **$6,600 more** in finance payments than one at the cheaper end (8.4%).
 - **Short leases and cheaper cars** have the longest tail of expensive quotes.
 - [Work out your own quote's rate](/calculator/), then [compare it with quotes for a car like yours](/tools/quote-lookup/).
 :::
 
 - **9.7%** is the median effective interest rate. Half of the quotes sit between **8.4% and 11.6%**.
-- **Only 22 quotes (3%)** are priced below 7%, and **140 (17%)** below 8%. About **1 in 5** is at 12% or more.
+- **140 quotes (17%)** are under 8%, and **176 (21%)** are at 12% or more. Only 22 (3%) are under 7%.
 - The typical quote's finance costs about **$2,700 more over the whole lease** than the same lease at 8%, and about **$4,400 more** than at 7% (medians across quotes).
 - These come from **847** quotes whose figures could be read and confirmed; see [how the numbers were made](#how-the-numbers-were-made).
 

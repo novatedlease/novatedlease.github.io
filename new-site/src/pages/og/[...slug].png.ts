@@ -62,12 +62,13 @@ const RATE_STUDY = 'costs-and-savings/novated-lease-interest-rates-reddit-quotes
  * (public/data/rate-study-quotes.json, the file the quote lookup reads), so the card stays in step with every rebuild.
  */
 function rateStudyCard(logoBase64: string) {
-  const data = JSON.parse(readFileSync(resolve(process.cwd(), 'public/data/rate-study-quotes.json'), 'utf8')) as { n_study: number; head?: { median: number; below7_pct: number }; rows: { r: number }[] };
+  const data = JSON.parse(readFileSync(resolve(process.cwd(), 'public/data/rate-study-quotes.json'), 'utf8')) as { n_study: number; head?: { median: number; below7_pct: number; below8_pct?: number; over12_pct?: number }; rows: { r: number }[] };
   const rates = data.rows.map((q) => q.r).sort((a, b) => a - b);
   const n = rates.length;
   // Headline figures come from the export, worked out on unrounded rates, so they match the article exactly.
   const median = data.head?.median ?? (n % 2 ? rates[(n - 1) / 2] : (rates[n / 2 - 1] + rates[n / 2]) / 2);
-  const below7 = data.head?.below7_pct ?? Math.round((100 * rates.filter((r) => r < 7).length) / n);
+  const below8 = data.head?.below8_pct ?? Math.round((100 * rates.filter((r) => r < 8).length) / n);
+  const over12 = data.head?.over12_pct ?? Math.round((100 * rates.filter((r) => r >= 12).length) / n);
   const LO = 5, HI = 20, STEP = 0.5, NB = (HI - LO) / STEP;
   const bins = new Array(NB).fill(0);
   for (const r of rates) bins[Math.min(NB - 1, Math.max(0, Math.floor((r - LO) / STEP)))]++;
@@ -76,10 +77,10 @@ function rateStudyCard(logoBase64: string) {
   const chip = (big: string, small: string) => ({
     type: 'div',
     props: {
-      style: { display: 'flex', flexDirection: 'column', padding: '14px 22px', borderRadius: '14px', backgroundColor: 'rgba(255,255,255,0.08)', border: '1px solid rgba(255,255,255,0.14)' },
+      style: { display: 'flex', flexDirection: 'column', padding: '8px 20px', borderRadius: '12px', backgroundColor: 'rgba(255,255,255,0.08)', border: '1px solid rgba(255,255,255,0.14)' },
       children: [
-        { type: 'span', props: { style: { color: '#ffffff', fontSize: '46px', fontWeight: 700, letterSpacing: '-0.02em' }, children: big } },
-        { type: 'span', props: { style: { color: 'rgba(255,255,255,0.7)', fontSize: '20px', fontWeight: 400 }, children: small } },
+        { type: 'span', props: { style: { color: '#ffffff', fontSize: '36px', fontWeight: 700, letterSpacing: '-0.02em' }, children: big } },
+        { type: 'span', props: { style: { color: 'rgba(255,255,255,0.7)', fontSize: '18px', fontWeight: 400 }, children: small } },
       ],
     },
   });
@@ -98,9 +99,10 @@ function rateStudyCard(logoBase64: string) {
           { type: 'span', props: { style: { color: 'rgba(255,255,255,0.72)', fontSize: '24px', fontWeight: 400, marginTop: '10px' }, children: `${n.toLocaleString('en-AU')} real quotes from r/NovatedLeasingAU, each rate worked out the same way` } },
         ] } },
         { type: 'div', props: { style: { display: 'flex', flex: 1, alignItems: 'flex-end', gap: '40px', marginTop: '24px' }, children: [
-          { type: 'div', props: { style: { display: 'flex', flexDirection: 'column', gap: '14px', width: '330px' }, children: [
+          { type: 'div', props: { style: { display: 'flex', flexDirection: 'column', gap: '10px', width: '330px' }, children: [
             chip(`${median.toFixed(1)}%`, 'typical effective rate'),
-            chip(`${below7}%`, 'of quotes under 7%'),
+            chip(`${below8}%`, 'of quotes under 8%'),
+            chip(`${over12}%`, 'at 12% or more'),
           ] } },
           { type: 'div', props: { style: { display: 'flex', flexDirection: 'column', flex: 1 }, children: [
             { type: 'div', props: { style: { display: 'flex', alignItems: 'flex-end', height: '210px', gap: '3px' }, children:
