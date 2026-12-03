@@ -1489,7 +1489,7 @@
       "seen": "2026-11",
       "sourceCount": 3,
       "written": {
-        "driveaway": "“Vehicle Purchase Price” may omit on-road costs. Check it includes GST and all on-road charges before using it.",
+        "driveaway": "Use “Vehicle Purchase Price”. Its GST saving is that price ÷ 11, not the FBT value ÷ 11 we use, so our rate can show up to half a point low.",
         "payment": "If you see “Lease Payment (excl GST)” under “Annual Car Expenses”, it's a yearly total: choose “Per year (total)”.",
         "defer": "If you see “Number of Lease Payments: 59” on a 60-month term, that's a 1-month deferral."
       },
@@ -1501,14 +1501,7 @@
         {
           "field": "driveaway",
           "kind": "trap",
-          "text": "“Vehicle Purchase Price” may omit on-road costs. Check it includes GST and all on-road charges before using it.",
-          "more": "If it does not, ask the dealer for the full drive-away price.",
-          "image": "/assets/images/quote-guide/remunerator/field-driveaway.webp"
-        },
-        {
-          "field": "driveaway",
-          "kind": "trap",
-          "text": "Its “GST Saving on Purchase Price” is the whole price ÷ 11. We use the FBT value ÷ 11, so your rate may show up to half a point low.",
+          "text": "Use “Vehicle Purchase Price”. Its GST saving is that price ÷ 11, not the FBT value ÷ 11 we use, so our rate can show up to half a point low.",
           "more": "Stamp duty and rego carry no GST, so Remunerator's saving is a few hundred dollars too high, and its residual and payment are set on the price less that saving. Your final contract may finance slightly more than quoted, with a slightly higher payment and about the same rate.",
           "image": "/assets/images/quote-guide/remunerator/field-driveaway.webp"
         },

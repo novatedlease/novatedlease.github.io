@@ -525,10 +525,9 @@ export const GUIDES: ProviderGuide[] = [
     seen: "2026-11",
     sources: ["1xof9wr", "1xb8dca", "1vr8ncr"],
     pointers: [
-      { field: "driveaway", text: "“Vehicle Purchase Price” may omit on-road costs. Check it includes GST and all on-road charges before using it.", more: "If it does not, ask the dealer for the full drive-away price." },
       {
         field: "driveaway",
-        text: "Its “GST Saving on Purchase Price” is the whole price ÷ 11. We use the FBT value ÷ 11, so your rate may show up to half a point low.",
+        text: "Use “Vehicle Purchase Price”. Its GST saving is that price ÷ 11, not the FBT value ÷ 11 we use, so our rate can show up to half a point low.",
         more: "Stamp duty and rego carry no GST, so Remunerator's saving is a few hundred dollars too high, and its residual and payment are set on the price less that saving. Your final contract may finance slightly more than quoted, with a slightly higher payment and about the same rate.",
       },
       {
