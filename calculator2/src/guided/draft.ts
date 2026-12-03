@@ -602,10 +602,23 @@ export function residualExGstEntered(d: GuidedDraft): number | null {
  * leaves the reader's pay (see financeRate.ts). An employer that doesn't pass on GST claims no
  * credit on the finance either, so a payment printed ex GST is grossed up in that case.
  */
+/**
+ * FleetPartners prints “Finance rental” as each payment actually made, over “Based on” months: the term
+ * less the deferral (22 on a 24-month lease whose payments start two months in). The engine reads a
+ * payment spread over the whole term, so the figure is scaled by (term − deferral) ÷ term. Its older
+ * layouts that print an interest rate, or are “Based on” the full term, are already spread: readers of
+ * those choose 0 or “Not sure”, and the factor is 1. Checked against 11 rate-study quotes (2026-12-03).
+ */
+export function fleetPartnersSpreadFactor(d: GuidedDraft): number {
+  if (d.provider !== "fleetpartners" || d.monthsDeferredUnsure || !d.monthsDeferred || !d.leaseYears) return 1;
+  const term = d.leaseYears * 12;
+  return d.monthsDeferred < term ? (term - d.monthsDeferred) / term : 1;
+}
+
 export function paymentPerFn(d: GuidedDraft): number | null {
   const v = moneyValue(d.payment);
   if (v === null || !d.paymentPeriod) return null;
-  const perFn = toPerFn(v, d.paymentPeriod);
+  const perFn = toPerFn(v, d.paymentPeriod) * fleetPartnersSpreadFactor(d);
   const incGst = d.paymentBasis === "incGst";
   if (d.gstPassedOn === "No") return incGst ? perFn : perFn * (1 + GST_RATE);
   return incGst ? perFn / (1 + GST_RATE) : perFn;

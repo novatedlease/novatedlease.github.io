@@ -30,13 +30,13 @@ On this layout, the monthly lease cost is split into **Part A** finance rental, 
 | 4 | Part A: "lease payments start two months after your lease begins", and "Based on 58 months" | Use the stated delay before lease payments start, or subtract “Based on” months from the lease term. |
 | 5 | PPSR fee and Brokerage, in Financed amount | Check both one-off fees. Enter PPSR as a documentation fee; check how brokerage is handled in your quote. |
 | 6 | Residual Value (excl GST) | Residual, *Excluding GST*. |
-| 7 | Finance rental, Part A | Finance payment, *Per month*. |
+| 7 | Finance rental, Part A | Use “Finance rental” per month. It's each actual payment, and we spread it over the lease using your months deferred. |
 | 9 | Budgeted running costs, Part B | Enter the listed budgets separately. |
 | 10 | Management Fee, Part C | Lease management fee. |
 | 10 | Lease Establishment Fee, Part C (a monthly amount) | Add it to lease management fees, not the documentation fee: it's charged every month. |
 <!-- provider-table:end -->
 
-Here the deferral is 60 lease months minus 58 payment months, or 2 months.
+Here the deferral is 60 lease months minus 58 payment months, or 2 months. The finance rental is the amount of each of those 58 payments, so Guided spreads it over the 60-month term for you (58 ÷ 60 of the monthly figure). Enter it as printed.
 
 FleetPartners does not call this subtotal “FBT base value”. The **Vehicle** row includes options, delivery and discounts, but excludes stamp duty, registration, CTP and other on-road charges. Do not use **Drive-away total** for field 1. On the quote checked, the Vehicle total matched the FBT base value another provider printed for the same car.
 

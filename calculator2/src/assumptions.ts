@@ -11,7 +11,7 @@ import { ATO_EV_HOME_CHARGING_RATE_PER_KM } from "@engine/charging";
  * lease payment when the user doesn't have a real quote. Documented in the
  * calculator's own FAQ as a common market range (8-12% p.a.); 10% is the
  * midpoint, and close to the median of real quotes posted on Reddit in late
- * 2026 (rate study, 2026-12-02: 9.8% overall, 10.0% in 2026 Q4). Was 9.5%
+ * 2026 (rate study, 2026-12-03: 9.7% overall, 10.0% in 2026 Q4). Was 9.5%
  * until 2026-12-02. Advanced mode lets the user override this via the real payment.
  */
 export const ASSUMED_EFFECTIVE_RATE = 0.1;
@@ -337,7 +337,7 @@ export function deriveInputsFromSimpleAnswers(answers: SimpleModeAnswers): Simpl
         (rate !== ASSUMED_EFFECTIVE_RATE
           ? `You set the effective interest rate to ${pctLabel(rate)}% with the slider. Our default is ${pctLabel(ASSUMED_EFFECTIVE_RATE)}%. `
           : "") +
-        `Since you don't have a real quote yet, we have assumed an effective interest rate of ${pctLabel(ASSUMED_EFFECTIVE_RATE)}% p.a. for this simulation: the middle of the roughly 8-12% p.a. range that's typical in the current novated lease market, and close to the middle of 847 real quotes posted online between July 2025 and November 2026 (9.8%). Real quotes can differ meaningfully from this; get an actual quote and enter it (choose 'I have a quote' in Guided mode) to see your true effective rate.\n\n[What 847 real quotes charged](https://novatedlease.guide/costs-and-savings/novated-lease-interest-rates-reddit-quotes/)`,
+        `Since you don't have a real quote yet, we have assumed an effective interest rate of ${pctLabel(ASSUMED_EFFECTIVE_RATE)}% p.a. for this simulation: the middle of the roughly 8-12% p.a. range that's typical in the current novated lease market, and close to the middle of 847 real quotes posted online between July 2025 and November 2026 (9.7%). Real quotes can differ meaningfully from this; get an actual quote and enter it (choose 'I have a quote' in Guided mode) to see your true effective rate.\n\n[What 847 real quotes charged](https://novatedlease.guide/costs-and-savings/novated-lease-interest-rates-reddit-quotes/)`,
     },
     {
       field: "monthsDeferred",

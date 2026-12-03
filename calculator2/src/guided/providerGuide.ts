@@ -549,6 +549,12 @@ export const GUIDES: ProviderGuide[] = [
       {
         field: "defer",
         text: "Use the stated delay before lease payments start, or subtract “Based on” months from the lease term.",
+        more: "If your quote has no “Based on” line, choose “Not sure”.",
+      },
+      {
+        field: "payment",
+        text: "Use “Finance rental” per month. It's each actual payment, and we spread it over the lease using your months deferred.",
+        more: "FleetPartners works each payment out over its “Based on” months, two fewer than the lease term when payments start two months in. The calculator spreads every payment over the whole term, so it adjusts this figure using the months deferred you entered. Older FleetPartners quotes call it “Vehicle finance (monthly)”.",
       },
     ],
   },

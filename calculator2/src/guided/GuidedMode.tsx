@@ -106,6 +106,7 @@ import {
   needsUsedEvChecks,
   parseAmount,
   paymentPerFn,
+  fleetPartnersSpreadFactor,
   residualExGstEntered,
   runningFactor,
   smartMillarxAsked,
@@ -198,7 +199,9 @@ function loadStored(): Stored | null {
 function paymentDiagnosisFor(d: GuidedDraft) {
   const financed = financedExGst(d);
   const residual = residualExGstEntered(d);
-  const typed = moneyValue(d.payment);
+  const typedRaw = moneyValue(d.payment);
+  // FleetPartners' figure is per actual payment; check it as the engine will use it.
+  const typed = typedRaw === null ? null : typedRaw * fleetPartnersSpreadFactor(d);
   if (
     !financed ||
     !residual ||

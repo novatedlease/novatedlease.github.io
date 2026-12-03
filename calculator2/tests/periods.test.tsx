@@ -127,3 +127,18 @@ describe("Guided payment and running-cost screens", () => {
     expect(screen.getByDisplayValue("20")).toBeTruthy();
   });
 });
+
+describe("FleetPartners finance rental is each actual payment (rate study, 2026-12-03)", () => {
+  const fp = (over: Partial<GuidedDraft>): GuidedDraft => ({
+    ...emptyDraft(), provider: "fleetpartners", leaseYears: 2, monthsDeferred: 2, monthsDeferredUnsure: false,
+    payment: { text: "1476.97", none: false, estimated: false } as Money, paymentPeriod: "perMonth", paymentBasis: "exGst", ...over,
+  });
+  test("“Based on 22 months” on a 24-month lease: spread over the term as 22/24 of the monthly figure", () => {
+    expect(paymentPerFn(fp({}))).toBeCloseTo((1476.97 * 12 / 26) * 22 / 24, 2);
+  });
+  test("no change when unsure, at 0 months, or for another provider", () => {
+    expect(paymentPerFn(fp({ monthsDeferredUnsure: true }))).toBeCloseTo(1476.97 * 12 / 26, 2);
+    expect(paymentPerFn(fp({ monthsDeferred: 0 }))).toBeCloseTo(1476.97 * 12 / 26, 2);
+    expect(paymentPerFn(fp({ provider: "sgfleet" }))).toBeCloseTo(1476.97 * 12 / 26, 2);
+  });
+});

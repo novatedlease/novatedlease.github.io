@@ -753,7 +753,8 @@
         "baseValue": "Use the “Vehicle” row in “Your order” → “Price specifications”, Total column, including GST.",
         "driveaway": "Use “Drive-away total” in the Total column, including GST.",
         "docFee": "If “Lease Establishment Fee” is monthly, add it to management fees instead. Add the one-off PPSR fee and any financed brokerage.",
-        "defer": "Use the stated delay before lease payments start, or subtract “Based on” months from the lease term."
+        "defer": "Use the stated delay before lease payments start, or subtract “Based on” months from the lease term.",
+        "payment": "Use “Finance rental” per month. It's each actual payment, and we spread it over the lease using your months deferred."
       },
       "traps": [
         "docFee"
@@ -777,6 +778,7 @@
           "field": "defer",
           "kind": "locate",
           "text": "Use the stated delay before lease payments start, or subtract “Based on” months from the lease term.",
+          "more": "If your quote has no “Based on” line, choose “Not sure”.",
           "image": "/assets/images/quote-guide/fleetpartners/field-defer.webp"
         },
         {
@@ -784,6 +786,13 @@
           "kind": "trap",
           "text": "If “Lease Establishment Fee” is monthly, add it to management fees instead. Add the one-off PPSR fee and any financed brokerage.",
           "image": "/assets/images/quote-guide/fleetpartners/field-docFee.webp"
+        },
+        {
+          "field": "payment",
+          "kind": "locate",
+          "text": "Use “Finance rental” per month. It's each actual payment, and we spread it over the lease using your months deferred.",
+          "more": "FleetPartners works each payment out over its “Based on” months, two fewer than the lease term when payments start two months in. The calculator spreads every payment over the whole term, so it adjusts this figure using the months deferred you entered. Older FleetPartners quotes call it “Vehicle finance (monthly)”.",
+          "image": "/assets/images/quote-guide/fleetpartners/field-payment.webp"
         },
         {
           "field": "luxAdj",
