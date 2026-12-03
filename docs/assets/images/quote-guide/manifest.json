@@ -1232,37 +1232,37 @@
       "w": 1130,
       "h": 1492
     },
+    "leaseplus/field-mileage.webp": {
+      "w": 1130,
+      "h": 77
+    },
     "leaseplus/field-baseValue.webp": {
       "w": 1130,
-      "h": 152
+      "h": 79
     },
     "leaseplus/field-driveaway.webp": {
       "w": 1130,
-      "h": 314
+      "h": 235
     },
     "leaseplus/field-residual.webp": {
       "w": 1130,
-      "h": 152
-    },
-    "leaseplus/field-mileage.webp": {
-      "w": 1130,
-      "h": 152
-    },
-    "leaseplus/field-defer.webp": {
-      "w": 1130,
-      "h": 130
+      "h": 77
     },
     "leaseplus/field-payment.webp": {
       "w": 1130,
-      "h": 130
+      "h": 112
     },
-    "leaseplus/field-running.webp": {
+    "leaseplus/field-defer.webp": {
       "w": 1130,
-      "h": 405
+      "h": 88
     },
     "leaseplus/field-fees.webp": {
       "w": 1130,
-      "h": 405
+      "h": 142
+    },
+    "leaseplus/field-running.webp": {
+      "w": 1130,
+      "h": 349
     },
     "positive/redacted-quote-page-1.webp": {
       "w": 1271,
@@ -1274,39 +1274,39 @@
     },
     "positive/field-mileage.webp": {
       "w": 1271,
-      "h": 200
+      "h": 79
     },
     "positive/field-residual.webp": {
       "w": 1271,
-      "h": 200
+      "h": 78
     },
     "positive/field-driveaway.webp": {
       "w": 1271,
-      "h": 120
+      "h": 80
     },
     "positive/field-payment.webp": {
       "w": 1271,
-      "h": 75
+      "h": 84
     },
     "positive/field-running.webp": {
       "w": 1271,
-      "h": 330
+      "h": 276
     },
     "positive/field-fees.webp": {
       "w": 1271,
-      "h": 330
+      "h": 310
     },
     "positive/field-luxAdj.webp": {
       "w": 1271,
-      "h": 145
+      "h": 83
     },
     "positive/field-baseValue.webp": {
       "w": 1271,
-      "h": 145
+      "h": 83
     },
     "positive/field-defer.webp": {
       "w": 1271,
-      "h": 80
+      "h": 74
     }
   },
   "pages": {

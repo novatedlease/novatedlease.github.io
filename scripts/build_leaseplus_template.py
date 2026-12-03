@@ -61,7 +61,12 @@ def padded(im):
     return page
 
 
+MARKS = []  # (markers dict, field, rect in source pixels)
+
+
 def marker(d, label, rect, cx=None, cy=None, markers=None, field=None, scale=1.0):
+    if markers is not None and field:
+        MARKS.append((markers, field, rect))
     x0, y0, x1, y1 = rect[0] + LEFT, rect[1], rect[2] + LEFT, rect[3]
     d.rounded_rectangle((x0, y0, x1, y1), radius=8, outline='#ea6a29', width=4)
     cx = (cx + LEFT) if cx is not None else x0 - 26
@@ -99,6 +104,7 @@ redact_figures(p2, keep=lambda x, y, w: y > 1190 or (250 < y < 276 and x < 720))
 P1, P2 = padded(p1), padded(p2)
 WIDTH = 1400
 s1, s2 = min(1, WIDTH / P1.width), min(1, WIDTH / P2.width)
+CLEAN1, CLEAN2 = P1.copy(), P2.copy()
 
 d = ImageDraw.Draw(P1)
 m1 = {}
@@ -140,16 +146,39 @@ def stack(*parts):
     return out
 
 
-crops = {  # field: image
-    'baseValue': P1.crop((0, 430, W1, 582)),
-    'driveaway': stack(P1.crop((0, 430, W1, 582)), P1.crop((LEFT + 20, 1215, W1, 1365))),
-    'residual': P1.crop((0, 430, W1, 582)),
-    'mileage': P1.crop((0, 430, W1, 582)),
-    'defer': P2.crop((0, 175, W2, 305)),
-    'payment': P2.crop((0, 175, W2, 305)),
-    'running': P2.crop((0, 175, W2, 580)),
-    'fees': P2.crop((0, 175, W2, 580)),
-}
+TICK = '#1e8e4e'
+
+
+def ticked(page, rects, top=None):
+    """The clean page with only these lines outlined and a green tick beside the first, cropped tight."""
+    im = page.copy()
+    d = ImageDraw.Draw(im)
+    for i, (x0, y0, x1, y1) in enumerate(rects):
+        x0, x1 = x0 + LEFT, x1 + LEFT
+        d.rounded_rectangle((x0, y0, x1, y1), radius=8, outline='#ea6a29', width=4)
+        cx, cy, r = x0 - 26, (y0 + y1) / 2, 18
+        d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=TICK)
+        d.line([(cx - 8, cy), (cx - 2, cy + 7), (cx + 9, cy - 7)], fill='white', width=4, joint='curve')
+    pad = 26
+    parts = []
+    for i, (x0, y0, x1, y1) in enumerate(rects):
+        y_top = min(top, y0 - pad) if (top is not None and i == 0) else y0 - pad
+        parts.append(im.crop((0, max(0, y_top), im.width, min(im.height, y1 + pad))))
+    return parts[0] if len(parts) == 1 else stack(*parts)
+
+
+HEADER_TOP = {'payment': 212, 'running': 212, 'fees': 212, 'defer': 212}  # keep the column headings in these crops
+crops = {}
+by_field = {}
+for markers, field, rect in MARKS:
+    by_field.setdefault(field, []).append((CLEAN1 if markers is m1 else CLEAN2, rect))
+for field, items in by_field.items():
+    if field == 'term':
+        continue  # term pictures are kept for the providers the tests allow
+    page = items[0][0]
+    crops[field] = ticked(page, [r for pg, r in items if pg is page], HEADER_TOP.get(field)) if all(pg is page for pg, _ in items) else stack(*[ticked(pg, [r]) for pg, r in items])
+for old in OUT.glob('field-*.webp'):
+    old.unlink()
 for field, c in crops.items():
     c = shrink(c, min(1, WIDTH / c.width))
     c.save(OUT / f'field-{field}.webp', quality=88)
