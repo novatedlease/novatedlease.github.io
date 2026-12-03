@@ -256,6 +256,24 @@ export const RUNNING_LAYOUT: Partial<Record<ProviderId, [RunBox, RunLabel][]>> =
     ["rego", "Ongoing Rego/CTP"],
     ["mgmt", "Statewide Administration Fee"],
   ],
+  // LeasePLUS: 9 quotes ("Estimated Running Costs", Fortnightly column). Roadside and "Other Budgeted Costs" have no box.
+  leaseplus: [
+    ["mgmt", "Management Fee (fixed)"],
+    ["rego", "Registration & CTP"],
+    ["fuel", "Fuel/Electricity - BP"],
+    ["tyres", "Tyre replacement & repairs"],
+    ["service", "Maintenance and Servicing"],
+    ["insurance", "Comprehensive Insurance"],
+  ],
+  // Positive Salary Packaging: 7 quotes ("Total Running Costs", per paycycle).
+  positive: [
+    ["service", "Service & maintenance"],
+    ["tyres", "Tyres"],
+    ["fuel", "Fuel / electricity"],
+    ["insurance", "Comprehensive insurance"],
+    ["rego", "Rego & CTP"],
+    ["mgmt", "Administration fee"],
+  ],
   // CarBon: 3 quotes.
   carbon: [
     ["service", "Service and Maintenance"],

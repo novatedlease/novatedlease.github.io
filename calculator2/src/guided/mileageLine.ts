@@ -20,6 +20,8 @@ export const MILEAGE_LINE: Partial<Record<ProviderId, MileageLine>> = {
   kooya: { text: "Use “Kms travelled P/A”." },
   fleetpartners: { text: "Use the figure in “These budgets are based on the … kms you plan to drive every year”." },
   statewide: { text: "Use “Annual Running Expenses based on … Kms” on the first page." },
+  leaseplus: { text: "Use “Estimate KMs” under “Your Novated Lease” on the first page." },
+  positive: { text: "Use “Kms travelled P/A” under “Customer”." },
   carbon: { text: "Use the kms in the first line: “… kms a year Annual Travel”." },
   insideedge: { text: "Use “Annual Kilometres” under “Car & lease details” on The Details page." },
   toyotafleet: { text: "Use “Estimated kms per annum”." },

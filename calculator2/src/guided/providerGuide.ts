@@ -29,11 +29,13 @@ export const PROVIDERS = [
   { id: "kooya", label: "Kooya" },
   { id: "leaseexpress", label: "LeaseExpress" },
   { id: "leaselab", label: "LeaseLab" },
+  { id: "leaseplus", label: "LeasePLUS" },
   { id: "lendly", label: "Lendly" },
   { id: "millarx", label: "MillarX" },
   { id: "nla", label: "Novated Lease Australia (NLA)" },
   { id: "oly", label: "Oly" },
   { id: "orix", label: "ORIX" },
+  { id: "positive", label: "Positive Salary Packaging" },
   { id: "remserv", label: "RemServ" },
   { id: "remunerator", label: "Remunerator" },
   { id: "simplygreen", label: "Simplygreen" },
@@ -65,7 +67,7 @@ const DRIVEAWAY_QUOTE_METHOD = new Set<ProviderId>([
   "sgfleet", "millarx", "flare", "kooya", "maxxia", "fleetpartners", "alliance",
   "easi", "autopia", "clearlease", "customfleet", "spa", "driva", "fingo",
   "toyotafleet", "simplygreen", "vehiclesolutions", "lendly", "leaselab", "nla",
-  "insideedge", "statewide",
+  "insideedge", "statewide", "positive",
   // ORIX: the drive-away is the sum of its price rows (see its pointer). Its residual is set on the capital cost *including* the fee,
   // so backing the drive-away out of the residual would count the fee twice (owner decision 2026-12-01).
   "orix",
@@ -147,6 +149,8 @@ export const TRAP_FIELDS: Partial<Record<ProviderId, GuideField[]>> = {
   nla: ["payment", "fees"],
   carbon: ["payment"],
   statewide: ["payment"],
+  leaseplus: ["driveaway", "payment"],
+  positive: ["payment"],
   orix: ["baseValue", "driveaway"],
   kooya: ["driveaway", "payment"],
   clearlease: ["driveaway", "payment"],
@@ -359,6 +363,62 @@ export const GUIDES: ProviderGuide[] = [
       },
       { field: "running", text: "Use the lines after “Lease Payment” in the “fortnightly without GST” column. Choose Excluding GST, per fortnight.", more: "“Electricity allowance” is the charging budget. “Other Running Costs” (car wash, battery) is a buffer with no box of its own: add it to servicing if you count it as a real cost. Any unused amount is paid back to you through your pay, taxed as normal." },
       { field: "fees", text: "Use “Statewide Administration Fee” in the “fortnightly without GST” column.", more: "Queensland Government staff also pay a fortnightly salary packaging fee to RemServ or Smartsalary. Statewide's figures leave it out: add it if you know it." },
+    ],
+  },
+  {
+    id: "leaseplus",
+    seen: "2026-11",
+    sources: ["1y81hte", "1xxok5r", "1x5ywt5", "1wms0k6", "1wjfsdd", "1uxpda3", "1ss94dq", "1s34sgi", "1q1013a"],
+    pointers: [
+      { field: "baseValue", text: "Use “FBT capital value” under “Your Novated Lease” on the first page." },
+      {
+        field: "driveaway",
+        text: "No drive-away price is printed. Add “Financed amount” and “GST saving on the car”, both on the first page, and enter the total.",
+        more: "LeasePLUS finances the car less its GST saving, so adding the saving back gives the drive-away price the calculator starts from. Any fee financed with the car is already in “Financed amount”, so leave the documentation fee at $0.",
+      },
+      { field: "term", text: "Use “Lease term” under “Your Novated Lease”." },
+      { field: "defer", text: "“60 months (58 Payments)”, or a note saying “two-month deferral basis”, means 2 months deferred." },
+      { field: "residual", text: "Use “Residual inc. Gst” and choose Including GST." },
+      {
+        field: "payment",
+        text: "Use “Lease Payment” in the Fortnightly column of “Estimated Running Costs”. Don't use the monthly payment in its note.",
+        more: "The monthly payment is made fewer times than the lease has months (58 on a 60-month lease). The fortnightly figure spreads the same total over the whole lease, which is how the calculator reads every payment.\n\nThe table's total is labelled “excluding GST”.",
+      },
+      {
+        field: "running",
+        text: "Use the Fortnightly lines from “Registration & CTP” to “Other Budgeted Costs”. The table's total is labelled “excluding GST”.",
+        more: "“(own)” beside roadside or insurance means you arrange it yourself, so the budget is $0. Enter what you expect to pay if you count it as a lease cost.",
+      },
+      { field: "fees", text: "Use “Management Fee (fixed)” in the Fortnightly column." },
+    ],
+  },
+  {
+    id: "positive",
+    seen: "2026-10",
+    sources: ["1xbhgat", "1w41xta", "1vuc9k3", "oz11qm4", "1rx1tea", "1nhhael", "1nj42x0"],
+    pointers: [
+      { field: "baseValue", text: "Use “FBT base value” under “Taxation & Finance” on the second page." },
+      { field: "driveaway", text: "Use “Total (drive way)” under “Vehicle Details”. It includes GST, stamp duty and rego." },
+      { field: "term", text: "Use “Term (months)” under “Customer”." },
+      { field: "defer", text: "Item 3 of the employee authorisation says the payment is “based on a 2-month deferred lease structure”: choose 2." },
+      { field: "residual", text: "Use “Residual value inc GST” and choose Including GST." },
+      {
+        field: "payment",
+        text: "Use “Lease payment” per paycycle in “Total Running Costs”, not the “Finance” box. Your pay cycle is beside “Employer pay cycle”.",
+        more: "On older quotes the “Finance” box in the cost breakdown includes GST, so it's higher than the lease payment. Newer quotes label it “Finance (ex GST)”.\n\nIn “Total Running Costs”, a separate “GST” line follows the payment and budgets.",
+      },
+      {
+        field: "running",
+        text: "Use the per-paycycle lines from “Service & maintenance” to “Rego & CTP”. A separate “GST” line follows them.",
+        more: "“Pretax deduction (ex. GST)” in the payroll calculation is the lease payment, these budgets and the administration fee added together.",
+      },
+      { field: "fees", text: "Use “Administration fee” per paycycle in “Total Running Costs”." },
+      { field: "luxAdj", text: "Use “Luxury car adjustment” under “Payroll Calculation (paycycle)”." },
+      {
+        field: "financedInsurance",
+        text: "“Comprehensive first year funded: No” means No. If yours says Yes, answer Yes and enter the “Comprehensive insurance” amount.",
+        more: "Every Positive quote we checked said No. If yours says Yes, confirm with Positive that the first year's premium is added to the amount financed.",
+      },
     ],
   },
   {
@@ -704,10 +764,14 @@ export const GUIDES: ProviderGuide[] = [
   {
     id: "fingo",
     seen: "2026-11",
-    sources: ["1xs3una"],
+    sources: ["1xs3una", "1wvn0x5", "1w9myg1", "1ukkqjp", "1tnstbl", "1qhvr9i", "1p7118k", "1oow1t5", "1mkvm96"],
     pointers: [
       { field: "driveaway", text: "If you see “Your car price (drive away price when financed)”, it has the GST saving taken off. Use the full “Drive away Price” instead." },
-      { field: "defer", text: "If the footnote says the first two payments can be deferred, check whether your quote uses that option before choosing 2 months." },
+      {
+        field: "defer",
+        text: "Use the footnote: “Lease payments are 1 month(s) deferred” means 1. If it says the first two payments “can be” deferred, choose 0.",
+        more: "Most Fingo quotes we've seen are 1 month deferred, set by the employer. When the footnote only offers deferral, the figures shown assume your first payment on delivery day; the deferred option has its own “Deferred Total Monthly Cost”.",
+      },
       { field: "payment", text: "Use “Finance Repayment (Fixed)” with the period shown in its column. Check the subtotal for GST." },
     ],
   },
@@ -917,6 +981,8 @@ const NOT_SHOWN: Partial<Record<ProviderId, GuideField[]>> = {
   lendly: ["baseValue", "defer", "docFee"],
   vehiclesolutions: ["docFee"],
   kooya: ["docFee"],
+  leaseplus: ["docFee"],
+  positive: ["docFee"],
 };
 
 /** Provider-specific wording where the generic "not shown" line would be wrong or unhelpful. */
@@ -984,6 +1050,9 @@ const NOT_SHOWN_TEXT: Partial<Record<ProviderId, Partial<Record<GuideField, NotS
       text: "CarBon quotes we've seen don't list fees added to the loan. Ask CarBon for the amount financed and any establishment fee.",
       more: "Leave this at $0 if CarBon confirms there are none.",
     },
+  },
+  leaseplus: {
+    docFee: "LeasePLUS quotes don't list a documentation fee: any fee financed with the car is already in “Financed amount”. Leave this at $0.",
   },
   remunerator: {
     fees: "Remunerator's summary has no fee line and says management fees are included in its figures. Leave this at $0 unless your quote lists one.",

@@ -665,10 +665,10 @@
       "id": "fingo",
       "label": "Fingo",
       "seen": "2026-11",
-      "sourceCount": 1,
+      "sourceCount": 9,
       "written": {
         "driveaway": "If you see “Your car price (drive away price when financed)”, it has the GST saving taken off. Use the full “Drive away Price” instead.",
-        "defer": "If the footnote says the first two payments can be deferred, check whether your quote uses that option before choosing 2 months.",
+        "defer": "Use the footnote: “Lease payments are 1 month(s) deferred” means 1. If it says the first two payments “can be” deferred, choose 0.",
         "payment": "Use “Finance Repayment (Fixed)” with the period shown in its column. Check the subtotal for GST."
       },
       "traps": [
@@ -684,7 +684,8 @@
         {
           "field": "defer",
           "kind": "locate",
-          "text": "If the footnote says the first two payments can be deferred, check whether your quote uses that option before choosing 2 months.",
+          "text": "Use the footnote: “Lease payments are 1 month(s) deferred” means 1. If it says the first two payments “can be” deferred, choose 0.",
+          "more": "Most Fingo quotes we've seen are 1 month deferred, set by the employer. When the footnote only offers deferral, the figures shown assume your first payment on delivery day; the deferred option has its own “Deferred Total Monthly Cost”.",
           "image": "/assets/images/quote-guide/fingo/field-defer.webp"
         },
         {
@@ -1052,6 +1053,79 @@
       ]
     },
     {
+      "id": "leaseplus",
+      "label": "LeasePLUS",
+      "seen": "2026-11",
+      "sourceCount": 9,
+      "written": {
+        "baseValue": "Use “FBT capital value” under “Your Novated Lease” on the first page.",
+        "driveaway": "No drive-away price is printed. Add “Financed amount” and “GST saving on the car”, both on the first page, and enter the total.",
+        "term": "Use “Lease term” under “Your Novated Lease”.",
+        "defer": "“60 months (58 Payments)”, or a note saying “two-month deferral basis”, means 2 months deferred.",
+        "residual": "Use “Residual inc. Gst” and choose Including GST.",
+        "payment": "Use “Lease Payment” in the Fortnightly column of “Estimated Running Costs”. Don't use the monthly payment in its note.",
+        "running": "Use the Fortnightly lines from “Registration & CTP” to “Other Budgeted Costs”. The table's total is labelled “excluding GST”.",
+        "fees": "Use “Management Fee (fixed)” in the Fortnightly column."
+      },
+      "traps": [
+        "driveaway",
+        "payment"
+      ],
+      "pointers": [
+        {
+          "field": "baseValue",
+          "kind": "locate",
+          "text": "Use “FBT capital value” under “Your Novated Lease” on the first page.",
+          "image": "/assets/images/quote-guide/leaseplus/field-baseValue.webp"
+        },
+        {
+          "field": "driveaway",
+          "kind": "trap",
+          "text": "No drive-away price is printed. Add “Financed amount” and “GST saving on the car”, both on the first page, and enter the total.",
+          "more": "LeasePLUS finances the car less its GST saving, so adding the saving back gives the drive-away price the calculator starts from. Any fee financed with the car is already in “Financed amount”, so leave the documentation fee at $0.",
+          "image": "/assets/images/quote-guide/leaseplus/field-driveaway.webp"
+        },
+        {
+          "field": "defer",
+          "kind": "locate",
+          "text": "“60 months (58 Payments)”, or a note saying “two-month deferral basis”, means 2 months deferred.",
+          "image": "/assets/images/quote-guide/leaseplus/field-defer.webp"
+        },
+        {
+          "field": "docFee",
+          "kind": "missing",
+          "text": "LeasePLUS quotes don't list a documentation fee: any fee financed with the car is already in “Financed amount”. Leave this at $0.",
+          "image": null
+        },
+        {
+          "field": "residual",
+          "kind": "locate",
+          "text": "Use “Residual inc. Gst” and choose Including GST.",
+          "image": "/assets/images/quote-guide/leaseplus/field-residual.webp"
+        },
+        {
+          "field": "payment",
+          "kind": "trap",
+          "text": "Use “Lease Payment” in the Fortnightly column of “Estimated Running Costs”. Don't use the monthly payment in its note.",
+          "more": "The monthly payment is made fewer times than the lease has months (58 on a 60-month lease). The fortnightly figure spreads the same total over the whole lease, which is how the calculator reads every payment.\n\nThe table's total is labelled “excluding GST”.",
+          "image": "/assets/images/quote-guide/leaseplus/field-payment.webp"
+        },
+        {
+          "field": "running",
+          "kind": "locate",
+          "text": "Use the Fortnightly lines from “Registration & CTP” to “Other Budgeted Costs”. The table's total is labelled “excluding GST”.",
+          "more": "“(own)” beside roadside or insurance means you arrange it yourself, so the budget is $0. Enter what you expect to pay if you count it as a lease cost.",
+          "image": "/assets/images/quote-guide/leaseplus/field-running.webp"
+        },
+        {
+          "field": "fees",
+          "kind": "locate",
+          "text": "Use “Management Fee (fixed)” in the Fortnightly column.",
+          "image": "/assets/images/quote-guide/leaseplus/field-fees.webp"
+        }
+      ]
+    },
+    {
       "id": "lendly",
       "label": "Lendly",
       "seen": "2026-10",
@@ -1378,6 +1452,92 @@
           "kind": "locate",
           "text": "If you see “Luxury vehicle non-deductible”, that's the luxury vehicle adjustment.",
           "image": "/assets/images/quote-guide/orix/field-luxAdj.webp"
+        }
+      ]
+    },
+    {
+      "id": "positive",
+      "label": "Positive Salary Packaging",
+      "seen": "2026-10",
+      "sourceCount": 7,
+      "written": {
+        "baseValue": "Use “FBT base value” under “Taxation & Finance” on the second page.",
+        "driveaway": "Use “Total (drive way)” under “Vehicle Details”. It includes GST, stamp duty and rego.",
+        "term": "Use “Term (months)” under “Customer”.",
+        "defer": "Item 3 of the employee authorisation says the payment is “based on a 2-month deferred lease structure”: choose 2.",
+        "residual": "Use “Residual value inc GST” and choose Including GST.",
+        "payment": "Use “Lease payment” per paycycle in “Total Running Costs”, not the “Finance” box. Your pay cycle is beside “Employer pay cycle”.",
+        "running": "Use the per-paycycle lines from “Service & maintenance” to “Rego & CTP”. A separate “GST” line follows them.",
+        "fees": "Use “Administration fee” per paycycle in “Total Running Costs”.",
+        "luxAdj": "Use “Luxury car adjustment” under “Payroll Calculation (paycycle)”.",
+        "financedInsurance": "“Comprehensive first year funded: No” means No. If yours says Yes, answer Yes and enter the “Comprehensive insurance” amount."
+      },
+      "traps": [
+        "payment"
+      ],
+      "pointers": [
+        {
+          "field": "baseValue",
+          "kind": "locate",
+          "text": "Use “FBT base value” under “Taxation & Finance” on the second page.",
+          "image": "/assets/images/quote-guide/positive/field-baseValue.webp"
+        },
+        {
+          "field": "driveaway",
+          "kind": "locate",
+          "text": "Use “Total (drive way)” under “Vehicle Details”. It includes GST, stamp duty and rego.",
+          "image": "/assets/images/quote-guide/positive/field-driveaway.webp"
+        },
+        {
+          "field": "defer",
+          "kind": "locate",
+          "text": "Item 3 of the employee authorisation says the payment is “based on a 2-month deferred lease structure”: choose 2.",
+          "image": "/assets/images/quote-guide/positive/field-defer.webp"
+        },
+        {
+          "field": "docFee",
+          "kind": "missing",
+          "text": "Can’t find a documentation or establishment fee on your Positive Salary Packaging quote? Leave this at $0 unless yours lists one.",
+          "image": null
+        },
+        {
+          "field": "financedInsurance",
+          "kind": "locate",
+          "text": "“Comprehensive first year funded: No” means No. If yours says Yes, answer Yes and enter the “Comprehensive insurance” amount.",
+          "more": "Every Positive quote we checked said No. If yours says Yes, confirm with Positive that the first year's premium is added to the amount financed.",
+          "image": null
+        },
+        {
+          "field": "residual",
+          "kind": "locate",
+          "text": "Use “Residual value inc GST” and choose Including GST.",
+          "image": "/assets/images/quote-guide/positive/field-residual.webp"
+        },
+        {
+          "field": "payment",
+          "kind": "trap",
+          "text": "Use “Lease payment” per paycycle in “Total Running Costs”, not the “Finance” box. Your pay cycle is beside “Employer pay cycle”.",
+          "more": "On older quotes the “Finance” box in the cost breakdown includes GST, so it's higher than the lease payment. Newer quotes label it “Finance (ex GST)”.\n\nIn “Total Running Costs”, a separate “GST” line follows the payment and budgets.",
+          "image": "/assets/images/quote-guide/positive/field-payment.webp"
+        },
+        {
+          "field": "luxAdj",
+          "kind": "locate",
+          "text": "Use “Luxury car adjustment” under “Payroll Calculation (paycycle)”.",
+          "image": "/assets/images/quote-guide/positive/field-luxAdj.webp"
+        },
+        {
+          "field": "running",
+          "kind": "locate",
+          "text": "Use the per-paycycle lines from “Service & maintenance” to “Rego & CTP”. A separate “GST” line follows them.",
+          "more": "“Pretax deduction (ex. GST)” in the payroll calculation is the lease payment, these budgets and the administration fee added together.",
+          "image": "/assets/images/quote-guide/positive/field-running.webp"
+        },
+        {
+          "field": "fees",
+          "kind": "locate",
+          "text": "Use “Administration fee” per paycycle in “Total Running Costs”.",
+          "image": "/assets/images/quote-guide/positive/field-fees.webp"
         }
       ]
     },
