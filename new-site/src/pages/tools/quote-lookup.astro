@@ -101,7 +101,17 @@ import FullPage from '../../layouts/FullPage.astro';
         li('Payment timing', timing) +
         (q.m ? li('Management fee', cents(q.m) + ' ' + PER[q.mp] + ' <span class="ql-muted">(not part of the rate)</span>') : '') +
         '</dl>';
-      return h + '<p class="ql-muted ql-fig-foot">The ' + pct(q.r) + ' rate was worked out from these figures. <a href="/costs-and-savings/novated-lease-interest-rates-reddit-quotes/#how-the-numbers-were-made">How →</a></p>';
+      return h + '<p class="ql-muted ql-fig-foot">The ' + pct(q.r) + ' rate was worked out from these figures. <a href="/costs-and-savings/novated-lease-interest-rates-reddit-quotes/#how-the-numbers-were-made">How →</a></p>' +
+        (q.L ? '<p class="ql-fig-calc"><a href="' + calcLink(q) + '" target="_blank" rel="noopener">Check this rate in the calculator ↗</a></p>' +
+          '<p class="ql-muted ql-fig-foot">The calculator is filled with these figures. Its drive-away price is set so it finances the same amount as the quote; the rate doesn\'t depend on the price itself. Salary and running costs are the calculator\'s defaults, so only the rate applies to this quote.' +
+          (q.a ? ' The calculator assumes payments at the start of each month, so for this quote, paid in arrears, it shows a slightly different rate.' : '') + '</p>' : '');
+    }
+    // Calculator share link for a quote: the same inputs as the CSV's calculator_link (see the rate study's export).
+    function calcLink(q) {
+      var inputs = { vehicleCondition: 'New', vehicleBaseValue: q.v, driveawayCost: q.L[0], leaseDocFee: 0, leaseDurationYears: q.t / 12,
+        monthsDeferred: q.D, residualValueExGst: q.L[2], vehicleLeasePerFn: q.L[1] };
+      var b64 = btoa(unescape(encodeURIComponent(JSON.stringify({ v: 1, inputs: inputs })))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+      return '/calculator/?c=' + b64;
     }
 
     // Dot plot: each quote is a dot; quotes with nearly the same rate stack into a column, so a big
@@ -173,7 +183,7 @@ import FullPage from '../../layouts/FullPage.astro';
       if (widened) h += ' <span class="ql-muted">(Fewer than 8 within 10%, so this widens to 20%.)</span>';
       h += '</p>';
       if (m.length >= 4) {
-        h += '<p class="ql-big">Typical rate <strong>' + pct(med) + '</strong>. Half were between ' + pct(q1) + ' and ' + pct(q3) + '.</p>';
+        h += '<p class="ql-big">Median rate <strong>' + pct(med) + '</strong>. Half were between ' + pct(q1) + ' and ' + pct(q3) + '.</p>';
         if (mine != null) {
           var below = rates.filter(function (r) { return r < mine; }).length;
           h += '<p class="ql-mine-line">Your ' + pct(mine) + ': <strong>' + (below === 0 ? 'none' : below) + ' of ' + m.length + '</strong> of these quotes charged less.</p>';
@@ -182,7 +192,7 @@ import FullPage from '../../layouts/FullPage.astro';
         h += '<p class="ql-legend"><span class="ql-key ql-key--dot"></span> each quote <span class="ql-key ql-key--iqr"></span> middle half <span class="ql-key ql-key--med"></span> median' +
           (mine != null ? ' <span class="ql-key ql-key--mine"></span> your rate' : '') + '</p>';
       }
-      if (m.length < 5) h += '<p class="ql-muted">With this few quotes, read them as examples rather than a typical rate.</p>';
+      if (m.length < 5) h += '<p class="ql-muted">With this few quotes, read them as examples rather than a guide to the usual rate.</p>';
       h += '<p class="ql-calc">Have a quote of your own? <a href="/calculator/">Work out its rate in the calculator →</a></p>';
       h += '</div>';
 
@@ -309,6 +319,7 @@ import FullPage from '../../layouts/FullPage.astro';
   .ql-chev { font-size: 0.8em; text-decoration: none; display: inline-block; }
   .ql-prov-m { display: none; font-size: 0.9em; color: var(--color-text-muted); margin-top: 2px; }
   .ql-fig-post { margin: 2px 0 8px; font-weight: 600; }
+  .ql-fig-calc { margin: 10px 0 2px; font-weight: 600; }
   .ql-fig-post a { color: var(--nl-blue); }
   .ql-table tr.ql-fig td { background: var(--color-bg-subtle); white-space: normal; }
   .ql-fig-in { position: sticky; left: 10px; max-width: min(860px, calc(100vw - 56px)); }
