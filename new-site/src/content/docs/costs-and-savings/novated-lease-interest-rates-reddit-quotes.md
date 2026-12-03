@@ -200,7 +200,7 @@ The flow chart shows how the posted images became the 833 quotes used in this st
 
 **Tables.** Provider names come from the quote or post, or from a layout match checked by eye. Quotes without a reliable provider still count in the overall figures. Car-value tables use the FBT base value; quotes without one remain in the other tables.
 
-**Benchmarks.** The 7% and 8% comparisons are reference points, not measured financier rates or a direct measure of provider commission. The cheapest providers' median rates are 7.2–7.8%, while the quotes with disclosed brokerage show a rate before it of 7.4–8.6% ([details](#what-disclosed-commissions-say-about-the-financiers-rate)). The cost above 8% is therefore closer to the provider's commission and fees than the cost above 7%, but neither comparison captures management fees or insurance commissions.
+**Benchmarks.** The 7% and 8% comparisons are reference points, not measured financier rates or a direct measure of provider commission. The cheapest providers' median rates are 7.2–7.8%, while the quotes with disclosed brokerage show a rate before it of 7.4–8.6% ([details](#what-disclosed-commissions-say-about-the-financiers-rate)). The cost above 8% is therefore closer to the provider's commission and fees than the cost above 7%, but neither comparison captures management fees or additional commissions derived from bundled products.
 
 Every quote used, with the figures behind its rate and a calculator link, is in the [CSV file](/data/rate-study-quotes.csv). See also [Corrections](#corrections).
 
