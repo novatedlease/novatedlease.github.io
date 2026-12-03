@@ -100,7 +100,7 @@ function rateStudyCard(logoBase64: string) {
         ] } },
         { type: 'div', props: { style: { display: 'flex', flex: 1, alignItems: 'flex-end', gap: '40px', marginTop: '24px' }, children: [
           { type: 'div', props: { style: { display: 'flex', flexDirection: 'column', gap: '10px', width: '330px' }, children: [
-            chip(`${median.toFixed(1)}%`, 'typical effective rate'),
+            chip(`${median.toFixed(1)}%`, 'median effective rate'),
             chip(`${below8}%`, 'of quotes under 8%'),
             chip(`${over12}%`, 'at 12% or more'),
           ] } },
