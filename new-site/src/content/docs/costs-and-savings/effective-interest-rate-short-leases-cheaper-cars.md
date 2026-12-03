@@ -55,6 +55,10 @@ Some providers instead apply a **percentage-based brokerage** — for example, a
 If your provider uses percentage-based brokerage, the effective interest rate should be roughly consistent across different car values and lease lengths — all else being equal.
 :::
 
+:::info[What the real quotes show]
+Our [study of real quotes posted online](/costs-and-savings/novated-lease-interest-rates-reddit-quotes/) found that only some providers show this pattern. For most, the rate stays much the same whatever the car or the lease length. A minority charge noticeably more on shorter leases or cheaper cars, which is consistent with a fixed-dollar margin. The study's tables by [lease term](/costs-and-savings/novated-lease-interest-rates-reddit-quotes/#by-lease-term) and by [car value](/costs-and-savings/novated-lease-interest-rates-reddit-quotes/#by-car-value) show which ones.
+:::
+
 ---
 
 ## Example 1 — Cheaper vs more expensive car
