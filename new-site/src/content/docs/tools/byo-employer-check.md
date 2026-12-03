@@ -13,7 +13,6 @@ hide:
   margin: 16px 0 24px 0;
   padding: 14px 16px;
   border: 1px solid rgba(0, 100, 200, 0.25);
-  border-left: 4px solid #2b6cb0;
   border-radius: 8px;
   background: rgba(43, 108, 176, 0.05);
   font-size: 0.92em;

@@ -759,9 +759,9 @@ button {
 }
 
 .article-content blockquote {
-  border-left: 3px solid var(--nl-blue);
+  border: 1px solid var(--color-border);
   background: var(--nl-blue-light);
-  border-radius: 0 var(--radius-md) var(--radius-md) 0;
+  border-radius: var(--radius-md);
   padding: 0.75em 1.1em;
   margin: 1.25em 0;
   color: var(--color-text-soft);
@@ -956,7 +956,6 @@ button {
 .admonition {
   border-radius: var(--radius-lg);
   border: 1px solid transparent;
-  border-left-width: 4px;
   margin: 1.4em 0;
   /* Same reading density as .article-content, including boxes placed outside
      it (the support box under every article, the calculator page). */
@@ -1015,7 +1014,6 @@ button {
 .admonition--draft {
   background: rgba(217, 119, 6, 0.04);
   border: 1px dashed #d97706;
-  border-left: 4px solid #d97706;
 }
 .admonition--draft .admonition__title {
   background: rgba(217, 119, 6, 0.08);
@@ -2075,9 +2073,9 @@ body.drawer-open {
 }
 
 .home-calc-preview__label--neg { color: #b91c1c; }
-.home-calc-preview__saving--neg {
+.home-calc-preview__saving.home-calc-preview__saving--neg {
   background: rgba(220, 38, 38, 0.06);
-  border-left-color: #dc2626;
+  border-color: #dc2626;
 }
 .home-calc-preview__saving--neg .home-calc-preview__saving-amount { color: #dc2626; }
 .home-calc-preview__result-row .neg { color: #dc2626; font-weight: 600; }
@@ -2117,7 +2115,7 @@ body.drawer-open {
   margin: 10px 14px;
   padding: 12px 14px;
   background: rgba(5, 150, 105, 0.06);
-  border-left: 3px solid #059669;
+  border: 1px solid rgba(5, 150, 105, 0.35);
   border-radius: var(--radius-sm);
 }
 
