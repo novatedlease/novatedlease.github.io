@@ -2604,6 +2604,7 @@ body.drawer-open {
 .boxplot .bx-cash { fill: none; stroke: var(--adm-caution-text); stroke-width: 2.5; }
 .boxplot .bx-cashdot { fill: var(--adm-caution-text); }
 .boxplot .bx-cashlab { font-size: 12px; font-weight: 600; fill: var(--adm-caution-text); }
+.boxplot .bx-cashval { font-size: 10.5px; font-weight: 600; fill: var(--adm-caution-text); font-family: var(--font-mono); }
 .boxplot .bx-fin { fill: var(--nl-blue-mid); stroke: var(--nl-blue); stroke-width: 1.2; }
 .boxplot .bx-comm { fill: var(--adm-caution-text); fill-opacity: 0.35; stroke: var(--adm-caution-text); stroke-width: 1.2; }
 .boxplot .bx-key, .boxplot .bx-rowlab { font-size: 12px; fill: var(--color-text-soft, var(--color-text)); }
