@@ -2589,6 +2589,17 @@ body.drawer-open {
 .boxplot .bx-q { stroke: var(--nl-blue); stroke-width: 1.5; opacity: 0.6; }
 .boxplot .bx-qlabel { font-size: 12px; font-weight: 500; fill: var(--color-text-soft, var(--color-text)); }
 .boxplot .bx-dot { fill: var(--nl-blue); fill-opacity: 0.55; }
+/* Rate study: quarter chart and commission chart (gen_charts.py, 2026-12-03) */
+.boxplot .bx-band { fill: var(--nl-blue-mid); stroke: none; }
+.boxplot .bx-medline { fill: none; stroke: var(--nl-blue); stroke-width: 2.5; }
+.boxplot .bx-meddot { fill: var(--nl-blue); stroke: var(--color-bg); stroke-width: 1.5; }
+.boxplot .bx-val { font-size: 12px; font-weight: 600; fill: var(--color-text-soft, var(--color-text)); }
+.boxplot .bx-cash { fill: none; stroke: var(--adm-caution-text); stroke-width: 2.5; }
+.boxplot .bx-cashdot { fill: var(--adm-caution-text); }
+.boxplot .bx-cashlab { font-size: 12px; font-weight: 600; fill: var(--adm-caution-text); }
+.boxplot .bx-fin { fill: var(--nl-blue-mid); stroke: var(--nl-blue); stroke-width: 1.2; }
+.boxplot .bx-comm { fill: var(--adm-caution-text); fill-opacity: 0.35; stroke: var(--adm-caution-text); stroke-width: 1.2; }
+.boxplot .bx-key, .boxplot .bx-rowlab { font-size: 12px; fill: var(--color-text-soft, var(--color-text)); }
 
 /* sample-selection flow chart */
 .article-content .flowfig { margin: 1.4em 0; }
