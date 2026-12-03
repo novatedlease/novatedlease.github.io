@@ -152,7 +152,7 @@ Median effective interest rate by provider and quarter posted, for the 7 provide
 
 **In short: on the 18 quotes that state the provider's brokerage in dollars, it adds about 0.7 of a point to the rate. What's left, roughly the financier's own rate, is 7.4–8.6%.**
 
-On top of repaying the car, a novated lease can carry two finance costs. The financier charges for providing the money, much like interest on a car loan. The novated lease provider may also receive brokerage or commission for arranging that finance. If that brokerage comes to $3,000 over the lease, it can increase the payments without buying more car. The effective interest rate we work out from the amount financed, payments and residual reflects both costs.
+On these quotes, the finance payment reflects two charges on top of repaying the car: the financier's charge for lending the money, and the novated lease provider's commission for arranging the finance. We use that single payment, the amount financed and the residual to calculate the customer's effective interest rate.
 
 Quotes for Queensland Government employees have to include a standard disclosure: the finance rate, and the brokerage and any commission the provider earns from the finance, in dollars per fortnight. One provider's version reads: “The quote includes finance brokerage of $14.64 inc GST per fortnight and a commission of $0.00 inc GST per fortnight from relevant suppliers.” Some providers print the same wording for other employers. 18 quotes in this study show it: 9 from SPA, 5 from Easi, 3 from Alliance, 1 from Smart Leasing.
 
