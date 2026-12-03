@@ -219,7 +219,7 @@ import FullPage from '../../layouts/FullPage.astro';
       h += '</tbody></table></div>';
       h += '<p class="ql-note">Some posts or images have since been deleted by the people who posted them. Select a car to see the figures its rate was worked out from, and a link to the original post.</p>';
       if (rows.some(function (q) { return q.ve; })) h += '<p class="ql-note">A car value marked <strong>≈</strong> isn\'t shown on the quote. It\'s estimated from the residual, which on quotes that show both lands within about 1% of the car value.</p>';
-      h += '<p class="ql-note"><strong>Interest vs 8%</strong> is how much more interest the quote charges over the whole lease than the same loan at 8% would. A minus sign means it charges less.</p>';
+      h += '<p class="ql-note"><strong>Interest vs 8%</strong> is how much more interest the quote charges over the whole lease than the same finance at 8% would. A minus sign means it charges less. The study’s <a href="/costs-and-savings/novated-lease-interest-rates-reddit-quotes/#what-disclosed-commissions-say-about-the-financiers-rate">disclosed-brokerage quotes</a> show rates before brokerage of 7.4–8.6%, which makes 8% a useful benchmark rather than a measured base rate for every lease.</p>';
       out.innerHTML = h;
     }
 
