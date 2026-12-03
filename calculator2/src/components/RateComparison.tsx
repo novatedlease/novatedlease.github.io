@@ -65,8 +65,9 @@ export function matchQuotes(rows: StudyRow[], value: number, termMonths: number,
   return { n: m.length, lower: Number.isFinite(mine) ? rates.filter((r) => r < mine).length : 0, median, band };
 }
 
-function lookupHref(value: number, termMonths: number) {
-  return `${QUOTE_LOOKUP}?value=${Math.round(value)}&term=${termMonths}`;
+function lookupHref(value: number, termMonths: number, ratePct: number | null) {
+  // The reader's own rate is passed only when it was worked out from their quote, not the assumed default.
+  return `${QUOTE_LOOKUP}?value=${Math.round(value)}&term=${termMonths}${ratePct != null ? `&rate=${ratePct.toFixed(2)}` : ""}`;
 }
 
 function carLabel(value: number, termMonths: number) {
@@ -99,7 +100,7 @@ export function RateComparison({
   const term = Math.round(leaseYears * 12);
   const m = matchQuotes(data.rows, value, term, ratePct);
   if (!m) return null;
-  const href = lookupHref(value, term);
+  const href = lookupHref(value, term, assumed ? null : ratePct);
   const link = (
     <a href={href} target="_blank" rel="noopener">
       See them →

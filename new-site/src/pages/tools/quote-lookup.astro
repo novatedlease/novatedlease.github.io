@@ -25,7 +25,7 @@ import FullPage from '../../layouts/FullPage.astro';
         </div>
         <div class="ql-hint">Price including GST and dealer delivery, before rego and stamp duty. It's printed on most quotes.</div>
       </div>
-      <div class="ql-field">
+      <div class="ql-field ql-field--term">
         <label for="ql-term">Lease length</label>
         <select id="ql-term">
           <option value="12">1 year</option>
@@ -34,6 +34,14 @@ import FullPage from '../../layouts/FullPage.astro';
           <option value="48">4 years</option>
           <option value="60" selected>5 years</option>
         </select>
+      </div>
+      <div class="ql-field ql-field--rate">
+        <label for="ql-rate">Your quote's rate <span class="ql-opt">(optional)</span></label>
+        <div class="ql-money ql-money--pct">
+          <input id="ql-rate" inputmode="decimal" autocomplete="off" placeholder="e.g. 9.8" />
+          <span>%</span>
+        </div>
+        <div class="ql-hint">Use the effective rate <a href="/calculator/">our calculator</a> works out from your quote's figures, not a rate printed on the quote. Printed rates are often measured differently, usually leave out some costs, and can look a point or more lower than the real cost.</div>
       </div>
     </form>
 
@@ -47,6 +55,7 @@ import FullPage from '../../layouts/FullPage.astro';
     var DATA = null;
     var vIn = document.getElementById('ql-value');
     var tIn = document.getElementById('ql-term');
+    var rIn = document.getElementById('ql-rate');
     var out = document.getElementById('ql-out');
     var sortKey = 'd', sortDir = -1;
     var MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
@@ -65,6 +74,11 @@ import FullPage from '../../layouts/FullPage.astro';
       if (!isFinite(n)) return null;
       if (n > 0 && n < 1000) n *= 1000;   // "55" means $55k
       return n;
+    }
+
+    function parseRate() {
+      var n = parseFloat(String(rIn.value).replace(/[^0-9.]/g, ''));
+      return isFinite(n) && n >= 1 && n <= 40 ? n : null;
     }
 
     var PER = { wk: 'a week', fn: 'a fortnight', m: 'a month', yr: 'a year' };
@@ -87,15 +101,33 @@ import FullPage from '../../layouts/FullPage.astro';
       return h + '<p class="ql-muted ql-fig-foot">The ' + pct(q.r) + ' rate was worked out from these figures. <a href="/costs-and-savings/novated-lease-interest-rates-reddit-quotes/#how-the-numbers-were-made">How →</a></p>';
     }
 
-    function strip(rates, med, lo, hi) {
-      var min = 4, max = 16, W = 600, H = 56, pad = 12;
+    // Dot plot: each quote is a dot; quotes with nearly the same rate stack into a column, so a big
+    // search shows its shape (like a histogram) and a small one still shows every quote.
+    function strip(rates, med, lo, hi, mine) {
+      var min = 4, max = 16, W = 600, pad = 12, R = 4.3, STEP = 2 * R + 0.8;
       var x = function (r) { return pad + (Math.max(min, Math.min(max, r)) - min) / (max - min) * (W - 2 * pad); };
-      var s = '<svg class="ql-strip" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Rates of the matching quotes, median ' + pct(med) + '">';
-      s += '<rect x="' + x(lo) + '" y="10" width="' + Math.max(2, x(hi) - x(lo)) + '" height="22" rx="4" class="ql-iqr"/>';
-      rates.forEach(function (r, i) {
-        s += '<circle cx="' + x(r).toFixed(1) + '" cy="' + (16 + (i % 3) * 5) + '" r="3.2" class="ql-dot"/>';
+      var colW = (max - min) * STEP / (W - 2 * pad);        // rate width of one dot column
+      var cols = {}, top = 0;
+      rates.forEach(function (r) {
+        var c = Math.round((Math.max(min, Math.min(max, r)) - min) / colW);
+        cols[c] = (cols[c] || 0) + 1; top = Math.max(top, cols[c]);
       });
-      s += '<line x1="' + x(med) + '" x2="' + x(med) + '" y1="6" y2="36" class="ql-med"/>';
+      var labelH = mine != null ? 18 : 0;
+      var dotsH = Math.max(3, top) * STEP, y0 = labelH + 6 + dotsH;  // baseline of the dots
+      var H = y0 + 12 + 22;
+      var s = '<svg class="ql-strip" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Rates of the ' + rates.length + ' matching quotes, median ' + pct(med) +
+        (mine != null ? ', yours ' + pct(mine) : '') + '">';
+      s += '<rect x="' + x(lo).toFixed(1) + '" y="' + (y0 + 3) + '" width="' + Math.max(2, x(hi) - x(lo)).toFixed(1) + '" height="8" rx="3" class="ql-iqr"/>';
+      Object.keys(cols).forEach(function (c) {
+        var cx = pad + c * (W - 2 * pad) / ((max - min) / colW);
+        for (var n = 0; n < cols[c]; n++) s += '<circle cx="' + cx.toFixed(1) + '" cy="' + (y0 - R - n * STEP).toFixed(1) + '" r="' + R + '" class="ql-dot"/>';
+      });
+      s += '<line x1="' + x(med).toFixed(1) + '" x2="' + x(med).toFixed(1) + '" y1="' + (labelH + 2) + '" y2="' + (y0 + 13) + '" class="ql-med"/>';
+      if (mine != null) {
+        var mx = x(mine), anchor = mx > W - 70 ? 'end' : mx < 70 ? 'start' : 'middle';
+        s += '<line x1="' + mx.toFixed(1) + '" x2="' + mx.toFixed(1) + '" y1="' + (labelH + 2) + '" y2="' + (y0 + 13) + '" class="ql-mine"/>';
+        s += '<text x="' + mx.toFixed(1) + '" y="' + (labelH - 4) + '" text-anchor="' + anchor + '" class="ql-mine-label">Yours ' + pct(mine) + (mine > max ? ' →' : mine < min ? ' ←' : '') + '</text>';
+      }
       for (var t = min; t <= max; t += 2) {
         s += '<text x="' + x(t) + '" y="' + (H - 4) + '" text-anchor="middle" class="ql-tick">' + t + '%</text>';
       }
@@ -107,6 +139,8 @@ import FullPage from '../../layouts/FullPage.astro';
       var v = parseValue(), t = +tIn.value;
       var url = new URL(location.href);
       if (v) url.searchParams.set('value', Math.round(v)); else url.searchParams.delete('value');
+      var mine = parseRate();
+      if (mine != null) url.searchParams.set('rate', mine); else url.searchParams.delete('rate');
       url.searchParams.set('term', t);
       history.replaceState(null, '', url);
       if (!v || v < 10000) {
@@ -137,8 +171,13 @@ import FullPage from '../../layouts/FullPage.astro';
       h += '</p>';
       if (m.length >= 4) {
         h += '<p class="ql-big">Typical rate <strong>' + pct(med) + '</strong>. Half were between ' + pct(q1) + ' and ' + pct(q3) + '.</p>';
-        h += strip(rates, med, q1, q3);
-        h += '<p class="ql-legend"><span class="ql-key ql-key--dot"></span> each quote <span class="ql-key ql-key--iqr"></span> middle half <span class="ql-key ql-key--med"></span> median</p>';
+        if (mine != null) {
+          var below = rates.filter(function (r) { return r < mine; }).length;
+          h += '<p class="ql-mine-line">Your ' + pct(mine) + ': <strong>' + (below === 0 ? 'none' : below) + ' of ' + m.length + '</strong> of these quotes charged less.</p>';
+        }
+        h += strip(rates, med, q1, q3, mine);
+        h += '<p class="ql-legend"><span class="ql-key ql-key--dot"></span> each quote <span class="ql-key ql-key--iqr"></span> middle half <span class="ql-key ql-key--med"></span> median' +
+          (mine != null ? ' <span class="ql-key ql-key--mine"></span> your rate' : '') + '</p>';
       }
       if (m.length < 5) h += '<p class="ql-muted">With this few quotes, read them as examples rather than a typical rate.</p>';
       h += '<p class="ql-calc">Have a quote of your own? <a href="/calculator/">Work out its rate in the calculator →</a></p>';
@@ -185,10 +224,12 @@ import FullPage from '../../layouts/FullPage.astro';
     vIn.addEventListener('input', render);
     vIn.addEventListener('blur', function () { var v = parseValue(); if (v) vIn.value = Math.round(v).toLocaleString('en-AU'); });
     tIn.addEventListener('change', render);
+    rIn.addEventListener('input', render);
 
     var qs = new URLSearchParams(location.search);
     if (qs.get('value')) vIn.value = (+qs.get('value')).toLocaleString('en-AU');
     if (/^(12|24|36|48|60)$/.test(qs.get('term') || '')) tIn.value = qs.get('term');
+    if (/^\d{1,2}(\.\d+)?$/.test(qs.get('rate') || '')) rIn.value = (+qs.get('rate')).toFixed(2);
 
     render();
     fetch('/data/rate-study-quotes.json').then(function (r) { return r.json(); }).then(function (d) { DATA = d; render(); })
@@ -204,13 +245,21 @@ import FullPage from '../../layouts/FullPage.astro';
     .ql-page { padding: 24px 16px 40px; }
     .ql-page h1 { font-size: 1.5rem; }
     .ql-form { padding: 14px; }
-    .ql-field:last-child { flex: 1 1 100%; }
+    .ql-field--term { flex: 1 1 100%; }
     .ql-table { font-size: 0.85em; }
   }
   .ql-page > p.ql-sub { color: var(--color-text-muted); font-size: 0.95em; }
   .ql-form { display: flex; flex-wrap: wrap; gap: 16px 24px; margin: 24px 0 8px; padding: 18px; border: 1px solid var(--color-border); border-radius: 12px; background: var(--color-bg-subtle); }
   .ql-field { flex: 1 1 220px; min-width: 0; }
-  .ql-field:last-child { flex: 0 1 160px; }
+  .ql-field--term { flex: 0 1 160px; }
+  .ql-field--rate { flex: 1 1 100%; }
+  .ql-field--rate .ql-money { max-width: 160px; padding-left: 0; padding-right: 12px; }
+  .ql-opt { font-weight: 400; color: var(--color-text-muted); }
+  .ql-hint a { color: var(--nl-blue); }
+  .ql-mine-line { font-size: 1.05em; }
+  .ql-mine { stroke: #d97706; stroke-width: 2.5; stroke-dasharray: 4 3; }
+  .ql-mine-label { fill: #d97706; font-size: 13px; font-weight: 700; }
+  .ql-key--mine { width: 0; height: 14px; border-left: 2.5px dashed #d97706; }
   .ql-field label { display: block; font-weight: 700; font-size: 0.9375rem; margin-bottom: 6px; }
   .ql-money { display: flex; align-items: center; border: 2px solid var(--nl-blue); border-radius: 8px; background: var(--color-surface); padding-left: 12px; }
   .ql-money span { color: var(--color-text-muted); font-weight: 600; }
