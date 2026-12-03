@@ -62,7 +62,7 @@ import FullPage from '../../layouts/FullPage.astro';
 
     function money(n) { return '$' + Math.round(n).toLocaleString('en-AU'); }
     function k(n) { return '$' + (Math.round(n / 1000)).toLocaleString('en-AU') + 'k'; }
-    function month(d) { return MON[+d.slice(5, 7) - 1] + ' ' + d.slice(0, 4); }
+    function month(d) { return MON[+d.slice(5, 7) - 1] + ' \u2019' + d.slice(2, 4); }   // "Nov ’26": keeps the column narrow on phones
     function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
     function pct(r) { return r.toFixed(1) + '%'; }
     function quant(sorted, p) {
@@ -87,7 +87,10 @@ import FullPage from '../../layouts/FullPage.astro';
       var li = function (k, v) { return '<div><dt>' + k + '</dt><dd>' + v + '</dd></div>'; };
       var timing = q.D ? 'First ' + q.D + (q.D === 1 ? ' month' : ' months') + ' deferred' : 'No months deferred';
       if (q.a) timing += '. Paid at the end of each month (in arrears)';
-      var h = '<dl class="ql-fig-list">' +
+      var xs = q.x >= 0 ? '+' + money(q.x) : '−' + money(-q.x);
+      var h = '<p class="ql-fig-post"><a href="https://www.reddit.com/r/NovatedLeasingAU/comments/' + esc(q.u) + '" target="_blank" rel="noopener nofollow">Open the original Reddit post ↗</a></p>' +
+        '<dl class="ql-fig-list">' +
+        li('Interest vs 8%', xs) +
         li('Amount financed, without GST', money(q.F) + ' <span class="ql-muted">(' + (q.fp ? 'printed on the quote' : 'worked out from other figures on the quote') + ')</span>') +
         (q.ve ? li('Car value', '≈' + money(q.v) + ' <span class="ql-muted">(not shown on the quote; estimated from the residual)</span>') : '') +
         li('Residual, without GST', money(q.R)) +
@@ -193,26 +196,28 @@ import FullPage from '../../layouts/FullPage.astro';
         return '<th class="' + (cls || '') + '"><button type="button" data-sort="' + key + '" aria-pressed="' + on + '">' + label + arrow + '</button></th>';
       };
       h += '<div class="ql-table-wrap"><table class="ql-table"><thead><tr>' +
-        th('d', 'Date') + th('p', 'Provider') + '<th>Car</th>' + th('v', 'Car value', 'num') + th('r', 'Rate', 'num') + th('x', 'Interest vs 8%', 'num') + '<th>Post</th></tr></thead><tbody>';
+        th('d', 'Date') + th('p', 'Provider', 'ql-col-p') + '<th>Car</th>' + th('v', 'Car value', 'num') + th('r', 'Rate', 'num') + th('x', 'Interest vs 8%', 'num ql-col-x') + '</tr></thead><tbody>';
       rows.forEach(function (q, i) {
         var x = q.x >= 0 ? '+' + money(q.x) : '−' + money(-q.x);
-        h += '<tr><td class="nowrap">' + month(q.d) + '</td><td>' + esc(q.p) + '</td><td>' + (q.c ? esc(q.c) : '<span class="ql-muted">Not stated</span>') +
-          '</td><td class="num">' + (q.ve ? '<span title="Estimated from the residual">≈' + money(q.v) + '</span>' : money(q.v)) + '</td><td class="num"><strong>' + pct(q.r) + '</strong></td><td class="num">' + x +
-          '</td><td><a href="https://www.reddit.com/r/NovatedLeasingAU/comments/' + esc(q.u) + '" target="_blank" rel="noopener nofollow">Post ↗</a> <button type="button" class="ql-fig-btn" aria-expanded="false" aria-controls="ql-fig-' + i + '">Figures</button></td></tr>' +
-          '<tr class="ql-fig" id="ql-fig-' + i + '" hidden><td colspan="7"><div class="ql-fig-in">' + figures(q) + '</div></td></tr>';
+        // The car name opens the quote's figures and its Reddit link (one control instead of Post + Figures).
+        h += '<tr><td class="nowrap">' + month(q.d) + '</td><td class="ql-col-p">' + esc(q.p) + '</td><td><button type="button" class="ql-car" aria-expanded="false" aria-controls="ql-fig-' + i + '">' +
+          (q.c ? esc(q.c) : 'Car not stated') + '<span class="ql-chev" aria-hidden="true"> ▸</span></button><div class="ql-prov-m">' + esc(q.p) + '</div>' +
+          '</td><td class="num">' + (q.ve ? '<span title="Estimated from the residual">≈' + money(q.v) + '</span>' : money(q.v)) + '</td><td class="num"><strong>' + pct(q.r) + '</strong></td><td class="num ql-col-x">' + x +
+          '</td></tr>' +
+          '<tr class="ql-fig" id="ql-fig-' + i + '" hidden><td colspan="6"><div class="ql-fig-in">' + figures(q) + '</div></td></tr>';
       });
       h += '</tbody></table></div>';
-      h += '<p class="ql-note">Some posts or images have since been deleted by the people who posted them. Select <strong>Figures</strong> on any row to see the numbers from the quote that its rate was worked out from.</p>';
+      h += '<p class="ql-note">Some posts or images have since been deleted by the people who posted them. Select a car to see the figures its rate was worked out from, and a link to the original post.</p>';
       if (rows.some(function (q) { return q.ve; })) h += '<p class="ql-note">A car value marked <strong>≈</strong> isn\'t shown on the quote. It\'s estimated from the residual, which on quotes that show both lands within about 1% of the car value.</p>';
       h += '<p class="ql-note"><strong>Interest vs 8%</strong> is how much more interest the quote charges over the whole lease than the same loan at 8% would. A minus sign means it charges less.</p>';
       out.innerHTML = h;
     }
 
     out.addEventListener('click', function (e) {
-      var fb = e.target.closest('button.ql-fig-btn');
+      var fb = e.target.closest('button.ql-car');
       if (fb) {
         var row = document.getElementById(fb.getAttribute('aria-controls')), open = fb.getAttribute('aria-expanded') !== 'true';
-        row.hidden = !open; fb.setAttribute('aria-expanded', open); fb.textContent = open ? 'Hide' : 'Figures';
+        row.hidden = !open; fb.setAttribute('aria-expanded', open); fb.querySelector('.ql-chev').textContent = open ? ' ▾' : ' ▸';
         return;
       }
       var b = e.target.closest('button[data-sort]');
@@ -247,6 +252,10 @@ import FullPage from '../../layouts/FullPage.astro';
     .ql-form { padding: 14px; }
     .ql-field--term { flex: 1 1 100%; }
     .ql-table { font-size: 0.85em; }
+    .ql-table th, .ql-table td { padding: 7px 6px; }
+    .ql-table th:first-child, .ql-table td:first-child { padding-left: 8px; }
+    .ql-col-x, .ql-col-p { display: none; }
+    .ql-table .ql-prov-m { display: block; }          /* phones: interest vs 8% moves into each quote's figures */
   }
   .ql-page > p.ql-sub { color: var(--color-text-muted); font-size: 0.95em; }
   .ql-form { display: flex; flex-wrap: wrap; gap: 16px 24px; margin: 24px 0 8px; padding: 18px; border: 1px solid var(--color-border); border-radius: 12px; background: var(--color-bg-subtle); }
@@ -294,10 +303,13 @@ import FullPage from '../../layouts/FullPage.astro';
   .ql-table th button:focus-visible { outline: 2px solid var(--nl-blue); outline-offset: 2px; }
   .ql-table .num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
   .ql-table .nowrap { white-space: nowrap; }
-  .ql-fig-btn { font: inherit; font-size: 0.85em; padding: 2px 8px; margin-left: 4px; border: 1px solid var(--color-border-mid); border-radius: 4px; background: var(--color-surface); color: var(--nl-blue); cursor: pointer; white-space: nowrap; }
-  .ql-fig-btn:hover { border-color: var(--nl-blue); }
-  .ql-fig-btn:focus-visible { outline: 2px solid var(--nl-blue); outline-offset: 2px; }
-  .ql-table td:last-child { white-space: nowrap; }
+  .ql-table .ql-car { all: unset; text-align: left; cursor: pointer; color: var(--nl-blue); text-decoration: underline; text-decoration-color: rgba(11, 92, 171, 0.35); text-underline-offset: 3px; }
+  .ql-table .ql-car:hover { text-decoration-color: currentColor; }
+  .ql-table .ql-car:focus-visible { outline: 2px solid var(--nl-blue); outline-offset: 2px; }
+  .ql-chev { font-size: 0.8em; text-decoration: none; display: inline-block; }
+  .ql-prov-m { display: none; font-size: 0.9em; color: var(--color-text-muted); margin-top: 2px; }
+  .ql-fig-post { margin: 2px 0 8px; font-weight: 600; }
+  .ql-fig-post a { color: var(--nl-blue); }
   .ql-table tr.ql-fig td { background: var(--color-bg-subtle); white-space: normal; }
   .ql-fig-in { position: sticky; left: 10px; max-width: min(860px, calc(100vw - 56px)); }
   .ql-fig-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 8px 20px; margin: 4px 0; }
