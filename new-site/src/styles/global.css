@@ -2589,6 +2589,9 @@ body.drawer-open {
 .boxplot .bx-q { stroke: var(--nl-blue); stroke-width: 1.5; opacity: 0.6; }
 .boxplot .bx-qlabel { font-size: 12px; font-weight: 500; fill: var(--color-text-soft, var(--color-text)); }
 .boxplot .bx-dot { fill: var(--nl-blue); fill-opacity: 0.55; }
+/* Rate study provider table: providers with fewer than 10 quotes (gen_md3.py) */
+.rate-prov tr.fewq > * { opacity: 0.62; }
+.rate-prov tr.fewq th small { display: block; font-weight: 400; font-size: 0.72em; color: var(--color-text-muted); }
 /* Rate study: quarter chart and commission chart (gen_charts.py, 2026-12-03) */
 .boxplot .bx-band { fill: var(--nl-blue-mid); stroke: none; }
 .boxplot .bx-medline { fill: none; stroke: var(--nl-blue); stroke-width: 2.5; }

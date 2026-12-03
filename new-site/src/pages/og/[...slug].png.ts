@@ -50,15 +50,89 @@ export const getStaticPaths: GetStaticPaths = async () => {
 
       return {
         params: { slug: urlSlug },
-        props: { title },
+        props: { title, slug: urlSlug },
       };
     });
 };
 
+const RATE_STUDY = 'costs-and-savings/novated-lease-interest-rates-reddit-quotes';
+
+/**
+ * The rate study's share card: headline, three figures and a small histogram, all from the published quote data
+ * (public/data/rate-study-quotes.json, the file the quote lookup reads), so the card stays in step with every rebuild.
+ */
+function rateStudyCard(logoBase64: string) {
+  const data = JSON.parse(readFileSync(resolve(process.cwd(), 'public/data/rate-study-quotes.json'), 'utf8')) as { n_study: number; head?: { median: number; below7_pct: number }; rows: { r: number }[] };
+  const rates = data.rows.map((q) => q.r).sort((a, b) => a - b);
+  const n = rates.length;
+  // Headline figures come from the export, worked out on unrounded rates, so they match the article exactly.
+  const median = data.head?.median ?? (n % 2 ? rates[(n - 1) / 2] : (rates[n / 2 - 1] + rates[n / 2]) / 2);
+  const below7 = data.head?.below7_pct ?? Math.round((100 * rates.filter((r) => r < 7).length) / n);
+  const LO = 5, HI = 20, STEP = 0.5, NB = (HI - LO) / STEP;
+  const bins = new Array(NB).fill(0);
+  for (const r of rates) bins[Math.min(NB - 1, Math.max(0, Math.floor((r - LO) / STEP)))]++;
+  const top = Math.max(...bins);
+  const medBin = Math.floor((median - LO) / STEP);
+  const chip = (big: string, small: string) => ({
+    type: 'div',
+    props: {
+      style: { display: 'flex', flexDirection: 'column', padding: '14px 22px', borderRadius: '14px', backgroundColor: 'rgba(255,255,255,0.08)', border: '1px solid rgba(255,255,255,0.14)' },
+      children: [
+        { type: 'span', props: { style: { color: '#ffffff', fontSize: '46px', fontWeight: 700, letterSpacing: '-0.02em' }, children: big } },
+        { type: 'span', props: { style: { color: 'rgba(255,255,255,0.7)', fontSize: '20px', fontWeight: 400 }, children: small } },
+      ],
+    },
+  });
+  return {
+    type: 'div',
+    props: {
+      style: { width: '1200px', height: '630px', backgroundImage: 'linear-gradient(135deg, #1e3a5c 0%, #0d1b2e 60%, #111827 100%)', display: 'flex', flexDirection: 'column', fontFamily: 'Inter', position: 'relative', padding: '52px 64px', boxSizing: 'border-box' },
+      children: [
+        { type: 'div', props: { style: { position: 'absolute', top: '0', left: '0', right: '0', height: '5px', backgroundImage: 'linear-gradient(90deg, #3b82f6 0%, #06b6d4 50%, #10b981 100%)' } } },
+        { type: 'div', props: { style: { display: 'flex', alignItems: 'center', gap: '16px' }, children: [
+          { type: 'img', props: { src: logoBase64, width: 96, height: 44 } },
+          { type: 'span', props: { style: { color: 'rgba(255,255,255,0.9)', fontSize: '26px', fontWeight: 700 }, children: 'Novated Lease Guide' } },
+        ] } },
+        { type: 'div', props: { style: { display: 'flex', flexDirection: 'column', marginTop: '26px' }, children: [
+          { type: 'span', props: { style: { color: '#ffffff', fontSize: '50px', fontWeight: 700, letterSpacing: '-0.025em', lineHeight: 1.1 }, children: 'What are novated leases really charging?' } },
+          { type: 'span', props: { style: { color: 'rgba(255,255,255,0.72)', fontSize: '24px', fontWeight: 400, marginTop: '10px' }, children: `${n.toLocaleString('en-AU')} real quotes from r/NovatedLeasingAU, each rate worked out the same way` } },
+        ] } },
+        { type: 'div', props: { style: { display: 'flex', flex: 1, alignItems: 'flex-end', gap: '40px', marginTop: '24px' }, children: [
+          { type: 'div', props: { style: { display: 'flex', flexDirection: 'column', gap: '14px', width: '330px' }, children: [
+            chip(`${median.toFixed(1)}%`, 'typical effective rate'),
+            chip(`${below7}%`, 'of quotes under 7%'),
+          ] } },
+          { type: 'div', props: { style: { display: 'flex', flexDirection: 'column', flex: 1 }, children: [
+            { type: 'div', props: { style: { display: 'flex', alignItems: 'flex-end', height: '210px', gap: '3px' }, children:
+              bins.map((k, i) => ({ type: 'div', props: { style: { flex: 1, height: `${Math.max(2, (k / top) * 200)}px`, borderRadius: '3px 3px 0 0', backgroundColor: i === medBin ? '#5c9de0' : 'rgba(92,157,224,0.45)' } } })) } },
+            { type: 'div', props: { style: { display: 'flex', justifyContent: 'space-between', marginTop: '8px', color: 'rgba(255,255,255,0.55)', fontSize: '18px' }, children: [
+              { type: 'span', props: { children: '5%' } }, { type: 'span', props: { children: '10%' } }, { type: 'span', props: { children: '15%' } }, { type: 'span', props: { children: '20%+' } },
+            ] } },
+          ] } },
+        ] } },
+        { type: 'div', props: { style: { display: 'flex', justifyContent: 'space-between', marginTop: '18px', color: 'rgba(255,255,255,0.45)', fontSize: '18px' }, children: [
+          { type: 'span', props: { children: 'How the rates are spread' } }, { type: 'span', props: { children: 'novatedlease.guide' } },
+        ] } },
+      ],
+    },
+  };
+}
+
 export const GET: APIRoute = async ({ props }) => {
   const title = (props as { title: string }).title;
+  const slug = (props as { slug?: string }).slug;
   const fonts = await getFonts();
   const logoBase64 = getLogo();
+  if (slug === RATE_STUDY) {
+    const svg = await satori(rateStudyCard(logoBase64) as Parameters<typeof satori>[0], {
+      width: 1200, height: 630,
+      fonts: [
+        { name: 'Inter', data: fonts.bold, weight: 700, style: 'normal' },
+        { name: 'Inter', data: fonts.regular, weight: 400, style: 'normal' },
+      ],
+    });
+    return new Response(await sharp(Buffer.from(svg)).png().toBuffer(), { headers: { 'Content-Type': 'image/png' } });
+  }
 
   const svg = await satori(
     {
