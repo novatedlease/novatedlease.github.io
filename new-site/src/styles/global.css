@@ -2600,6 +2600,8 @@ body.drawer-open {
 .boxplot .bx-fin { fill: var(--nl-blue-mid); stroke: var(--nl-blue); stroke-width: 1.2; }
 .boxplot .bx-comm { fill: var(--adm-caution-text); fill-opacity: 0.35; stroke: var(--adm-caution-text); stroke-width: 1.2; }
 .boxplot .bx-key, .boxplot .bx-rowlab { font-size: 12px; fill: var(--color-text-soft, var(--color-text)); }
+.boxplot .bx-iqr { fill: var(--color-text-soft, var(--color-text)); fill-opacity: 0.8; stroke: var(--color-bg); stroke-width: 1; }
+.boxplot .bx-medtick { stroke: var(--color-text); stroke-width: 3.5; stroke-linecap: round; }
 
 /* sample-selection flow chart */
 .article-content .flowfig { margin: 1.4em 0; }
