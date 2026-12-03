@@ -12,7 +12,7 @@ Is your novated lease quote a good deal? I worked out the real interest rate on 
 
 :::note[In short]
 - **The median quote is 9.7%:** half are higher, half lower. The middle half sit between 8.4% and 11.6%. 17% are under 8% and 21% are 12% or more.
-- **Where your quote lands matters.** On a five-year lease with the median amount financed (about $59,000), a quote at the dearer end (11.6%) costs about **$6,600 more** in finance payments than one at the cheaper end (8.4%). At the median, a quote costs about $2,700 more over the lease than the same lease at 8%.
+- **Where your quote lands matters.** Take an EV at this study's median price (about $63,000 drive-away) on a five-year lease, for someone earning $100,000 (30% tax bracket plus 2% Medicare). Our calculator's Simple mode puts them about **$29,500** better off than paying cash at a cheaper-end rate (8.4%), but only about **$24,300** at a dearer-end rate (11.6%): **$5,200 less**, after tax.
 - **Short leases and cheaper cars** have the longest tail of expensive quotes.
 - [Work out your own quote's rate](/calculator/), then [compare it with quotes for a car like yours](/tools/quote-lookup/).
 :::
