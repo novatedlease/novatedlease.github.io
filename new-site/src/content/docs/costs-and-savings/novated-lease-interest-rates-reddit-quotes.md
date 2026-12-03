@@ -140,8 +140,6 @@ Novated lease rates moved with it only partly. From the end of 2025 to November 
 | 2026 Q3 | 201 | 9.8% | 8.3–11.7% | 79% | 4.35% → 4.60% (rise 29 Sep) |
 | 2026 Q4 | 196 | 10.0% | 8.8–11.9% | 91% | 4.60% → 4.85% (rise 3 Nov) |
 
-Cash rate decisions are dated by the Reserve Bank's announcement; source: [Reserve Bank of Australia, cash rate target](https://www.rba.gov.au/statistics/cash-rate/).
-
 Provider by provider, the picture is clearer. The providers at the cheaper end show the rise plainly: their rates climbed by about 1.3 to 2 points between mid-2025 and late 2026, more or less in step with the rise in funding costs. The providers that were already dearer show no clear trend, moving up and down from quarter to quarter by more than the cash rate moved. A likely reading is that providers with a thin margin have to pass on higher funding costs, while those with a wide margin can absorb them. Each provider's mix of cars and terms also changes from quarter to quarter, which can move a median by a point on its own, so read single cells with care.
 
 <!--provqtr:start-->
