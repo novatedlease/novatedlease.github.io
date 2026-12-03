@@ -30,7 +30,7 @@ Is your novated lease quote a good deal? I worked out the real interest rate on 
 - **Below about 8.4%:** cheaper than three in four quotes posted here. **Around 9.7%:** the middle. **Above about 11.6%:** dearer than three in four.
 - **If yours is on the high side,** ask for an itemised amount financed and check what extras are financed with the car. It's also worth asking whether your employer allows a [self-managed (BYO) lease](/tools/byo-employer-check/), where you choose your own financier.
 - **Compare like with like.** Short leases and cheaper cars show a higher rate for the same dollar margin ([why](/costs-and-savings/effective-interest-rate-short-leases-cheaper-cars/)). The [quote lookup](/tools/quote-lookup/) shows posted quotes for cars like yours.
-- **The rate isn't the whole cost.** Fees, insurance and running-cost budgets matter too; see [why novated lease rates look high](/costs-and-savings/why-nl-interest-looks-high/).
+- **The rate isn't the whole cost.** Also watch for the admin fee, which is separate from the commission baked into the finance.
 <!--yourquote:end-->
 
 ## By provider
