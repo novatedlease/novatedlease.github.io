@@ -527,6 +527,11 @@ export const GUIDES: ProviderGuide[] = [
     pointers: [
       { field: "driveaway", text: "“Vehicle Purchase Price” may omit on-road costs. Check it includes GST and all on-road charges before using it.", more: "If it does not, ask the dealer for the full drive-away price." },
       {
+        field: "driveaway",
+        text: "Its “GST Saving on Purchase Price” is the whole price ÷ 11. We use the FBT value ÷ 11, so your rate may show up to half a point low.",
+        more: "Stamp duty and rego carry no GST, so Remunerator's saving is a few hundred dollars too high, and its residual and payment are set on the price less that saving. Your final contract may finance slightly more than quoted, with a slightly higher payment and about the same rate.",
+      },
+      {
         field: "payment",
         text: "If you see “Lease Payment (excl GST)” under “Annual Car Expenses”, it's a yearly total: choose “Per year (total)”.",
         more: "Yearly on all 7 Remunerator quotes we checked. The per-fortnight and per-month boxes on the summary are the whole salary deduction, including running costs.",

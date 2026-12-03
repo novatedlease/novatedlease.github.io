@@ -15,7 +15,7 @@ This Remunerator example prints a **Lease Payment (excl GST)** separately from t
 <!-- provider-traps:begin -->
 ## What catches people out on a Remunerator quote
 
-- **Drive-away price:** “Vehicle Purchase Price” may omit on-road costs. Check it includes GST and all on-road charges before using it.
+- **Drive-away price:** “Vehicle Purchase Price” may omit on-road costs. Check it includes GST and all on-road charges before using it. Its “GST Saving on Purchase Price” is the whole price ÷ 11. We use the FBT value ÷ 11, so your rate may show up to half a point low.
 - **Finance payment:** If you see “Lease Payment (excl GST)” under “Annual Car Expenses”, it's a yearly total: choose “Per year (total)”.
 <!-- provider-traps:end -->
 

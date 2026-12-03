@@ -1506,6 +1506,13 @@
           "image": "/assets/images/quote-guide/remunerator/field-driveaway.webp"
         },
         {
+          "field": "driveaway",
+          "kind": "trap",
+          "text": "Its “GST Saving on Purchase Price” is the whole price ÷ 11. We use the FBT value ÷ 11, so your rate may show up to half a point low.",
+          "more": "Stamp duty and rego carry no GST, so Remunerator's saving is a few hundred dollars too high, and its residual and payment are set on the price less that saving. Your final contract may finance slightly more than quoted, with a slightly higher payment and about the same rate.",
+          "image": "/assets/images/quote-guide/remunerator/field-driveaway.webp"
+        },
+        {
           "field": "defer",
           "kind": "locate",
           "text": "If you see “Number of Lease Payments: 59” on a 60-month term, that's a 1-month deferral.",
