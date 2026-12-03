@@ -337,7 +337,7 @@ export function deriveInputsFromSimpleAnswers(answers: SimpleModeAnswers): Simpl
         (rate !== ASSUMED_EFFECTIVE_RATE
           ? `You set the effective interest rate to ${pctLabel(rate)}% with the slider. Our default is ${pctLabel(ASSUMED_EFFECTIVE_RATE)}%. `
           : "") +
-        `Since you don't have a real quote yet, we have assumed an effective interest rate of ${pctLabel(ASSUMED_EFFECTIVE_RATE)}% p.a. for this simulation: the middle of the roughly 8-12% p.a. range that's typical in the current novated lease market, and close to the middle of 847 real quotes posted online between July 2025 and November 2026 (9.7%). Real quotes can differ meaningfully from this; get an actual quote and enter it (choose 'I have a quote' in Guided mode) to see your true effective rate.\n\n[What 847 real quotes charged](https://novatedlease.guide/costs-and-savings/novated-lease-interest-rates-reddit-quotes/)`,
+        `Since you don't have a real quote yet, we have assumed an effective interest rate of ${pctLabel(ASSUMED_EFFECTIVE_RATE)}% p.a. for this simulation: the middle of the roughly 8-12% p.a. range that's typical in the current novated lease market, and close to the middle of 847 real quotes posted online between July 2025 and November 2026 (9.8%). Real quotes can differ meaningfully from this; get an actual quote and enter it (choose 'I have a quote' in Guided mode) to see your true effective rate.\n\n[What 847 real quotes charged](https://novatedlease.guide/costs-and-savings/novated-lease-interest-rates-reddit-quotes/)`,
     },
     {
       field: "monthsDeferred",
