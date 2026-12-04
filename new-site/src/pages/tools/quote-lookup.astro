@@ -241,7 +241,11 @@ import FullPage from '../../layouts/FullPage.astro';
     tIn.addEventListener('change', render);
     rIn.addEventListener('input', render);
 
-    var qs = new URLSearchParams(location.search);
+    // Links pasted through Reddit's rich-text editor (and some apps) arrive as "?term=60&amp;value=…": the
+    // browser then reads "amp;value". Accept both, and tidy the address bar so a re-shared link is clean.
+    var search = location.search.replace(/&amp(;|%3B)/gi, '&');
+    if (search !== location.search) history.replaceState(null, '', location.pathname + search + location.hash);
+    var qs = new URLSearchParams(search);
     if (qs.get('value')) vIn.value = (+qs.get('value')).toLocaleString('en-AU');
     if (/^(12|24|36|48|60)$/.test(qs.get('term') || '')) tIn.value = qs.get('term');
     if (/^\d{1,2}(\.\d+)?$/.test(qs.get('rate') || '')) rIn.value = (+qs.get('rate')).toFixed(2);
