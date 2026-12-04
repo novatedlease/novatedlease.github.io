@@ -1,7 +1,7 @@
 ---
-title: "What Interest Rates Are Novated Leases Really Charging? 833 Reddit Quotes Compared"
+title: "Novated Lease Interest Rates in Australia: 833 Real Quotes Compared"
 datePublished: "2026-12-04"
-description: "Effective interest rates implied by 833 verified novated lease quotes posted on r/NovatedLeasingAU, by provider, car value, lease term and quarter, with 7% and 8% comparison benchmarks."
+description: "The median effective interest rate on 833 real Australian novated lease quotes was 9.7%, and 20% were 12% or more. Rates by provider, car value and lease term, and a lookup to check yours."
 ---
 
 # What are novated leases really charging? 833 real quotes, and how yours compares

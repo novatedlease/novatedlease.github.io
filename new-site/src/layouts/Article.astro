@@ -15,6 +15,7 @@ interface Props {
   dateModified?: string;
   coAuthor?: { name: string; url?: string; jobTitle?: string };
   hide?: string[];
+  extraSchemas?: object[];
 }
 
 const {
@@ -27,6 +28,7 @@ const {
   dateModified,
   coAuthor,
   hide = [],
+  extraSchemas,
 } = Astro.props;
 
 const showSupport = !hide.includes('support');
@@ -48,7 +50,7 @@ for (const entry of navigation) {
 }
 ---
 
-<Base title={title} description={description} ogImage={ogImage} ogType="article" articleMeta={title ? { title, description, datePublished, dateModified, coAuthor } : undefined}>
+<Base title={title} description={description} ogImage={ogImage} ogType="article" extraSchemas={extraSchemas} articleMeta={title ? { title, description, datePublished, dateModified, coAuthor } : undefined}>
   <div class="page-layout">
     <main class="page-content" id="main-content">
       {sectionLabel && (

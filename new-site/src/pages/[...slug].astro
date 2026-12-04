@@ -4,6 +4,7 @@ import ArticleLayout from '../layouts/Article.astro';
 import { getLastModified } from '../plugins/git-dates.mjs';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
+import { readFileSync } from 'node:fs';
 
 const SITE_ROOT = fileURLToPath(new URL('../../', import.meta.url));
 
@@ -45,6 +46,30 @@ const ogImage = `https://novatedlease.guide/og/${slug}.png?v=2`;
 // dateModified is computed from git history (not stored in frontmatter) so it
 // never goes stale as articles are edited going forward.
 const dateModified = entry.filePath ? getLastModified(path.join(SITE_ROOT, entry.filePath)) : undefined;
+
+// The rate study publishes its quotes as a CSV: describe it as a Dataset so it can show in Google Dataset Search.
+let extraSchemas: object[] | undefined;
+if (slug === 'costs-and-savings/novated-lease-interest-rates-reddit-quotes') {
+  const data = JSON.parse(readFileSync(path.join(SITE_ROOT, 'public/data/rate-study-quotes.json'), 'utf8')) as { rows: { d: string }[] };
+  const dates = data.rows.map((q) => q.d.slice(0, 7)).sort();
+  const pageUrl = 'https://novatedlease.guide' + currentPath;
+  extraSchemas = [{
+    '@context': 'https://schema.org',
+    '@type': 'Dataset',
+    name: 'Effective interest rates of novated lease quotes posted on r/NovatedLeasingAU',
+    description: `Effective yearly interest rates worked out the same way for ${data.rows.length} Australian novated lease quotes posted publicly on r/NovatedLeasingAU between ${dates[0]} and ${dates[dates.length - 1]}, with each quote's provider, lease term, car value, amount financed, residual, finance payment and the Reddit post it came from.`,
+    url: pageUrl,
+    sameAs: pageUrl,
+    keywords: ['novated lease', 'interest rate', 'effective interest rate', 'Australia', 'car finance', 'salary packaging'],
+    isAccessibleForFree: true,
+    creator: { '@id': 'https://novatedlease.guide/#org' },
+    datePublished: entry.data.datePublished,
+    ...(dateModified ? { dateModified } : {}),
+    temporalCoverage: `${dates[0]}/${dates[dates.length - 1]}`,
+    spatialCoverage: { '@type': 'Place', name: 'Australia' },
+    distribution: [{ '@type': 'DataDownload', encodingFormat: 'text/csv', contentUrl: 'https://novatedlease.guide/data/rate-study-quotes.csv' }],
+  }];
+}
 ---
 
 <ArticleLayout
@@ -57,6 +82,7 @@ const dateModified = entry.filePath ? getLastModified(path.join(SITE_ROOT, entry
   dateModified={dateModified}
   coAuthor={entry.data.coAuthor}
   hide={entry.data.hide}
+  extraSchemas={extraSchemas}
 >
   <Content />
 </ArticleLayout>

@@ -52,16 +52,19 @@ export const getStaticPaths: GetStaticPaths = async () => {
         params: { slug: urlSlug },
         props: { title, slug: urlSlug },
       };
-    });
+    })
+    // The quote lookup is an Astro page, not an article, but gets its own card here.
+    .concat([{ params: { slug: QUOTE_LOOKUP }, props: { title: 'Quote lookup', slug: QUOTE_LOOKUP } }]);
 };
 
 const RATE_STUDY = 'costs-and-savings/novated-lease-interest-rates-reddit-quotes';
+const QUOTE_LOOKUP = 'tools/quote-lookup';
 
 /**
  * The rate study's share card: headline, three figures and a small histogram, all from the published quote data
  * (public/data/rate-study-quotes.json, the file the quote lookup reads), so the card stays in step with every rebuild.
  */
-function rateStudyCard(logoBase64: string) {
+function rateStudyCard(logoBase64: string, lookup = false) {
   const data = JSON.parse(readFileSync(resolve(process.cwd(), 'public/data/rate-study-quotes.json'), 'utf8')) as { n_study: number; head?: { median: number; below7_pct: number; below8_pct?: number; over12_pct?: number }; rows: { r: number }[] };
   const rates = data.rows.map((q) => q.r).sort((a, b) => a - b);
   const n = rates.length;
@@ -95,8 +98,8 @@ function rateStudyCard(logoBase64: string) {
           { type: 'span', props: { style: { color: 'rgba(255,255,255,0.9)', fontSize: '26px', fontWeight: 700 }, children: 'Novated Lease Guide' } },
         ] } },
         { type: 'div', props: { style: { display: 'flex', flexDirection: 'column', marginTop: '26px' }, children: [
-          { type: 'span', props: { style: { color: '#ffffff', fontSize: '50px', fontWeight: 700, letterSpacing: '-0.025em', lineHeight: 1.1 }, children: 'What are novated leases really charging?' } },
-          { type: 'span', props: { style: { color: 'rgba(255,255,255,0.72)', fontSize: '24px', fontWeight: 400, marginTop: '10px' }, children: `${n.toLocaleString('en-AU')} real quotes from r/NovatedLeasingAU, each rate worked out the same way` } },
+          { type: 'span', props: { style: { color: '#ffffff', fontSize: '50px', fontWeight: 700, letterSpacing: '-0.025em', lineHeight: 1.1 }, children: lookup ? 'Is your novated lease rate a good one?' : 'What are novated leases really charging?' } },
+          { type: 'span', props: { style: { color: 'rgba(255,255,255,0.72)', fontSize: '24px', fontWeight: 400, marginTop: '10px' }, children: lookup ? `Compare it with real quotes for a car and lease term like yours (${n.toLocaleString('en-AU')} quotes)` : `${n.toLocaleString('en-AU')} real quotes from r/NovatedLeasingAU, each rate worked out the same way` } },
         ] } },
         { type: 'div', props: { style: { display: 'flex', flex: 1, alignItems: 'flex-end', gap: '40px', marginTop: '24px' }, children: [
           { type: 'div', props: { style: { display: 'flex', flexDirection: 'column', gap: '10px', width: '330px' }, children: [
@@ -113,7 +116,7 @@ function rateStudyCard(logoBase64: string) {
           ] } },
         ] } },
         { type: 'div', props: { style: { display: 'flex', justifyContent: 'space-between', marginTop: '18px', color: 'rgba(255,255,255,0.45)', fontSize: '18px' }, children: [
-          { type: 'span', props: { children: 'How the rates are spread' } }, { type: 'span', props: { children: 'novatedlease.guide' } },
+          { type: 'span', props: { children: lookup ? 'How the rates are spread · enter your car value, lease term and rate' : 'How the rates are spread' } }, { type: 'span', props: { children: 'novatedlease.guide' } },
         ] } },
       ],
     },
@@ -125,8 +128,8 @@ export const GET: APIRoute = async ({ props }) => {
   const slug = (props as { slug?: string }).slug;
   const fonts = await getFonts();
   const logoBase64 = getLogo();
-  if (slug === RATE_STUDY) {
-    const svg = await satori(rateStudyCard(logoBase64) as Parameters<typeof satori>[0], {
+  if (slug === RATE_STUDY || slug === QUOTE_LOOKUP) {
+    const svg = await satori(rateStudyCard(logoBase64, slug === QUOTE_LOOKUP) as Parameters<typeof satori>[0], {
       width: 1200, height: 630,
       fonts: [
         { name: 'Inter', data: fonts.bold, weight: 700, style: 'normal' },

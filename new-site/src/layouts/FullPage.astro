@@ -7,11 +7,12 @@ interface Props {
   description?: string;
   extraSchemas?: object[];
   noindex?: boolean;
+  ogImage?: string;
 }
 
-const { title, titleOverride, description, extraSchemas, noindex } = Astro.props;
+const { title, titleOverride, description, extraSchemas, noindex, ogImage } = Astro.props;
 ---
 
-<Base title={title} titleOverride={titleOverride} description={description} extraSchemas={extraSchemas} noindex={noindex}>
+<Base title={title} titleOverride={titleOverride} description={description} extraSchemas={extraSchemas} noindex={noindex} ogImage={ogImage}>
   <slot />
 </Base>

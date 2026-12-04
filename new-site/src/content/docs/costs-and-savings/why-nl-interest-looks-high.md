@@ -2,7 +2,7 @@
 title: "Novated Lease Interest Rates: Why 10 to 12% Isn't What It Seems"
 datePublished: "2026-01-06"
 dateModified: "2026-12-01"
-description: "Typical novated lease effective interest rates sit at 10 to 12%, well above a 6 to 7% car loan. Why that comparison misleads once pre-tax payments are counted, how the rate is inconsistently defined between providers, and how to work out the rate hiding in your own quote."
+description: "Across 833 real quotes the median novated lease rate was 9.7%, and one in five was 12% or more. Why a car-loan comparison misleads, and how to find your quote's real rate."
 ---
 
 # Why novated lease effective interest rates look high — yet may still work
@@ -18,6 +18,8 @@ The “interest rate” on a novated lease is not directly comparable to a stand
 This is one of the most common conceptual errors in novated leasing, alongside the [common fixation on “tax saved”](/costs-and-savings/why-tax-saved-is-wrong/).
 
 And no — you also can’t “convert” a novated lease rate into a post-tax equivalent and treat that as a valid comparison. That calculation is conceptually wrong, because the tax treatment does not apply neatly to the interest component.
+
+> **What are people actually being charged?** We worked out the effective interest rate on 833 real novated lease quotes posted on r/NovatedLeasingAU, all in the same way. The median was 9.7%, and half were between 8.4% and 11.5%. [See the rates by provider, car value and lease term →](/costs-and-savings/novated-lease-interest-rates-reddit-quotes/) · [Compare your own quote →](/tools/quote-lookup/)
 
 ---
 

@@ -1,10 +1,24 @@
 ---
 import FullPage from '../../layouts/FullPage.astro';
+
+const appSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebApplication',
+  name: 'Novated lease quote lookup',
+  url: 'https://novatedlease.guide/tools/quote-lookup/',
+  applicationCategory: 'FinanceApplication',
+  operatingSystem: 'Any',
+  isAccessibleForFree: true,
+  description: 'Compare a novated lease interest rate with real quotes for a car of similar value and the same lease term.',
+  publisher: { '@id': 'https://novatedlease.guide/#org' },
+};
 ---
 
 <FullPage
   title="Real Novated Lease Quotes for a Car and Lease Term Like Yours"
   description="Enter your car's FBT base value and lease term to see the interest rates real novated lease quotes charged on similar cars, with a link to each original Reddit post."
+  ogImage="https://novatedlease.guide/og/tools/quote-lookup.png?v=2"
+  extraSchemas={[appSchema]}
 >
   <div class="ql-page">
     <h1>Real novated lease quotes for a car and lease term like yours</h1>
@@ -59,6 +73,21 @@ import FullPage from '../../layouts/FullPage.astro';
     var out = document.getElementById('ql-out');
     var sortKey = 'd', sortDir = -1;
     var MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+
+    // GA4. A search is sent once the inputs have settled for 1.5 s (render runs on every keystroke), and only when they
+    // changed. Car value goes as a $5k band, never the exact figure.
+    function track(name, params) { try { if (typeof window.gtag === 'function') window.gtag('event', name, params || {}); } catch (e) {} }
+    var lastSent = '', sendTimer = null;
+    function queueSearch(p) {
+      clearTimeout(sendTimer);
+      sendTimer = setTimeout(function () {
+        var key = [p.term_months, p.value_band, p.has_rate, p.rate_band].join('|');
+        if (key === lastSent) return;
+        lastSent = key;
+        track('lookup_search', p);
+      }, 1500);
+    }
+    function vband(v) { var lo = Math.floor(v / 5000) * 5; return '$' + lo + '–' + (lo + 5) + 'k'; }
 
     function money(n) { return '$' + Math.round(n).toLocaleString('en-AU'); }
     function k(n) { return '$' + (Math.round(n / 1000)).toLocaleString('en-AU') + 'k'; }
@@ -166,6 +195,16 @@ import FullPage from '../../layouts/FullPage.astro';
       if (m.length < 8) { var m2 = pick(0.20); if (m2.length > m.length) { m = m2; band = 0.20; widened = true; } }
       var lo = v * (1 - band), hi = v * (1 + band), yrs = t / 12 + (t === 12 ? ' year' : ' years');
 
+      var mineNow = parseRate(), track_p = { term_months: t, value_band: vband(v), matches: m.length, widened: widened ? 'yes' : 'no', has_rate: mineNow != null ? 'yes' : 'no' };
+      if (mineNow != null) {
+        track_p.rate_band = Math.floor(mineNow) + '–' + (Math.floor(mineNow) + 1) + '%';
+        if (m.length >= 4) {
+          var share = m.filter(function (q) { return q.r < mineNow; }).length / m.length;
+          track_p.rate_position = share < 0.25 ? 'cheaper than most' : share <= 0.75 ? 'middle half' : 'dearer than most';
+        }
+      }
+      queueSearch(track_p);
+
       if (!m.length) {
         var other = [60, 48, 36, 24, 12].filter(function (tt) { return tt !== t; }).map(function (tt) {
           var n = DATA.rows.filter(function (q) { return q.t === tt && Math.abs(q.v - v) <= 0.2 * v; }).length;
@@ -228,6 +267,14 @@ import FullPage from '../../layouts/FullPage.astro';
       if (fb) {
         var row = document.getElementById(fb.getAttribute('aria-controls')), open = fb.getAttribute('aria-expanded') !== 'true';
         row.hidden = !open; fb.setAttribute('aria-expanded', open); fb.querySelector('.ql-chev').textContent = open ? ' ▾' : ' ▸';
+        if (open) track('lookup_quote_open', { term_months: +tIn.value });
+        return;
+      }
+      var a = e.target.closest('a');
+      if (a) {
+        var href = a.getAttribute('href') || '';
+        track('lookup_link_click', { link_type: /reddit\.com/.test(href) ? 'reddit_post' : /\/calculator\/\?c=/.test(href) ? 'quote_in_calculator'
+          : /\/calculator\//.test(href) ? 'calculator' : 'article' });
         return;
       }
       var b = e.target.closest('button[data-sort]');
