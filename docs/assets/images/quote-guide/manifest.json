@@ -1307,6 +1307,42 @@
     "positive/field-defer.webp": {
       "w": 1271,
       "h": 74
+    },
+    "eziway/redacted-quote-page-1.webp": {
+      "w": 1400,
+      "h": 1316
+    },
+    "eziway/redacted-quote.webp": {
+      "w": 1336,
+      "h": 1580
+    },
+    "eziway/field-driveaway.webp": {
+      "w": 1400,
+      "h": 139
+    },
+    "eziway/field-baseValue.webp": {
+      "w": 1400,
+      "h": 113
+    },
+    "eziway/field-mileage.webp": {
+      "w": 1400,
+      "h": 113
+    },
+    "eziway/field-residual.webp": {
+      "w": 1400,
+      "h": 111
+    },
+    "eziway/field-payment.webp": {
+      "w": 1336,
+      "h": 186
+    },
+    "eziway/field-running.webp": {
+      "w": 1336,
+      "h": 452
+    },
+    "eziway/field-fees.webp": {
+      "w": 1336,
+      "h": 524
     }
   },
   "pages": {
@@ -1469,6 +1505,11 @@
       "image": "positive/redacted-quote.webp",
       "w": 1271,
       "h": 1685
+    },
+    "eziway": {
+      "image": "eziway/redacted-quote.webp",
+      "w": 1336,
+      "h": 1580
     }
   },
   "markers": {
@@ -3182,6 +3223,29 @@
           "h": 22
         }
       ]
+    },
+    "eziway": {
+      "payment": [
+        {
+          "label": "7",
+          "y": 876,
+          "h": 44
+        }
+      ],
+      "running": [
+        {
+          "label": "9",
+          "y": 928,
+          "h": 258
+        }
+      ],
+      "fees": [
+        {
+          "label": "10",
+          "y": 1214,
+          "h": 44
+        }
+      ]
     }
   },
   "pageContextFields": {
@@ -3972,6 +4036,32 @@
       ],
       "luxAdj": [
         "8"
+      ],
+      "mileage": [
+        "11"
+      ],
+      "payment": [
+        "7"
+      ],
+      "residual": [
+        "6"
+      ],
+      "running": [
+        "9"
+      ],
+      "term": [
+        "3"
+      ]
+    },
+    "eziway": {
+      "baseValue": [
+        "1"
+      ],
+      "driveaway": [
+        "2"
+      ],
+      "fees": [
+        "10"
       ],
       "mileage": [
         "11"

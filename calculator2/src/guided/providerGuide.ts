@@ -22,6 +22,7 @@ export const PROVIDERS = [
   { id: "customfleet", label: "Custom Fleet" },
   { id: "driva", label: "Driva" },
   { id: "easi", label: "Easi (EasiFleet)" },
+  { id: "eziway", label: "Eziway" },
   { id: "fingo", label: "Fingo" },
   { id: "flare", label: "Flare" },
   { id: "fleetpartners", label: "FleetPartners" },
@@ -67,7 +68,7 @@ const DRIVEAWAY_QUOTE_METHOD = new Set<ProviderId>([
   "sgfleet", "millarx", "flare", "kooya", "maxxia", "fleetpartners", "alliance",
   "easi", "autopia", "clearlease", "customfleet", "spa", "driva", "fingo",
   "toyotafleet", "simplygreen", "vehiclesolutions", "lendly", "leaselab", "nla",
-  "insideedge", "statewide", "positive",
+  "insideedge", "statewide", "positive", "eziway",
   // ORIX: the drive-away is the sum of its price rows (see its pointer). Its residual is set on the capital cost *including* the fee,
   // so backing the drive-away out of the residual would count the fee twice (owner decision 2026-12-01).
   "orix",
@@ -151,6 +152,7 @@ export const TRAP_FIELDS: Partial<Record<ProviderId, GuideField[]>> = {
   statewide: ["payment"],
   leaseplus: ["driveaway", "payment"],
   positive: ["payment"],
+  eziway: ["payment"],
   orix: ["baseValue", "driveaway"],
   kooya: ["driveaway", "payment"],
   clearlease: ["driveaway", "payment"],
@@ -390,6 +392,36 @@ export const GUIDES: ProviderGuide[] = [
         more: "“(own)” beside roadside or insurance means you arrange it yourself, so the budget is $0. Enter what you expect to pay if you count it as a lease cost.",
       },
       { field: "fees", text: "Use “Management Fee (fixed)” in the Fortnightly column." },
+    ],
+  },
+  {
+    id: "eziway",
+    seen: "2026-12",
+    sources: ["1ycg3r3", "1wuxs4g", "1shfl10"],
+    pointers: [
+      { field: "baseValue", text: "Use “FBT VALUE” under “Your car”. Older quotes print “FBT Value” under “Your Finance”." },
+      {
+        field: "driveaway",
+        text: "Use “TOTAL COST (inc GST)” under “Your car”. On older quotes, use “Total Cost” at the top, beside the car.",
+        more: "Don't use “NET AMOUNT FINANCED” (older quotes: “Financed Amount”): it has the GST saving taken off.",
+      },
+      { field: "term", text: "Use “LEASE TERM” under “Your car” (older quotes: “Term of Lease”)." },
+      { field: "residual", text: "Use “RESIDUAL VALUE (inc GST)” and choose Including GST." },
+      {
+        field: "payment",
+        text: "Use “Finance” in “Your pay cycle budget”, per pay cycle. Don't use “Pre tax novated lease payment” or “Estimated effective pay cycle cost”.",
+        more: "“Pre tax novated lease payment” is the whole budget: finance, running costs, fees and GST. “Estimated effective pay cycle cost” is what the lease costs you after the tax saving.\n\nOlder quotes call the budget “Itemised Budget Per Pay Cycle”. Use its “Finance” line, not “Finance Only Option”.\n\nIn the budget, the lines add up to “Net cost”, and a separate “GST” line follows.",
+      },
+      {
+        field: "running",
+        text: "Use the lines from “Fuel” to “Comprehensive insurance” in the pay cycle budget. A separate “GST” line follows them.",
+        more: "“Misc” isn't explained on the quote. Ask Eziway what it covers before deciding where it goes.",
+      },
+      {
+        field: "fees",
+        text: "Use “Admin fee” in the pay cycle budget.",
+        more: "On older quotes, “Eziway Admin Fee” under “Salary Packaging Snapshot” is a different amount. Use the budget's “Admin fee”, the one added into “Net cost”.",
+      },
     ],
   },
   {
@@ -994,6 +1026,7 @@ const NOT_SHOWN: Partial<Record<ProviderId, GuideField[]>> = {
   kooya: ["docFee"],
   leaseplus: ["docFee"],
   positive: ["docFee"],
+  eziway: ["defer", "docFee"],
 };
 
 /** Provider-specific wording where the generic "not shown" line would be wrong or unhelpful. */
@@ -1060,6 +1093,12 @@ const NOT_SHOWN_TEXT: Partial<Record<ProviderId, Partial<Record<GuideField, NotS
     docFee: {
       text: "CarBon quotes we've seen don't list fees added to the loan. Ask CarBon for the amount financed and any establishment fee.",
       more: "Leave this at $0 if CarBon confirms there are none.",
+    },
+  },
+  eziway: {
+    docFee: {
+      text: "Eziway quotes don't list a documentation fee. Leave this at $0 unless yours lists one.",
+      more: "To check: “TOTAL COST (inc GST)” minus “FBT VALUE” ÷ 11 should equal “NET AMOUNT FINANCED”. If the amount financed is higher, something else is financed with the car: ask Eziway what it is, and enter it here if it's a fee.",
     },
   },
   leaseplus: {

@@ -274,6 +274,15 @@ export const RUNNING_LAYOUT: Partial<Record<ProviderId, [RunBox, RunLabel][]>> =
     ["rego", "Rego & CTP"],
     ["mgmt", "Administration fee"],
   ],
+  // Eziway: 3 quotes ("Your pay cycle budget"; older "Itemised Budget Per Pay Cycle"). "Misc" has no box.
+  eziway: [
+    ["fuel", "Fuel"],
+    ["service", "Servicing and maintenance"],
+    ["tyres", "Tyres"],
+    ["rego", "Registration and CTP"],
+    ["insurance", "Comprehensive insurance"],
+    ["mgmt", "Admin fee"],
+  ],
   // CarBon: 3 quotes.
   carbon: [
     ["service", "Service and Maintenance"],

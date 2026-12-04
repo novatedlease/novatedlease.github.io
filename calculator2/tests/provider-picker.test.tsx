@@ -90,7 +90,7 @@ describe("provider picker", () => {
     const clear = [
       "sgfleet", "millarx", "flare", "kooya", "maxxia", "fleetpartners", "alliance",
       "easi", "autopia", "clearlease", "customfleet", "spa", "driva", "fingo",
-      "toyotafleet", "simplygreen", "vehiclesolutions", "lendly", "leaselab", "nla", "insideedge", "statewide", "positive", "orix",
+      "toyotafleet", "simplygreen", "vehiclesolutions", "lendly", "leaselab", "nla", "insideedge", "statewide", "positive", "eziway", "orix",
     ] as const;
     const fallback = ["smartleasing", "oly", "remunerator", "paywise", "leaseexpress", "remserv", "carbon", "leaseplus"] as const;
     for (const id of clear) expect(showResidualDriveawayHelper(id), id).toBe(false);
@@ -189,7 +189,7 @@ describe("provider picker", () => {
     expect(rest.slice(0, -1)).toEqual([...rest.slice(0, -1)].sort((a, b) => a!.localeCompare(b!)));
     expect(rest.at(-1)).toBe("Other / not listed");
     expect(screen.getByText("Beta")).toBeTruthy();
-    expect(screen.getByText(/Provider guidance for 32 companies/)).toBeTruthy();
+    expect(screen.getByText(/Provider guidance for 33 companies/)).toBeTruthy();
     fireEvent.mouseEnter(screen.getByRole("button", { name: /more information/i }));
     expect(screen.getByText(/We manually checked each provider template/)).toBeTruthy();
     expect(screen.getByRole("link", { name: "email" }).getAttribute("href")).toBe("mailto:contact@novatedlease.guide");

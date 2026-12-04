@@ -24,5 +24,5 @@ for (const { id, seen, sourceCount } of guides.providers) {
   if (next !== oldText) writeFileSync(article, next);
   count++;
 }
-if (count !== 32) throw new Error(`Expected 32 provider guides, found ${count}`);
+if (count !== 33) throw new Error(`Expected 33 provider guides, found ${count}`);
 console.log(`Synced quote-review notes for ${count} provider articles`);

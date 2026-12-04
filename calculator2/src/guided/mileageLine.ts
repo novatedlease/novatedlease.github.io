@@ -22,6 +22,7 @@ export const MILEAGE_LINE: Partial<Record<ProviderId, MileageLine>> = {
   statewide: { text: "Use “Annual Running Expenses based on … Kms” on the first page." },
   leaseplus: { text: "Use “Estimate KMs” under “Your Novated Lease” on the first page." },
   positive: { text: "Use “Kms travelled P/A” under “Customer”." },
+  eziway: { text: "Use “YEARLY KM” under “Your car”." },
   carbon: { text: "Use the kms in the first line: “… kms a year Annual Travel”." },
   insideedge: { text: "Use “Annual Kilometres” under “Car & lease details” on The Details page." },
   toyotafleet: { text: "Use “Estimated kms per annum”." },
