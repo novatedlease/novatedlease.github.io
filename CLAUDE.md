@@ -10,8 +10,12 @@ affiliation with any leasing company; no commissions, no leads sold.
   scripts under `public/assets/...` are committed as `docs/assets/...`.
 - `docs/` — the published static tree (GitHub Pages) plus shared assets.
 - `calculator/`, `calculator2/` — calculator code; see `CALCULATOR2_NOTES.md`.
-- `IN_PROGRESS.md` — every open item in one list. Specs for active work in `notes/`;
-  finished and superseded notes in `notes/archive/`.
+- `private/IN_PROGRESS.md` — every open item in one list. Specs for active work in `notes/`
+  (public) or `private/notes/` (private); finished and superseded notes in `notes/archive/`.
+- `private/` is a symlink to iCloud (`novatedlease-private`) and is never committed.
+  `private/IN_PROGRESS.md` and everything in `private/notes/` (handovers, drafts such as the
+  rate study handover and the Gerrard rebuttal) are private working notes: never move them back
+  into the repo, and don't ask whether to commit them.
 
 ## Deploying
 
