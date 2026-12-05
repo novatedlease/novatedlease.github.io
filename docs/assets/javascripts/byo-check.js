@@ -53,7 +53,7 @@
       aliases: ["Western Australia", "WA Public Service", "WA State Government", "Western Australian Government", "WA Gov", "Western Australian Public Sector", "WAPOL", "WA Police"],
       group: "WA Government",
       status: "possible",
-      notes: "Applies broadly across the WA public sector. Individual agency arrangements may vary — confirm with your specific agency's HR or payroll team.",
+      notes: "Applies broadly across the WA public sector. Individual agency arrangements may vary — confirm with your specific agency's HR or payroll team. WA Government has its own version of the deed of novation; which financiers accept it varies by agency. Confirm with the lender before applying.",
       sources: [{ type: "industry", date: "2026-05-20" }]
     },
     {
@@ -61,8 +61,8 @@
       aliases: ["South Australia", "SA Public Service", "SA State Government", "South Australian Government", "SA Gov", "South Australian Public Sector", "SAAS", "SA Ambulance"],
       group: "SA Government",
       status: "possible",
-      notes: "Applies broadly across the SA public sector. Individual agency arrangements may vary — confirm with your specific agency's HR or payroll team. SA Government compliance rules require any BYO lease to be set up on a 2-month deferred finance method — this is part of the agreement with their salary packaging provider (Smart Salary) to ensure payroll deductions are established within the agreed timeframe.",
-      sources: [{ type: "industry", date: "2026-05-20" }, { type: "industry", date: "2026-05-21" }, { type: "industry", date: "2026-08-04" }]
+      notes: "Applies broadly across the SA public sector. Individual agency arrangements may vary — confirm with your specific agency's HR or payroll team. SA Government compliance rules require any BYO lease to be set up on a 2-month deferred finance method — this is part of the agreement with their salary packaging provider (Smart Salary) to ensure payroll deductions are established within the agreed timeframe. SA Government has its own version of the deed of novation, which some financiers won't accept. One reader found CBA and Westpac declined it (Dec 2026). Confirm with the lender before applying.",
+      sources: [{ type: "industry", date: "2026-05-20" }, { type: "industry", date: "2026-05-21" }, { type: "industry", date: "2026-08-04" }, { type: "employee", date: "2026-12-04" }]
     },
     {
       name: "Monash Health",

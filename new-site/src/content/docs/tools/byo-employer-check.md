@@ -273,17 +273,19 @@ These two sides operate independently. Your packaging company does not need to i
 
 2. **Review the quote.** Compare the rate against what your packaging company would offer. Rates vary based on your credit profile — good income, assets (e.g. a home you own), and low debt generally improve what the lender will offer.
 
-3. **Submit a credit application.** If the quote looks competitive, the specialist runs a formal pre-approval through their lender panel.
+3. **Check the lender accepts your employer's deed of novation.** Some employers, especially state governments, have their own version of the deed of novation, and not every financier accepts it. Ask before you apply, so you don't waste a credit application.
 
-4. **Receive approval.** Once approved, the financing is confirmed.
+4. **Submit a credit application.** If the quote looks competitive, the specialist runs a formal pre-approval through their lender panel.
 
-5. **Provide your dealer contact.** The specialist contacts your car dealer directly to request a tax invoice for the vehicle.
+5. **Receive approval.** Once approved, the financing is confirmed.
 
-6. **Sign the lease documents.** The specialist prepares documents for both you and your employer to sign. Your employer's role is administrative — they're not arranging anything, just authorising the payroll deduction.
+6. **Provide your dealer contact.** The specialist contacts your car dealer directly to request a tax invoice for the vehicle.
 
-7. **Finalise the admin arrangement with your salary packaging company.** Using the documentation provided by the BYO specialist, you return to your existing salary packaging company (e.g. Paywise, Smartleasing) to set up the ongoing payroll deduction arrangement. They handle the FBT administration and fortnightly salary sacrifice from this point forward.
+7. **Sign the lease documents.** The specialist prepares documents for both you and your employer to sign. Your employer's role is administrative — they're not arranging anything, just authorising the payroll deduction.
 
-8. **The lease settles.** Your salary packaging company begins processing the deductions as normal. The BYO specialist's job is done.
+8. **Finalise the admin arrangement with your salary packaging company.** Using the documentation provided by the BYO specialist, you return to your existing salary packaging company (e.g. Paywise, Smartleasing) to set up the ongoing payroll deduction arrangement. They handle the FBT administration and fortnightly salary sacrifice from this point forward.
+
+9. **The lease settles.** Your salary packaging company begins processing the deductions as normal. The BYO specialist's job is done.
 
 </div>
 
