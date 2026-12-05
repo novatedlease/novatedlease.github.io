@@ -7,7 +7,7 @@ datePublished: "2026-11-12"
 # How to read a Maxxia novated lease quote
 
 <!-- quote-review:begin -->
-*Checked against 2 quote examples; latest layout reviewed Nov 2026.*
+*Checked against 3 quote examples; latest layout reviewed Dec 2026.*
 <!-- quote-review:end -->
 
 The Maxxia layouts we reviewed use **Financed payments** for the lease payment. They may include financier fees and the first year's comprehensive insurance in the amount financed. Check those inclusions when comparing the quote with another offer.
@@ -15,7 +15,7 @@ The Maxxia layouts we reviewed use **Financed payments** for the lease payment. 
 <!-- provider-traps:begin -->
 ## What catches people out on a Maxxia quote
 
-Nothing on the Maxxia quotes we checked looked easy to misread. The table below shows where each figure is.
+- **Drive-away price:** If “Total amount financed” starts with “Car price (Based on on roads, GST…)”, that's the drive-away price. If it starts with “Maxxia drive away price”, don't use that: it has the GST taken off. Add “Subtotal (excl GST)” and “GST”.
 <!-- provider-traps:end -->
 
 ![Redacted Maxxia quote pages with numbered fields](/assets/images/quote-guide/maxxia/redacted-quote.webp)
@@ -34,6 +34,16 @@ Nothing on the Maxxia quotes we checked looked easy to misread. The table below 
 | 9 | Insurance | **Comprehensive insurance renewal** under running costs | Enter “Comprehensive insurance renewal” as printed. |
 | 10 | Lease management fees | **Maxxia novated leasing fee** | Enter this with the running costs in the quote's period. |
 <!-- provider-table:end -->
+
+## When the price has the GST taken off
+
+Some Maxxia quotes start "Total amount financed" with **Maxxia drive away price** instead of "Car price". That figure, like "Your Maxxia Novated Leasing Price", has the GST saving already taken off, so it's lower than the drive-away price the calculator asks for. Add **Subtotal (excl GST)** and **GST** under "Your Maxxia Novated Leasing Price" and enter the total.
+
+![Redacted Maxxia quote with Subtotal (excl GST) and GST marked, and the prices with GST taken off crossed out](/assets/images/quote-guide/maxxia/redacted-quote-dec2026.webp)
+
+*Maxxia quote from December 2026 with figures removed. Add the two lines marked 2. The red crosses mark the prices with the GST already taken off.*
+
+These quotes may not have a "1st year Comprehensive Insurance" line. If yours doesn't, answer **No** to the first-year insurance question.
 
 ## First-year insurance
 

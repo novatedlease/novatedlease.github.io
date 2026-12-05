@@ -157,6 +157,7 @@ export const TRAP_FIELDS: Partial<Record<ProviderId, GuideField[]>> = {
   kooya: ["driveaway", "payment"],
   clearlease: ["driveaway", "payment"],
   remserv: ["financedInsurance"],
+  maxxia: ["driveaway"],
 };
 
 function withKind(id: ProviderId, pointer: Pointer): Pointer {
@@ -524,17 +525,28 @@ export const GUIDES: ProviderGuide[] = [
   },
   {
     id: "maxxia",
-    seen: "2026-11",
-    sources: ["1xt3of3", "1xs8shk"],
+    seen: "2026-12",
+    sources: ["1xt3of3", "1xs8shk", "1ydaomf"],
     pointers: [
       { field: "luxAdj", text: "If you see “Luxury car depreciation allowance” under “Tax implications & other charges”, that's this line." },
       {
         field: "financedInsurance",
-        text: "Use “1st year Comprehensive Insurance” beside the establishment fee. Don't use the renewal budget.",
+        text: "Use “1st year Comprehensive Insurance” beside the establishment fee, if shown. Don't use the renewal budget.",
       },
       {
         field: "driveaway",
-        text: "If you see “Car price (based on on roads…)”, that's the drive-away price.",
+        text: "If “Total amount financed” starts with “Car price (Based on on roads, GST…)”, that's the drive-away price.",
+      },
+      {
+        field: "driveaway",
+        text: "If it starts with “Maxxia drive away price”, don't use that: it has the GST taken off. Add “Subtotal (excl GST)” and “GST”.",
+        more: "Both lines are under “Your Maxxia Novated Leasing Price”. That price and “Maxxia drive away price” are the same figure, with the GST saving already taken off. The calculator takes the GST off itself, so it needs the price before that.",
+        example: {
+          image: "/assets/images/quote-guide/maxxia/field-driveaway-dec2026.webp",
+          fullPage: "/assets/images/quote-guide/maxxia/redacted-quote-dec2026.webp",
+          alt: "Redacted Maxxia quote with Subtotal (excl GST) and GST marked as field 2, and Your Maxxia Novated Leasing Price marked with a red cross",
+          caption: "Add Subtotal (excl GST) and GST (2). The red crosses mark the prices with the GST already taken off. Figures removed.",
+        },
       },
       {
         field: "residual",
@@ -554,7 +566,7 @@ export const GUIDES: ProviderGuide[] = [
       {
         field: "financedCovers",
         text: "Add any financed optional covers: Lease Protection, Guaranteed Buy Back and Total Loss Assist. Leave blank if none.",
-        more: "Enter each as printed and add them together. To check: car price − GST savings + the establishment fee + these + first-year insurance should equal “Total amount financed”.",
+        more: "Enter each as printed and add them together. To check: the lines above them in “Total amount financed” plus these should equal its total.",
       },
     ],
   },

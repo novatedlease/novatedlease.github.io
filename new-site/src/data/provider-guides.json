@@ -137,24 +137,33 @@
     {
       "id": "maxxia",
       "label": "Maxxia",
-      "seen": "2026-11",
-      "sourceCount": 2,
+      "seen": "2026-12",
+      "sourceCount": 3,
       "written": {
         "luxAdj": "If you see “Luxury car depreciation allowance” under “Tax implications & other charges”, that's this line.",
-        "financedInsurance": "Use “1st year Comprehensive Insurance” beside the establishment fee. Don't use the renewal budget.",
-        "driveaway": "If you see “Car price (based on on roads…)”, that's the drive-away price.",
+        "financedInsurance": "Use “1st year Comprehensive Insurance” beside the establishment fee, if shown. Don't use the renewal budget.",
+        "driveaway": "If “Total amount financed” starts with “Car price (Based on on roads, GST…)”, that's the drive-away price.",
         "residual": "If “Total residual value” has no GST label, choose Including GST.",
         "insurance": "Enter “Comprehensive insurance renewal” as printed.",
         "docFee": "Enter “Financier's Establishment Fee”. Financed optional covers go in the next box.",
         "financedCovers": "Add any financed optional covers: Lease Protection, Guaranteed Buy Back and Total Loss Assist. Leave blank if none."
       },
-      "traps": [],
+      "traps": [
+        "driveaway"
+      ],
       "pointers": [
         {
           "field": "driveaway",
-          "kind": "locate",
-          "text": "If you see “Car price (based on on roads…)”, that's the drive-away price.",
+          "kind": "trap",
+          "text": "If “Total amount financed” starts with “Car price (Based on on roads, GST…)”, that's the drive-away price.",
           "image": "/assets/images/quote-guide/maxxia/field-driveaway.webp"
+        },
+        {
+          "field": "driveaway",
+          "kind": "trap",
+          "text": "If it starts with “Maxxia drive away price”, don't use that: it has the GST taken off. Add “Subtotal (excl GST)” and “GST”.",
+          "more": "Both lines are under “Your Maxxia Novated Leasing Price”. That price and “Maxxia drive away price” are the same figure, with the GST saving already taken off. The calculator takes the GST off itself, so it needs the price before that.",
+          "image": "/assets/images/quote-guide/maxxia/field-driveaway-dec2026.webp"
         },
         {
           "field": "defer",
@@ -172,7 +181,7 @@
         {
           "field": "financedInsurance",
           "kind": "locate",
-          "text": "Use “1st year Comprehensive Insurance” beside the establishment fee. Don't use the renewal budget.",
+          "text": "Use “1st year Comprehensive Insurance” beside the establishment fee, if shown. Don't use the renewal budget.",
           "image": "/assets/images/quote-guide/maxxia/field-financedInsurance.webp"
         },
         {
