@@ -148,9 +148,9 @@
       name: "Royal Melbourne Hospital",
       aliases: ["RMH", "Melbourne Health", "The Royal Melbourne"],
       group: "Victoria",
-      status: "not_available",
-      notes: "",
-      sources: [{ type: "industry", date: "2026-05-22" }]
+      status: "possible",
+      notes: "Self-managed leases are permitted, but finance must be arranged directly with a bank or other lender; brokers and introducers are not accepted. Administered by Maxxia, with a higher yearly admin fee than standard salary packaging.",
+      sources: [{ type: "industry", date: "2026-05-22" }, { type: "employee", date: "2026-11-26" }]
     },
     {
       name: "Bayside Health",
