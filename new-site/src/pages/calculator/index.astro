@@ -295,6 +295,8 @@ const faqSchema = {
 </script>
 
 <style>
+  /* The reserved height only matters while the bundle loads; release it once the app mounts. */
+  #nl-calculator-root:not([data-loading]) { min-height: 0; }
   .faq-item { border-bottom: 1px solid var(--color-border); scroll-margin-top: calc(var(--nav-height) + 12px); }
   .faq-item:first-of-type { border-top: 1px solid var(--color-border); }
   .faq-item summary {
