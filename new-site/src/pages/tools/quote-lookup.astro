@@ -1,5 +1,6 @@
 ---
 import FullPage from '../../layouts/FullPage.astro';
+import SupportBox from '../../components/SupportBox.astro';
 
 const appSchema = {
   '@context': 'https://schema.org',
@@ -62,6 +63,10 @@ const appSchema = {
     <div id="ql-out" aria-live="polite"></div>
 
     <noscript><p>This lookup needs JavaScript.</p></noscript>
+
+    <div class="ql-support">
+      <SupportBox />
+    </div>
   </div>
 
   <script is:inline>
@@ -232,6 +237,7 @@ const appSchema = {
           (mine != null ? ' <span class="ql-key ql-key--mine"></span> your rate' : '') + '</p>';
       }
       if (m.length < 5) h += '<p class="ql-muted">With this few quotes, read them as examples rather than a guide to the usual rate.</p>';
+      h += '<p class="ql-muted ql-lock">These are quoted rates. Ask whether yours is locked: some providers, including SG Fleet, set the rate only at delivery, and readers report final rates about 1 point higher. <a href="/costs-and-savings/novated-lease-interest-rates-reddit-quotes/#note-sgfleet">More</a></p>';
       h += '<p class="ql-calc">Have a quote of your own? <a href="/calculator/">Work out its rate in the calculator →</a></p>';
       h += '</div>';
 
@@ -304,6 +310,7 @@ const appSchema = {
   </script>
 
   <style is:global>
+  .ql-support { margin-top: 40px; }
   .ql-page { max-width: 960px; margin: 0 auto; padding: 40px 32px 60px; }
   .ql-page > p { font-size: 1.0625rem; line-height: 1.6; color: var(--color-text-soft); margin: 0 0 0.9em; }
   .ql-page h1 { font-size: 1.75rem; font-weight: 800; letter-spacing: -0.025em; line-height: 1.2; margin: 0 0 20px; color: var(--color-text); }
