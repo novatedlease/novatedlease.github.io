@@ -297,7 +297,7 @@ export const GUIDES: ProviderGuide[] = [
       },
       {
         field: "payment",
-        text: "If you see “Finance” under “Budgeted running costs”, that's the fortnightly payment.",
+        text: "Use “Finance” under “Budgeted running costs”. The period is the “Pay frequency”: weekly, fortnightly or monthly.",
         more: PAYMENT_GST_NOTE,
       },
     ],

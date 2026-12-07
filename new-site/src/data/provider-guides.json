@@ -792,7 +792,7 @@
       "sourceCount": 2,
       "written": {
         "driveaway": "If you see “Vehicle cost — Flare Cars driveaway cost”, don't use it: it has the GST saving taken off. Use “Total on-road price”.",
-        "payment": "If you see “Finance” under “Budgeted running costs”, that's the fortnightly payment."
+        "payment": "Use “Finance” under “Budgeted running costs”. The period is the “Pay frequency”: weekly, fortnightly or monthly."
       },
       "traps": [
         "driveaway"
@@ -819,7 +819,7 @@
         {
           "field": "payment",
           "kind": "locate",
-          "text": "If you see “Finance” under “Budgeted running costs”, that's the fortnightly payment.",
+          "text": "Use “Finance” under “Budgeted running costs”. The period is the “Pay frequency”: weekly, fortnightly or monthly.",
           "more": "Whether the payment includes GST can depend on your employer. Check the headings and footnotes on your own quote.",
           "image": "/assets/images/quote-guide/flare/field-payment.webp"
         }

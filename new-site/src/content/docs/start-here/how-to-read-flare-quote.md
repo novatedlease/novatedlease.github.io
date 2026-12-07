@@ -29,7 +29,7 @@ Flare shows both **Vehicle cost** and **Total on-road price** on this layout. Us
 | 2 | Total on-road price | If you see “Vehicle cost — Flare Cars driveaway cost”, don't use it: it has the GST saving taken off. Use “Total on-road price”. |
 | 3 | Lease term | Lease term. |
 | 6 | Residual value (inc. GST) | Residual, *Including GST*. |
-| 7 | Finance, in Budgeted running costs | If you see “Finance” under “Budgeted running costs”, that's the fortnightly payment. |
+| 7 | Finance, in Budgeted running costs | Use “Finance” under “Budgeted running costs”. The period is the “Pay frequency”: weekly, fortnightly or monthly. |
 | 8 | Luxury vehicle adjustment | Enter if it applies to your quote. |
 | 9 | Charging, service, tyres, registration and insurance | Running-cost budgets, excluding GST. |
 | 10 | Management fee | Lease management fee. |
