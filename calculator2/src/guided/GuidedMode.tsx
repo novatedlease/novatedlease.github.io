@@ -4015,7 +4015,7 @@ function ResultTools({
       await navigator.clipboard.writeText(forumText);
       setForumCopied(true);
       setForumCopyError(false);
-      trackEvent("copy_forum_summary_clicked", { source: "guided" });
+      trackEvent("copy_forum_summary_clicked", { ui_from: "guided" });
       window.setTimeout(() => setForumCopied(false), 2000);
     } catch {
       forumTextRef.current?.select();
@@ -4025,7 +4025,7 @@ function ResultTools({
   }
 
   async function copy() {
-    trackEvent("copy_link_clicked", { source: "guided" });
+    trackEvent("copy_link_clicked", { ui_from: "guided" });
     trackOncePerSession("copy_link_clicked", "copy_link_clicked");
     if (await copyShareLink(inputs)) {
       setCopied(true);
@@ -4035,7 +4035,7 @@ function ResultTools({
 
   function save() {
     if (!savedQuotes || !onQuotesChange) return;
-    trackEvent("save_quote_clicked", { source: "guided" });
+    trackEvent("save_quote_clicked", { ui_from: "guided" });
     trackOncePerSession("save_quote_clicked", "save_quote_clicked");
     const q: SavedQuoteV1 = {
       v: 1,

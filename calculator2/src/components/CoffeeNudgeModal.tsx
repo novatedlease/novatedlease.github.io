@@ -49,7 +49,7 @@ export function CoffeeNudgeModal(props: {
       link_url: BUY_ME_A_COFFEE_URL,
       page_path: window.location.pathname,
       page_title: document.title,
-      source: "coffee_nudge",
+      ui_from: "coffee_nudge",
     });
     onClose("support_clicked");
   }
@@ -62,7 +62,7 @@ export function CoffeeNudgeModal(props: {
       link_url: TESLA_REFERRAL_URL,
       page_path: window.location.pathname,
       page_title: document.title,
-      source: "coffee_nudge",
+      ui_from: "coffee_nudge",
     });
     onClose("tesla_clicked");
   }

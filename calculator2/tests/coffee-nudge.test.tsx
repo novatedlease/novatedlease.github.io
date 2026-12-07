@@ -146,7 +146,7 @@ describe("CoffeeNudgeModal: Tesla referral", () => {
     expect(reason).toBe("tesla_clicked");
     expect(events.map(([n]) => n)).toEqual(["coffee_nudge_tesla_clicked", "support_link_click"]);
     expect(events[0][1]).toMatchObject({ mode: "guided", guided_path: "quote" });
-    expect(events[1][1]).toMatchObject({ link_label: "tesla_referral", source: "coffee_nudge" });
+    expect(events[1][1]).toMatchObject({ link_label: "tesla_referral", ui_from: "coffee_nudge" });
     delete window.gtag;
   });
 });
@@ -172,12 +172,12 @@ describe("CoffeeNudgeModal: wording test (a/b)", () => {
 
   test("version a is the original wording", () => {
     renderWith("a");
-    expect(screen.queryByText(/More than 140 readers/)).toBeNull();
+    expect(screen.queryByText(/More than 150 readers/)).toBeNull();
   });
 
   test("version b adds the social-proof line, and clicks are counted per version", () => {
     const events = renderWith("b");
-    expect(screen.getByText(/More than 140 readers have already bought one to keep it free\./)).toBeTruthy();
+    expect(screen.getByText(/More than 150 readers have already bought one to keep it free\./)).toBeTruthy();
     fireEvent.click(screen.getByRole("link", { name: /Buy me a coffee/ }));
     const names = events.map(([n]) => n);
     expect(names).toContain("coffee_nudge_clicked_b");

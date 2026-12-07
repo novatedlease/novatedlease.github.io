@@ -881,24 +881,24 @@ const description =
   function closeNudge(reason: 'dismissed' | 'support_clicked' | 'tesla_clicked') {
     nudge.hidden = true;
     document.removeEventListener('keydown', onNudgeKey);
-    if (reason === 'dismissed') track('coffee_nudge_dismissed', { source: 'final_checklist' });
+    if (reason === 'dismissed') track('coffee_nudge_dismissed', { ui_from: 'final_checklist' });
   }
   function onNudgeKey(e: KeyboardEvent) { if (e.key === 'Escape') closeNudge('dismissed'); }
   nudge.querySelectorAll('[data-close]').forEach((el) => el.addEventListener('click', () => closeNudge('dismissed')));
   document.getElementById('ck-coffee-go')!.addEventListener('click', () => {
-    track('coffee_nudge_clicked', { source: 'final_checklist', variant: nudgeVariant() });
-    track(`coffee_nudge_clicked_${nudgeVariant()}`, { source: 'final_checklist' });
+    track('coffee_nudge_clicked', { ui_from: 'final_checklist', variant: nudgeVariant() });
+    track(`coffee_nudge_clicked_${nudgeVariant()}`, { ui_from: 'final_checklist' });
     track('support_link_click', {
       link_label: 'buymeacoffee', link_url: 'https://buymeacoffee.com/changyang1230',
-      page_path: location.pathname, page_title: document.title, source: 'coffee_nudge_checklist',
+      page_path: location.pathname, page_title: document.title, ui_from: 'coffee_nudge_checklist',
     });
     closeNudge('support_clicked');
   });
   document.getElementById('ck-coffee-tesla')!.addEventListener('click', () => {
-    track('coffee_nudge_tesla_clicked', { source: 'final_checklist' });
+    track('coffee_nudge_tesla_clicked', { ui_from: 'final_checklist' });
     track('support_link_click', {
       link_label: 'tesla_referral', link_url: 'https://ts.la/david51680',
-      page_path: location.pathname, page_title: document.title, source: 'coffee_nudge_checklist',
+      page_path: location.pathname, page_title: document.title, ui_from: 'coffee_nudge_checklist',
     });
     closeNudge('tesla_clicked');
   });
@@ -925,8 +925,8 @@ const description =
     nudge.hidden = false;
     document.addEventListener('keydown', onNudgeKey);
     requestAnimationFrame(() => (nudge.querySelector('.ck-coffee-card') as HTMLElement).focus());
-    track('coffee_nudge_shown', { source: 'final_checklist', ticked, variant: nudgeVariant() });
-    track(`coffee_nudge_shown_${nudgeVariant()}`, { source: 'final_checklist' });
+    track('coffee_nudge_shown', { ui_from: 'final_checklist', ticked, variant: nudgeVariant() });
+    track(`coffee_nudge_shown_${nudgeVariant()}`, { ui_from: 'final_checklist' });
   }
 
   for (const b of boxes) {
