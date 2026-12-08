@@ -962,6 +962,8 @@ button {
   line-height: 1.6;
 }
 .admonition p { margin: 0 0 0.9em; }
+/* Support box under an article: same width as the article text (2026-12-09) */
+.article-support { max-width: var(--content-max); }
 
 .admonition__title {
   font-weight: 700;
