@@ -2619,3 +2619,20 @@ body.drawer-open {
 .flowchart text { fill: var(--color-text); font-family: var(--font-body, Inter, sans-serif); font-size: 13.5px; }
 .flowchart .fc-t { font-weight: 600; }
 .flowchart .fc-l { font-size: 12px; fill: var(--color-text-soft, #555); }
+
+/* Rate study: "Jump to" chips above the headline figures (2026-12-08) */
+.article-content .jump-links { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 1.4em 0 0.4em; }
+.article-content .jump-links__label { font-family: var(--font-mono); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--color-text-muted); margin-right: 4px; }
+.article-content .jump-links a {
+  display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px;
+  border: 1px solid var(--color-border-mid); border-radius: 999px; background: var(--color-bg-subtle);
+  color: var(--color-text); font-size: 0.86rem; font-weight: 500; line-height: 1.2; text-decoration: none;
+  transition: border-color 0.15s, background 0.15s, color 0.15s;
+}
+.article-content .jump-links a::after { content: "↓"; color: var(--nl-blue); font-size: 0.85em; }
+.article-content .jump-links a:hover, .article-content .jump-links a:focus-visible { border-color: var(--nl-blue); background: var(--nl-blue-light); color: var(--nl-blue); }
+@media (max-width: 560px) {
+  .article-content .jump-links { display: grid; grid-template-columns: 1fr 1fr; }
+  .article-content .jump-links__label { grid-column: 1 / -1; }
+  .article-content .jump-links a { justify-content: space-between; border-radius: var(--radius-md); }
+}

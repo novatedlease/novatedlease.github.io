@@ -8,6 +8,15 @@ description: "The median effective interest rate on 833 real Australian novated 
 
 Is your novated lease quote a good deal? I worked out the real interest rate on every quote I could read that was posted on [r/NovatedLeasingAU](https://www.reddit.com/r/NovatedLeasingAU/) between July 2025 and November 2026, all on the same definition, so they can be compared like for like. Here's what people are being charged, how providers compare, whether the car's price and the lease length matter, and how to tell where your own quote sits.
 
+<nav class="jump-links" aria-label="Jump to a section">
+<span class="jump-links__label">Jump to</span>
+<a href="#by-provider">Provider ranking</a>
+<a href="#by-lease-term">Effect of lease term</a>
+<a href="#by-car-value">Effect of car value</a>
+<a href="#by-quarter-posted">Effect of time</a>
+<a href="#what-disclosed-commissions-say-about-the-financiers-rate">Disclosed brokerage</a>
+</nav>
+
 ## The headline figures
 
 :::note[In short]
