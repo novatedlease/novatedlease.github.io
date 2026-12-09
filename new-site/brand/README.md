@@ -14,7 +14,7 @@ note behind it) and the images generated from it. The shipped assets live in
 | `og-long.html` | `og-long.png` (1600×400) | Same design at the wide share ratio (headline, tagline, chips, mark). |
 | `og-long.dc.html` | — | The Claude Design canvas artboard that design was drafted in. |
 | `bmc-cover.html` | Buy Me a Coffee cover (`bmc-cover-1600x400.png` + `@2x`, in iCloud `novatedlease-brand/`) | Title and mark only — BMaC scales the cover to the viewport and floats its cards over the lower half, so the tagline and chips were cropped or covered and the headline read far too large (2026-09-08). Kept inside the band BMaC actually shows; see the comment in the file. |
-| `email-logo.svg` | `email-logo.png` (360×169, shown at 120 px) | The mark with dark `#111827` lines, rendered on white for the email signature in `email-signature.html`, which you open in a browser, copy, and paste into the mail client. Email clients don't render SVG, so the signature loads the hosted PNG. |
+| `email-logo.svg` | `email-logo.png` (360×170, transparent, shown at 120 px) | The mark with `#3b7fc4` (mid blue) lines on a transparent background, so it reads in light and dark mail clients, for the email signature in `email-signature.html`, which you open in a browser, copy, and paste into the mail client. Email clients don't render SVG, so the signature loads the hosted PNG. |
 
 ## Re-rendering
 
