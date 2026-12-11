@@ -240,6 +240,7 @@ For **people planning a lease from April 2029 onward**, the bill would remove th
 - The 25% discount is a small buffer: it keeps only about a quarter of the exemption's benefit. <span class="draft-tag">Proposed</span> Reportable benefits are calculated separately under proposed sections 135P and 135Q.
 - <span class="draft-tag">Proposed</span> Section 9A omits the current exemption's 1 July 2022 and LCT-history tests. Older and previously LCT-paid EVs may qualify if the other proposed conditions are met.
 - If you are in a qualifying lease committed before 1 April 2027 and nothing changes, **no action is required**.
+- To see how the exemption, the 25% discount or full FBT would play out for your car and income, use the [EV novated lease calculator](/calculator/). It models the bill as introduced.
 
 ---
 

@@ -1,7 +1,7 @@
 ---
 datePublished: "2026-01-06"
 dateModified: "2026-07-05"
-title: "Is a Novated Lease Worth It? An Independent 2026 Answer"
+title: "Is a Novated Lease Worth It? An Independent Analyst's Answer"
 description: "It depends on your income, the car and your job security. See how to tell, with independent 2026 numbers, and check your own figures free in 2 minutes."
 ---
 

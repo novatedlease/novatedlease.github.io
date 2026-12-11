@@ -1,5 +1,5 @@
 ---
-title: "Novated Lease Interest Rates: Why 10 to 12% Isn't What It Seems"
+title: "Why a Novated Lease Rate Looks Higher Than a Car Loan (and Why That's Misleading)"
 datePublished: "2026-01-06"
 dateModified: "2026-12-01"
 description: "Across 833 real quotes the median novated lease rate was 9.7%, and one in five was 12% or more. Why a car-loan comparison misleads, and how to find your quote's real rate."

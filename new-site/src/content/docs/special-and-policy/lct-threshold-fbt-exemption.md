@@ -198,6 +198,7 @@ See the [full announcement breakdown](/special-and-policy/ev-fbt-exemption-phase
 - The threshold is recalculated annually using a legislated CPI-indexation formula based on the Motor Vehicles sub-group of the ABS CPI
 - It can only go up (or stay flat) — never down
 - Cars priced *above* the threshold can still be novated, but lose the FBT exemption
+- To see what the threshold means for a particular car and income, try the [EV novated lease calculator](/calculator/)
 - A **$120,000 ZEV threshold** is expected from **1 July 2027** under the A-EU FTA, pending ratification and enabling legislation
 
 ---
