@@ -50,7 +50,7 @@ You can often infer this directly from your novated lease quote.
 
 ### Example 1: GST savings **not** passed on
 
-<img src="/images/gst-not-passed.png" alt="" style="max-width: 50%; height: auto;">
+<img src="/images/gst-not-passed.png" alt="Running cost budgets table headed inc GST: total budgets $877.10 a fortnight, all of it a pre-tax deduction, with tax savings of $280.66 and a total cost to take-home pay of $596.44. No GST credit line." style="max-width: 50%; height: auto;">
 
 **Red flags include:**
 
@@ -71,7 +71,7 @@ $15,507.34 ÷ $22,804.92 ≈ **68%**
 
 ### Example 2: GST savings **are** passed on
 
-<img src="/images/gst-passed.png" alt="" style="max-width: 50%; height: auto;">
+<img src="/images/gst-passed.png" alt="Fortnightly budget table: total budget $720.85, then GST on budgets $72.09 and less GST credits $72.09, leaving a total of $720.85." style="max-width: 50%; height: auto;">
 
 Green flags include explicit GST itemisation and a matching credit.
 

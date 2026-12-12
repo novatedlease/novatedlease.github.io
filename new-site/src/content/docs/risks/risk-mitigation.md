@@ -105,7 +105,7 @@ As discussed in the [“How bad can it get?” article](/risks/how-bad-can-early
 Two main ways to help cover this shortfall are:
 
 - manually **adjusting the agreed value** of the vehicle such that the payout covers the potential payout figure
-- purchasing “**total loss assist**” type insurance
+- purchasing **gap cover** (sold as "total loss benefit", "total loss assist" or "gap" insurance; see the [glossary](/start-here/glossary/))
 
 Again, similar principle applies i.e. these approaches both cause additional expense, therefore you are eroding the upside to protect the downside. 
 

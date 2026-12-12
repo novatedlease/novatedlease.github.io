@@ -121,7 +121,3 @@ The relative resale strength remains unchanged. **The residual comparison is irr
 When comparing novated lease against cash or loan, the market value’s position relative to its residual has **zero bearing** on the amount you ultimately save (or lose).
 
 The correct evaluation must consider the full financial picture — cashflow, liability, and asset value over the entire lease. 
-
----
-
----

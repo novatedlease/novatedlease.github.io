@@ -22,8 +22,8 @@ The screenshots below are taken directly from a real novated lease quote provide
 
 The headline figure highlighted in blue — **“$21,320.53 total savings”** — is the number that will be examined and decomposed in the sections that follow.
 
-<img src="/images/Quote-1.png" alt="Quote-1" style="max-width: 80%; height: auto;">
-<img src="/images/Quote-2.png" alt="Quote-2" style="max-width: 80%; height: auto;">
+<img src="/images/Quote-1.png" alt="Quote summary: effect to fortnightly pay $746.55, total savings $21,320.53 over 60 months (tax savings $11,441.30, GST savings $3,545.23, GST on purchase price $6,334), residual $21,725.53 inc GST." style="max-width: 80%; height: auto;">
+<img src="/images/Quote-2.png" alt="Quote budget page: finance $599.67 a fortnight, luxury vehicle adjustment $1.27, running costs and a $11.54 management fee, total budget $783.48; FBT base value $73,040, 60-month term, salary $128,750." style="max-width: 80%; height: auto;">
 
 ---
 ## Context
@@ -74,7 +74,7 @@ Over 5 years, the applicant pays:
 **Total cash outflow for novated lease pathway:**  
 $97,147.63 (lease payments) + $21,725.53 (residual) = **$118,873.16**, inclusive of running costs and residual.
 
-<img src="/images/Calculator-output-1.png" alt="Calculator-output-1.png" style="max-width: 80%; height: auto;">
+<img src="/images/Calculator-output-1.png" alt="Calculator Section 1, lease payments: total pre-tax deduction $272.71 a fortnight, post-tax employee contribution $561.85, total take-home impact $747.29 a fortnight or $97,147.63 over the lease, plus a $21,725.53 residual." style="max-width: 80%; height: auto;">
 
 ---
 
@@ -94,7 +94,7 @@ $170.99 × 1.1 × 130 = **$24,453**
 **Total cash outflow for cash purchase pathway:**  
 $76,545.46 (vehicle) + $24,453 (running costs) = **$100,998.46**
 
-<img src="/images/Calculator-output-2.png" alt="Calculator-output-2.png" style="max-width: 80%; height: auto;">
+<img src="/images/Calculator-output-2.png" alt="Calculator Section 2, financial summary at 5 years: total cash flow novated lease $118,873.16, offset cash $100,998.46, car loan $118,975.56; additional home loan interest $14,478.86, $26,762.37 and $17,151.69." style="max-width: 80%; height: auto;">
 
 ---
 
@@ -118,7 +118,7 @@ The novated lease calculator simulates the fortnight-by-fortnight interest impac
 
 ## Step 4: Net Financial Outcome at 5 Years
 
-<img src="/images/Calculator-output-4.png" alt="Calculator-output-4.png" style="max-width: 80%; height: auto;">
+<img src="/images/Calculator-output-4.png" alt="Calculator summary, novated lease vs offset cash: the lease costs $5,591 more over 5 years, made of $17,875 higher cash flow and $12,284 less home loan interest." style="max-width: 80%; height: auto;">
 
 Bringing all components together:
 
@@ -139,7 +139,7 @@ This indicates that, despite the advertised "$21,320.53 savings," the novated le
 
 ## Additional Comparison: Novated Lease vs Car Loan
 
-<img src="/images/Calculator-output-5.png" alt="Calculator-output-5.png" style="max-width: 80%; height: auto;">
+<img src="/images/Calculator-output-5.png" alt="Calculator summary, novated lease vs car loan: the lease costs $2,775 less over 5 years, made of $102 lower cash flow and $2,673 less home loan interest." style="max-width: 80%; height: auto;">
 
 If cash is not available and the alternative is a car loan:
 

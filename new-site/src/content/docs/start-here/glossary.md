@@ -21,8 +21,28 @@ See *Residual value*.
 
 ---
 
+**Base rate**
+A low headline rate some providers advertise, usually before their brokerage and other costs are added. It is not the effective interest rate you actually pay. See [why novated lease rates are unreliable](/costs-and-savings/why-nl-interest-looks-high/#why-novated-lease-interest-rates-are-inherently-unreliable).
+
+---
+
+**Brokerage**
+The novated lease provider's commission for arranging the finance, built into the lease payment or the amount financed. Many providers charge a fixed dollar amount, which pushes up the effective interest rate on [short leases and cheaper cars](/costs-and-savings/effective-interest-rate-short-leases-cheaper-cars/).
+
+---
+
 **Budgeted running costs**
 The budgeted amount set aside each pay cycle to cover ongoing car costs — fuel or electricity, tyres, servicing, registration, and insurance. This money sits in a dedicated account and is later reconciled against eligible claims (e.g. reimbursement claims, including ATO shortcut-method claims where applicable). Unspent amounts are returned at lease end; if the budget is too low, contributions could be adjusted (for example via higher ongoing deductions or top-ups). See [Running costs as a piggy bank](/running-costs/running-costs-piggy-bank/).
+
+---
+
+**Car limit (luxury car limit)**
+The cap on the car value used for GST credits: $69,883 for 2026–27, so the most GST that can be saved on a car is $6,353. Above it, a quote may also show a *luxury vehicle adjustment*. Not the same as the LCT threshold.
+
+---
+
+**Deferral (deferred months)**
+The first month or two of a lease in which no payment is made to the financier, usually two months. Interest still accrues. Some providers collect payments over the whole term anyway and hold the extra as a reserve; see [Smart Leasing and MillarX](/special-and-policy/smart-leasing-millarx-payment-structure/).
 
 ---
 
@@ -31,8 +51,28 @@ An additional 15% tax on concessional superannuation contributions for high earn
 
 ---
 
+**Division 66**
+The part of the GST Act that lets a GST-registered dealer claim a notional GST credit on a car bought from a private seller. It is what makes the [used-car GST saving](/costs-and-savings/used-car-gst-saving/) possible.
+
+---
+
+**Documentation fee**
+A one-off fee for setting up the finance, usually added to the amount financed.
+
+---
+
 **ECM — Employee Contribution Method**
 The mechanism used in FBT-applicable (ICE) novated leases to eliminate the employer's FBT liability. Under ECM, a portion of the lease or running costs is paid from the employee's *post-tax* income rather than pre-tax. This post-tax contribution reduces the "taxable value" of the car benefit to zero, meaning the employer owes no FBT. For FBT-exempt (EV) leases, ECM is generally not required. See [FBT, RFBA, and ATI explained](/costs-and-savings/fbt-rfba-ati-explained/).
+
+---
+
+**Effective interest rate**
+The interest rate that, applied to the amount financed, makes the lease payments run the balance down to the residual. Providers calculate it in different ways, so this site works it out the same way for every quote. See [why lease rates look high](/costs-and-savings/why-nl-interest-looks-high/) and [what 833 real quotes charge](/costs-and-savings/novated-lease-interest-rates-reddit-quotes/).
+
+---
+
+**Employer share**
+A NSW Health policy under which the employer keeps part of the tax saving from staff salary packaging, including novated leases. See [NSW Health's employer share](/special-and-policy/nsw-health-employer-share/).
 
 ---
 
@@ -67,7 +107,17 @@ The total amount financed under the lease — typically the car's drive-away pri
 ---
 
 **Fringe benefit**
-A non-cash benefit provided by an employer to an employee — in lieu of or in addition to salary. A car under a novated lease is the most common example. 
+A non-cash benefit provided by an employer to an employee — in lieu of or in addition to salary. A car under a novated lease is the most common example.
+
+---
+
+**Gap cover**
+Insurance that pays the difference between a written-off car's insurance payout and what you still owe on the lease. Sold under names such as "total loss benefit", "total loss assist" or "gap" insurance. See [risk mitigation](/risks/risk-mitigation/#ensure-accident-insurance-payout-is-adequate).
+
+---
+
+**Gross-up**
+Multiplying a fringe benefit's taxable value by 1.8868 to get the reportable fringe benefits amount (RFBA). See [how RFBA is calculated](/costs-and-savings/fbt-rfba-ati-explained/#how-is-rfba-calculated).
 
 ---
 
@@ -91,8 +141,18 @@ A tax applied to vehicles with a GST-inclusive value above a threshold set by th
 
 ---
 
+**Lease protection insurance**
+Optional insurance that pays some or all of the lease if you lose your job or can't work. Often several thousand dollars and financed with the car. See [risk mitigation](/risks/risk-mitigation/#lease-protection-insurance-reducing-risk-by-paying-away-savings).
+
+---
+
+**Luxury vehicle adjustment**
+An extra pre-tax deduction some employers apply when the car's value is above the car limit, because GST credits stop at that limit. Shown on some quotes as "LVA".
+
+---
+
 **Medicare Levy Surcharge (MLS)**
-An additional levy of 1–1.5% applied to higher-income earners without private hospital cover. The surcharge is assessed against ATI. Because an EV novated lease can increase ATI, some individuals near the MLS threshold can be pushed over it. Note that this is separate from and in addition to Medicare Levy, which is a standard 2% levy applied to most taxpayers to support universal healthcare in Australia. 
+An additional levy of 1–1.5% applied to higher-income earners without private hospital cover. The surcharge is assessed against ATI. Because an EV novated lease can increase ATI, some individuals near the MLS threshold can be pushed over it. Note that this is separate from and in addition to Medicare Levy, which is a standard 2% levy applied to most taxpayers to support universal healthcare in Australia.
 
 ---
 
@@ -143,6 +203,11 @@ Broad terms for arrangements where part of an employee's salary is replaced by n
 
 **SG — Super Guarantee**
 The legislated minimum employer superannuation contribution — currently 12%. Some employers calculate SG on the post-novated-lease salary (i.e. after the pre-tax deductions), which reduces the super contribution. See [Super guarantee and payroll risks](/special-and-policy/super-guarantee/).
+
+---
+
+**Statutory formula**
+The usual way of working out a car's taxable value for FBT: 20% of the FBT base value for each full FBT year the car is available. It drives both FBT on a petrol car and the RFBA on an EV. See [FBT, RFBA and ATI explained](/costs-and-savings/fbt-rfba-ati-explained/#how-is-rfba-calculated).
 
 ---
 

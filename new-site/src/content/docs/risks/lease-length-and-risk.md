@@ -53,7 +53,7 @@ The portion of the vehicle cost that remains as a residual, which is:
 
 ### Residual values are predefined and highly asymmetric
 
-<img src="/images/RV.png" alt="" style="max-width: 50%; height: auto;">
+<img src="/images/RV.png" alt="ATO minimum residual values by lease term: 65.63% (1 year), 56.25% (2 years), 46.88% (3 years), 37.5% (4 years), 28.13% (5 years)" style="max-width: 50%; height: auto;">
 
 As discussed in the [residual value article](/costs-and-savings/why-residual-values-matter/), Part B follows a predefined schedule:
 

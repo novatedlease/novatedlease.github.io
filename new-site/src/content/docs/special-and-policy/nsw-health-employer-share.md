@@ -19,7 +19,7 @@ This matters because it **significantly reduces the net benefit** of salary pack
 
 ---
 
-## The Federal Incentive (What *Should* Happen)
+## The federal incentive (what *should* happen)
 
 At the federal level, public hospital employees are entitled to **FBT-exempt salary packaging**, most commonly:
 
@@ -31,7 +31,7 @@ These are *federal* tax concessions.
 
 They exist to improve take-home pay for healthcare workers.
 
-### Example: Top Tax Bracket
+### Example: top tax bracket
 
 If you are on the **45% marginal tax rate + 2% Medicare levy**, then:
 
@@ -45,7 +45,7 @@ So far, so good.
 
 ---
 
-## Application of the Employer Share
+## Application of the employer share
 
 NSW Health has implemented a policy that applies an **“Employer Share”**, requiring staff to surrender **roughly half of the tax benefit** they receive from salary packaging.
 
@@ -65,7 +65,7 @@ This applies to:
 
 ---
 
-## How Did This Ever Become a Thing?
+## How did this ever become a thing?
 
 The official justification is rooted in historical industrial bargaining.
 
@@ -81,7 +81,7 @@ As a result, doctors, nurses, and future generations of NSW Health staff continu
 
 ---
 
-## “But Didn’t Some Staff Get This Removed?”
+## “But didn’t some staff get this removed?”
 
 Yes — but not everyone.
 
@@ -100,7 +100,7 @@ If you are a clinician or a nurse considering a novated lease, this matters *a l
 
 ---
 
-## Is It Really “50% of Your Saving”?
+## Is it really “50% of your saving”?
 
 This is where the maths gets interesting — and more nuanced.
 
@@ -111,7 +111,7 @@ Instead, they define employer share as:
 
 This amount is collected **pre-tax**, which leads to a counter-intuitive result.
 
-### Effective Loss Compared to Other States
+### Effective loss compared to other states
 
 After working through the full derivation (and confirming against NSW Health’s own examples), the *true* loss compared to interstate colleagues is approximately:
 
