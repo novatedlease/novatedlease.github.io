@@ -46,4 +46,14 @@ On the pictured quote, the GST line in “Gross fortnightly rental” is 10% of 
 - **Documentation fee:** Can’t find a documentation or establishment fee on your Novated Lease Australia (NLA) quote? Leave this at $0 unless yours lists one.
 <!-- provider-missing:end -->
 
+<!-- provider-related:begin -->
+## Related on this site
+
+- **Rates:** 41 of the 833 quotes in the [rate study](/costs-and-savings/novated-lease-interest-rates-reddit-quotes/#by-provider) were from Novated Lease Australia (NLA), with a median effective interest rate of 10.1% (all providers: 9.7%). Check yours with the [quote lookup](/tools/quote-lookup/).
+- [Real example: the NLA quote that helped cut a Smartleasing lease by $22,000](/costs-and-savings/real-example-smartleasing-22000-cheaper/#novated-lease-australia-car-only)
+- Novated Lease Australia (NLA)'s online calculator is one of the [20 novated lease calculators reviewed](/start-here/calculator-comparison/).
+- [How to read a novated lease quote](/start-here/how-to-read-a-novated-lease-quote/): what each line means, for any provider.
+- [How to use the calculator](/start-here/use-nl-calculator/)
+<!-- provider-related:end -->
+
 [Open Guided mode →](/calculator/) · [All provider guides →](/start-here/provider-quote-guides/)

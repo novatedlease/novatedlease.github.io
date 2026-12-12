@@ -50,7 +50,7 @@ You have simply used the same pot of FBT-exempt benefit for the car **instead of
 
 This is why it is inaccurate to treat the $9,010 / $15,900 cap itself as “net saving from the novated lease” if you were already able to use it anyway.
 
-Most people *can* use it up just with rent / mortgage / credit card repayments.
+Most people *can* use it up just with rent / mortgage / credit card repayments. (NSW Health staff face an extra twist: the [employer share](/special-and-policy/nsw-health-employer-share/).)
 
 ---
 

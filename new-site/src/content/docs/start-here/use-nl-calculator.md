@@ -36,7 +36,7 @@ Before starting, gather the following information about the vehicle and your per
 
 - **Vehicle condition**  
   Choose between *new*, *used (dealer sale)*, or *used (private sale)*.  
-  This selection is important as it determines GST treatment and EV FBT eligibility.
+  This selection is important as it determines GST treatment and EV FBT eligibility. A private sale can still get the GST saving [through a dealer middleman](/costs-and-savings/used-car-gst-saving/).
 
 - **FBT base value**  
   The value used for Fringe Benefits Tax calculations.  
@@ -48,7 +48,7 @@ Before starting, gather the following information about the vehicle and your per
 
 - **Estimated market value at 5 years**  
   Even if your lease or loan term is shorter, the calculator requires a 5‑year estimate and will interpolate the value to your chosen end date.  
-  This auto‑fills as ~40% of your drive‑away price while you type, until you manually override it with a more accurate figure (e.g. from a resale value guide).
+  This auto‑fills as ~40% of your drive‑away price while you type, until you manually override it with a more accurate figure (e.g. from a resale value guide). When comparing against a cash purchase of the same car, this figure [cancels out](/costs-and-savings/residual-values-vs-sales-price/).
 
 ---
 
@@ -66,7 +66,7 @@ Before starting, gather the following information about the vehicle and your per
 
 - **Super guarantee calculated from pre‑NL income**  
   This is usually **Yes**, but I strongly recommend confirming with payroll.  
-  If your employer calculates super on post‑NL income, this can result in a substantial long‑term loss in super contributions.
+  If your employer calculates super on post‑NL income, this can result in a substantial long‑term loss in super contributions ([why some do](/special-and-policy/super-guarantee/)).
   
 ---
 
@@ -76,7 +76,7 @@ Before starting, gather the following information about the vehicle and your per
   One-off fees financed with the car (establishment, set-up, PPSR), excluding GST, or $0 if not applicable.
 
 - **Extras financed with the car**  
-  Anything else the finance repays besides the car and its fees, as printed on your quote: first-year insurance, lease protection, small damage repair and similar. These count in the effective interest rate. Leave out the provider's brokerage or commission, even when it's built into the quote's "total amount financed" (as on Smart Leasing quotes): it's a cost of the finance, not something financed for you. If first-year comprehensive insurance is among them, also enter it under **Of that, first-year insurance**, so the running-cost budget doesn't count that year's premium twice.
+  Anything else the finance repays besides the car and its fees, as printed on your quote ([how to spot them](/start-here/how-to-read-a-novated-lease-quote/#financed-amount-is-it-clean)): first-year insurance, lease protection, small damage repair and similar. These count in the effective interest rate. Leave out the provider's brokerage or commission, even when it's built into the quote's "total amount financed" (as on Smart Leasing quotes): it's a cost of the finance, not something financed for you. If first-year comprehensive insurance is among them, also enter it under **Of that, first-year insurance**, so the running-cost budget doesn't count that year's premium twice.
 
 - **Lease start date**  
   Automatically set to approximately one month from today's date.  
@@ -87,7 +87,7 @@ Before starting, gather the following information about the vehicle and your per
 
 - **Vehicle finance**  
   Enter the figure from your quote (toggle between per‑fortnight and per‑month display).  
-  If you do not yet have a quote, a placeholder corresponding to an effective interest rate of **~8–12%** is a reasonable approximation for most mainstream providers.  
+  If you do not yet have a quote, a placeholder at the [median of 833 real quotes, about 9.7%](/costs-and-savings/novated-lease-interest-rates-reddit-quotes/), is a reasonable approximation.  
   The **− / +** buttons beside the effective interest rate, just below this field, nudge the rate down or up by 0.1% at a time (hold to repeat), recalculating the fortnightly figure live — handy for exploring "what if my rate were X%" without doing the maths yourself.  
   **Smart Leasing / MillarX customer?** These two providers quote a figure derived from the full lease term, but only a subset of those periods are actual finance payments — entering it directly inflates the effective interest rate the calculator computes. Use the **"Smart Leasing / MillarX customer?"** adjustment link just below this field to convert your quoted figure to the finance-only amount the calculator expects. See [why this adjustment is needed and how it works](/special-and-policy/smart-leasing-millarx-payment-structure/) for the full explanation.
 
@@ -167,10 +167,10 @@ The **Details** tab contains the full underlying breakdown:
   Complete cashflow, asset, and liability modelling for each pathway.
 
 - **Section 3 – Effective interest rate**  
-  Back‑calculated interest rate implied by your lease, with optional amortisation schedule.
+  Back‑calculated interest rate implied by your lease, with optional amortisation schedule ([why lease rates look high](/costs-and-savings/why-nl-interest-looks-high/)).
 
 - **Section 4 – Adjusted taxable income**  
-  Estimated ATI after novated leasing (relevant for HECS, childcare subsidy, Medicare levy surcharge, etc).
+  Estimated ATI after novated leasing (relevant for HECS, childcare subsidy, Medicare levy surcharge, etc; see [FBT, RFBA and ATI explained](/costs-and-savings/fbt-rfba-ati-explained/)).
 
 - **Section 5 – Super guarantee**  
   Quantifies potential super losses if contributions are calculated on post‑NL income.
@@ -179,7 +179,7 @@ The **Details** tab contains the full underlying breakdown:
   Sensitivity testing against a hypothetical lease priced at a wholesale finance rate (e.g. ~7% according to an industry insider). 
 
 - **Section 7 – Early termination risk**
-  Illustrates the worst-case additional cost if a novated lease ends early (e.g. redundancy), compared with buying the car outright with cash. A graph indicates the timepoint where early termination may result in novated lease being worse than cash purchase. 
+  Illustrates the worst-case additional cost if a novated lease ends early (e.g. redundancy), compared with buying the car outright with cash. A graph indicates the timepoint where early termination may result in novated lease being worse than cash purchase. [How bad can it get?](/risks/how-bad-can-early-termination-get/) works through two examples. 
 
 ---
 

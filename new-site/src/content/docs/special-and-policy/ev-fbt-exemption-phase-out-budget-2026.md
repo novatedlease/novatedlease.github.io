@@ -94,7 +94,7 @@ Under the bill's default rule, grandfathering lasts as long as the commitment it
 - **Moving to another government department**, even if the car stays with the original employer.
 - **Re-leasing or extending on the same car** when the lease ends.
 
-The job-change point matters most. A nurse who moves hospitals in 2028 and starts a new commitment for the same car would normally lose the pre-2027 treatment; the car would then be tested under the 2027–29 rules (or the post-2029 rules after 31 March 2029).
+The job-change point matters most. A nurse who moves hospitals in 2028 and starts a new commitment for the same car would normally lose the pre-2027 treatment; the car would then be tested under the 2027–29 rules (or the post-2029 rules after 31 March 2029). See [what happens if a lease ends early](/risks/early-termination/), and [choosing the right lease length](/risks/lease-length-and-risk/#policy-risk-the-fbt-exemption-wind-back) and [risk mitigation](/risks/risk-mitigation/) for why renewals and extensions matter.
 
 **Possible extra protection is not yet defined.** Schedule 5 items 12 and 15 let the Minister specify further circumstances in which earlier treatment is preserved by legislative instrument. Those powers, and any protection created under them, end on **1 April 2032**. I found no instrument under these proposed powers as at 17 November 2026. Do not assume that a job change, refinance or other new commitment is protected unless an applicable instrument is actually made and its conditions are met.
 
@@ -202,7 +202,7 @@ Compare this with the full-FBT table above: the 25% discount saves about a quart
 :::warning[Introduced bill — not yet law]
 Your reportable fringe benefits amount (RFBA) on your payment summary does not affect your income tax, but it is added to income for the HECS repayment rate, childcare subsidy, Division 293 tax and the Medicare levy surcharge (see [FBT, RFBA and adjusted taxable income](/costs-and-savings/fbt-rfba-ati-explained/)).
 
-Under the bill, the RFBA is worked out **as if there were no discount**: the statutory fraction of 0.2 is used, minus your post-tax contributions, and the result is grossed up by 1.8868 (proposed subsection 135P(3)). Schedule 5 item 10 also adds subsection 135Q(4A), which disregards the EV concession in the section 135Q calculation for employees of certain institutions. For an $80,000 car in the ordinary section 135P case:
+Under the bill, the RFBA is worked out **as if there were no discount**: the statutory fraction of 0.2 is used, minus your post-tax contributions, and the result is grossed up by 1.8868 (proposed subsection 135P(3)). Schedule 5 item 10 also adds subsection 135Q(4A), which disregards the EV concession in the section 135Q calculation for employees of certain institutions (see [the NFP cap](/special-and-policy/fbt-exemption-double-counting/) and [the 53% childcare rule](/special-and-policy/childcare-subsidy/#childcare-subsidy-for-hospital-and-pbi-employers-the-special-rule)). For an $80,000 car in the ordinary section 135P case:
 
 | Tier | Your post-tax (ECM) contribution | RFBA |
 |---|---|---|

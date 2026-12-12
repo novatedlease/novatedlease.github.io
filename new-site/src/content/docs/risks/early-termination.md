@@ -41,7 +41,8 @@ Early termination usually requires one of the following:
 
 - paying out the remaining lease balance and residual in a **lump sum** (worst-case cashflow scenario), or
 - refinancing the remaining balance (and residual) into a personal loan or lease, or
-- continuing the lease directly with the financier as a **non-salary-packaged arrangement** — making ongoing payments to the financier without the benefit of pre-tax salary packaging.
+- continuing the lease directly with the financier as a **non-salary-packaged arrangement** — making ongoing payments to the financier without the benefit of pre-tax salary packaging, or
+- if your next employer offers novated leasing, **re-novating the lease** to them. You pay the financier directly during any gap and lose only the tax benefit for that period ([an example](/risks/novated-lease-risk-adjusted-decision/)). For an EV, a new employer counts as a new commitment under the proposed [wind-back](/special-and-policy/ev-fbt-exemption-phase-out-budget-2026/#what-ends-your-grandfathering), so from April 2027 the lease may move onto the new rules.
 
 There is **no mechanism** by which early termination causes the residual or remaining lease to be waived.
 
@@ -70,7 +71,7 @@ When a lease ends early, the residual **is immediately payable alongside the rem
 
 Under the hood, a novated lease usually contains several **intrinsically expensive components**:
 
-- the vehicle is financed at a **higher-than-typical car loan** *effective* interest rate, sometimes in the double digits (e.g. ~11%)
+- the vehicle is financed at a **higher-than-typical car loan** *effective* interest rate, sometimes in the double digits (the [median of 833 real quotes](/costs-and-savings/novated-lease-interest-rates-reddit-quotes/) was 9.7%, and one in five was 12% or more)
 - there is often an ongoing monthly administration or management fee
 
 Despite this, a novated lease (particularly the **FBT-exempt EV variety**) can still be cheaper than cash or a conventional loan because of several structural advantages:

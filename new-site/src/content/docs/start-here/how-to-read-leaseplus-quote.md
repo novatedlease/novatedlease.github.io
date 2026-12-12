@@ -55,4 +55,12 @@ A LeasePLUS quote has a first page with the lease summary (“Your Novated Lease
 - **Documentation fee:** LeasePLUS quotes don't list a documentation fee: any fee financed with the car is already in “Financed amount”. Leave this at $0.
 <!-- provider-missing:end -->
 
+<!-- provider-related:begin -->
+## Related on this site
+
+- **Rates:** 10 of the 833 quotes in the [rate study](/costs-and-savings/novated-lease-interest-rates-reddit-quotes/#by-provider) were from LeasePLUS, with a median effective interest rate of 10.9% (all providers: 9.7%). Check yours with the [quote lookup](/tools/quote-lookup/).
+- [How to read a novated lease quote](/start-here/how-to-read-a-novated-lease-quote/): what each line means, for any provider.
+- [How to use the calculator](/start-here/use-nl-calculator/)
+<!-- provider-related:end -->
+
 [Open Guided mode →](/calculator/) · [All provider quote guides →](/start-here/provider-quote-guides/)

@@ -126,7 +126,7 @@ None of these are deal-breakers, but they are the things people consistently rep
 
 **Deposits and time pressure.** Used car dealers often want a holding deposit while the novated lease paperwork is sorted, sometimes with a short deadline attached and the deposit forfeited if it isn't met. A novated lease has more moving parts than a straight car loan — employer sign-off, provider approval, financier settlement — and it routinely takes longer than a buyer expects. Get the deadline in writing, make it realistic, and check whether your provider will reimburse the deposit once the lease settles. Some do.
 
-**Your employer's approved financier list.** A number of employers only accept finance from lenders on an approved list. It is entirely possible to arrange your own finance, get it approved, and then find your employer won't accept that lender — which means going back to the provider's own financier and starting again. Confirm this at the beginning, not after you have a loan approval in hand.
+**Your employer's approved financier list.** A number of employers only accept finance from lenders on an approved list ([check yours with the BYO employer checker](/tools/byo-employer-check/)). It is entirely possible to arrange your own finance, get it approved, and then find your employer won't accept that lender — which means going back to the provider's own financier and starting again. Confirm this at the beginning, not after you have a loan approval in hand.
 
 **Manufacturer used programs versus private sales.** Buying through a manufacturer's own used program typically costs a little more than an equivalent private sale, but it usually brings an inspection, a warranty extension and a fixed price, and it removes the GST problem entirely because it is a dealer sale. Whether that premium is worth paying is a judgement call, but it is not automatically the worse deal.
 
@@ -145,7 +145,7 @@ To be honest there is no right and wrong, as they are two conflicting considerat
 
 You want to find out what each option costs you in net terms over the lease — which is exactly what [the calculator](/calculator/) is for — but it cannot tell you how much a newer car with that new-car smell, a longer warranty and current-generation software is worth to you personally.
 
-You would be surprised by how many people conflate "bang for the buck" with "absolute minimisation of spending". With the aid of the calculator you could hopefully tease the two apart.
+You would be surprised by how many people conflate "bang for the buck" with "absolute minimisation of spending". With the aid of the calculator you could hopefully tease the two apart. (The same distinction comes up in [is a novated lease worth it?](/start-here/is-it-worth-it/#why-this-distinction-matters))
 
 ---
 

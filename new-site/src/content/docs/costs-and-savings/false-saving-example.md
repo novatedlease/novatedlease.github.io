@@ -31,11 +31,11 @@ The headline figure highlighted in blue — **“$21,320.53 total savings”** �
 To evaluate the novated lease offer accurately, we start with the following details:
 
 - **Vehicle:** BYD Sealion 8, a 7-seater plug-in hybrid electric vehicle (PHEV).
-- **Lease Type:** FBT-applicable lease (the Fringe Benefits Tax exemption for PHEVs has expired since 1/4/2025).
+- **Lease Type:** FBT-applicable lease (the Fringe Benefits Tax exemption for PHEVs has expired since 1/4/2025; see [EV vs ICE novated leases](/start-here/ev-vs-ice-compared/)).
 - **Applicant Income:** $128,750 per annum, placing them in the 30% marginal tax bracket plus a 2% Medicare levy.
 - **Financing Context:** The applicant has a principal place of residence (PPOR) home loan with an interest rate of 5.4%. The alternative funding source for purchasing the car outright would be the home loan offset account.
 - **Lease Term:** 5 years.
-- **Lease Payment:** $599.67 per fortnight, which corresponds to an effective interest rate of approximately 11.48%, which sits at the higher end of typical market rates.
+- **Lease Payment:** $599.67 per fortnight, which corresponds to an effective interest rate of approximately 11.48%, dearer than about three in four of the [833 real quotes we studied](/costs-and-savings/novated-lease-interest-rates-reddit-quotes/) (median 9.7%).
 - **Vehicle Price:** On-road price of $76,545.46, with a Fringe Benefits Tax (FBT) base value of $73,040.
 
 ---
@@ -159,7 +159,7 @@ If cash is not available and the alternative is a car loan:
 While novated leasing may be financially preferable to some loan options, the true difference is far less than the touted "$21,320.53 total savings."
 
 > **Other caveats:**  
-> Beyond the numerical comparison shown here, novated leases carry a range of structural risks and trade-offs — including early termination risk — that are discussed in detail elsewhere. These broader considerations may materially affect whether a novated lease is appropriate for a given individual, regardless of whether it appears marginally favourable on paper.  
+> Beyond the numerical comparison shown here, novated leases carry a range of structural risks and trade-offs — including [early termination risk](/risks/early-termination/) — that are discussed in detail elsewhere. These broader considerations may materially affect whether a novated lease is appropriate for a given individual, regardless of whether it appears marginally favourable on paper.  
 >  
 > For a more complete discussion, see: [Is novated lease right for me?](/start-here/is-it-worth-it/)
 ---

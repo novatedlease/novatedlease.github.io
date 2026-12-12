@@ -53,4 +53,13 @@ Not shown on this sample: **8 luxury vehicle adjustment**, **11 interest rate**.
 - **Documentation fee:** Can’t find a documentation or establishment fee on your LeaseLab quote? Leave this at $0 unless yours lists one.
 <!-- provider-missing:end -->
 
+<!-- provider-related:begin -->
+## Related on this site
+
+- **Rates:** 10 of the 833 quotes in the [rate study](/costs-and-savings/novated-lease-interest-rates-reddit-quotes/#by-provider) were from LeaseLab, with a median effective interest rate of 10.1% (all providers: 9.7%). Check yours with the [quote lookup](/tools/quote-lookup/).
+- LeaseLab's online calculator is one of the [20 novated lease calculators reviewed](/start-here/calculator-comparison/).
+- [How to read a novated lease quote](/start-here/how-to-read-a-novated-lease-quote/): what each line means, for any provider.
+- [How to use the calculator](/start-here/use-nl-calculator/)
+<!-- provider-related:end -->
+
 [Open Guided mode →](/calculator/) · [All provider quote guides →](/start-here/provider-quote-guides/)

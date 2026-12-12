@@ -71,6 +71,9 @@ The articles in this section focus on the most important non-obvious interaction
 - **[LCT threshold & FBT exemption](/special-and-policy/lct-threshold-fbt-exemption/)**  
   The Luxury Car Tax threshold is the hard price ceiling for FBT exemption eligibility — if a car's base value exceeds it, the exemption is lost entirely. This page explains what the threshold is, why it matters, how it is recalculated each year using a legislated CPI formula, and what is changing: a new $120,000 ZEV-only threshold is expected from 1 July 2027 under the Australia–EU Free Trade Agreement.
 
+- **[Smart Leasing & MillarX — why their quoted figure needs adjusting](/special-and-policy/smart-leasing-millarx-payment-structure/)**  
+  These two providers collect the finance payment over the whole term while the financier is paid for fewer months. Why that overstates the effective interest rate, and how the calculator corrects it.
+
 The section concludes with a broader observation on the novated leasing industry as a whole:
 
 - **[Why novated leasing is poorly regulated](/special-and-policy/why-poorly-regulated/)**  

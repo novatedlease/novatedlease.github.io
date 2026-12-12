@@ -157,7 +157,7 @@ The car needs about its drive-away price plus any fees financed, minus the GST s
 | Net out of pocket (our calculator, post-correction)[^reserve] | $552 a fortnight |
 
 - The accessories were gone, but total loss benefit and lease protection insurance (crossed out on quote 1) were now selected alongside the repair cover: about $5,540 financed.
-- **Why it came:** he told Smart quote 1 was not competitive, and Smart asked to see the NLA quote, so he sent it with his colleague's cheaper four-year lease. Smart called quote 1 "just a rough quote" and offered a better one after finance approval, which he reluctantly applied for.
+- **Why it came:** he told Smart quote 1 was not competitive, and Smart asked to see the NLA quote, so he sent it with his colleague's cheaper four-year lease (a shorter lease brings its own trade-offs: see [choosing the right lease length](/risks/lease-length-and-risk/)). Smart called quote 1 "just a rough quote" and offered a better one after finance approval, which he reluctantly applied for.
 - **Still not competitive:** with the running-cost budgets made identical, NLA was still about **$14,000 cheaper** over the lease on the pre-tax lease figures, and Smart was still dearer than his colleague's shorter lease.
 
 <figure class="quote-evidence">
@@ -206,11 +206,11 @@ The car needs about its drive-away price plus any fees financed, minus the GST s
 
 The residual drops too, because it is a fixed percentage of the car's price including accessories.
 
-Of the $22,265, about **$8,900** is the lower rate alone, including Smart's smaller brokerage (financing the final package at quote 1's 13.69% instead of 7.99%). That is the genuine negotiating win.
+Of the $22,265, about **$8,900** is the lower rate alone, including Smart's smaller brokerage (financing the final package at quote 1's 13.69% instead of 7.99%). That is the genuine negotiating win. For scale: 13.69% was dearer than about 92% of the [833 real quotes we studied](/costs-and-savings/novated-lease-interest-rates-reddit-quotes/), and 7.99% cheaper than about 84% of them.
 
 About **$9,200** is the accessories and covers that were no longer financed. Whether that counts as a saving depends on whether he wanted them.
 
-The remaining **$4,200** is the running-cost budgets. About $2,900 is cheaper insurance[^ins]. The last $1,300 or so is not a saving: it comes from budgeting for fewer kilometres and small differences between the quotes. Budgets are estimates, and unused amounts are refunded at the end of the lease.
+The remaining **$4,200** is the running-cost budgets. About $2,900 is cheaper insurance[^ins]. The last $1,300 or so is not a saving: it comes from budgeting for fewer kilometres and small differences between the quotes. Budgets are estimates ([they work like a piggy bank](/running-costs/running-costs-piggy-bank/)), and unused amounts are refunded at the end of the lease.
 
 
 ---
@@ -221,7 +221,7 @@ The remaining **$4,200** is the running-cost budgets. About $2,900 is cheaper in
 - **Check what is being financed.** Two of the four quotes financed thousands of dollars of accessories and insurance on top of the car. Compare the quote's amount financed with what the car alone needs, and ask for anything you did not choose to be removed.
 - **The first quote is an opening offer.** The same provider, for the same car, went from 13.69% with $14,800 of extras to 7.99% with almost none.
 - **Ask everyone in the chain.** The best quote came after the dealer offered to approach Smart, something the reader had not thought to ask.
-- **Shop around for your own insurance.** Cheaper insurance was about $2,900 of the running-cost saving here, and the lowest budget came from a policy he arranged himself. Compare cover, not just the premium.
+- **Shop around for your own insurance.** Cheaper insurance was about $2,900 of the running-cost saving here, and the lowest budget came from a policy he arranged himself. Compare cover, not just the premium ([choosing insurance](/running-costs/insurance-premium-and-excess/)).
 - **Compare like with like.** Set the same kilometres and budgets, strip out the extras, and compare the vehicle lease line, the amount financed and the residual.
 
 ---
@@ -229,6 +229,8 @@ The remaining **$4,200** is the running-cost budgets. About $2,900 is cheaper in
 ## Related reading
 
 - [How to read a novated lease quote](/start-here/how-to-read-a-novated-lease-quote/)
+- [How to read a Smart Leasing quote](/start-here/how-to-read-smartleasing-quote/) and [an NLA quote](/start-here/how-to-read-nla-quote/)
+- [What 833 real quotes charge](/costs-and-savings/novated-lease-interest-rates-reddit-quotes/)
 - [Why novated lease interest rates look high](/costs-and-savings/why-nl-interest-looks-high/)
 - [BYO / self-managed novated lease: employer checker](/tools/byo-employer-check/)
 - [Real-life example: a $21,320 "saving" that was a $5,591 loss](/costs-and-savings/false-saving-example/)

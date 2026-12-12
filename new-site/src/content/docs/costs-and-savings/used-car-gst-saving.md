@@ -155,6 +155,7 @@ See the full [disclaimer](/about/disclaimer/).
 
 ## Related reading
 
+- [Used EV on a novated lease instead of buying new?](/costs-and-savings/used-ev-novated-lease/)
 - [LCT threshold & FBT exemption](/special-and-policy/lct-threshold-fbt-exemption/)
 - [EV FBT exemption wind-back — 2026 Budget announcement](/special-and-policy/ev-fbt-exemption-phase-out-budget-2026/)
 - [Failure to pass on GST savings — an overlooked cost in some novated leases](/running-costs/failure-to-pass-gst-saving/)

@@ -60,7 +60,7 @@ The underlying intuition is not entirely wrong. There are legitimate reasons why
 
 If you've read the article on [when a novated lease is worth it](/start-here/is-it-worth-it/), you'll know that one's appropriateness for novated lease is highly context-dependent. For lower-income earners, several risk factors are more likely to apply:
 
-- **Saving for a house deposit** — lease payments reduce take-home pay and make it harder to accumulate a deposit, which tends to be a more immediate constraint at lower incomes
+- **Saving for a house deposit** — lease payments reduce take-home pay and make it harder to accumulate a deposit, which tends to be a more immediate constraint at lower incomes; a lease also [reduces borrowing capacity](/special-and-policy/borrowing-capacity/)
 - **Less job security** — earlier-career workers change employers more often, and [early termination of a novated lease](/risks/early-termination/) can carry significant costs
 - **Less capacity to cover the balloon payment** — the [residual value](/costs-and-savings/why-residual-values-matter/) must be settled at lease end. Without sufficient savings, you may be forced into a new lease cycle indefinitely — which becomes far less attractive as the EV FBT exemption is [wound back](/special-and-policy/ev-fbt-exemption-phase-out-budget-2026/)
 - **Greater relative sensitivity to policy changes** — as the EV FBT exemption is wound back, or if means-tested benefits are reduced, the same dollar-for-dollar change hurts relatively more on $70k than on $130k, even if the absolute figure is identical

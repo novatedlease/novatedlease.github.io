@@ -73,7 +73,7 @@ Then another spreadsheet.
 
 Then a more refined one.
 
-Many versions later, this turned into [a calculator](https://docs.google.com/spreadsheets/d/1CtpBXmuhRW3HrBjqJqnPeFhOfqCbPK-wXA17oz_1fuA/) that I shared with other finance‑minded people — first on Reddit's [r/AusFinance](https://www.reddit.com/r/AusFinance/) as [u/changyang1230](https://www.reddit.com/user/changyang1230). It was scrutinised, corrected, and virtually peer-reviewed. Along the way, I learned far more about novated leasing than I ever expected to.
+Many versions later ([the full history](/about/history/)), this turned into [a calculator](https://docs.google.com/spreadsheets/d/1CtpBXmuhRW3HrBjqJqnPeFhOfqCbPK-wXA17oz_1fuA/) that I shared with other finance‑minded people — first on Reddit's [r/AusFinance](https://www.reddit.com/r/AusFinance/) as [u/changyang1230](https://www.reddit.com/user/changyang1230). It was scrutinised, corrected, and virtually peer-reviewed. Along the way, I learned far more about novated leasing than I ever expected to.
 
 ---
 
@@ -83,7 +83,7 @@ After carefully modelling multiple scenarios, the results were counter-intuitive
 
 - When comparing **buying an EV outright with cash** versus **acquiring the same EV via an FBT‑exempt novated lease**, the novated lease option was approximately **$46,000 cheaper over five years** *for my personal circumstances*.  No, that is not a typo.
 
-- When comparing **keeping my $25k Mazda 6** versus **switching to an $81k Tesla**, the difference in my overall net worth over time was **roughly neutral over five years**.
+- When comparing **keeping my $25k Mazda 6** versus **switching to an $81k Tesla**, the difference in my overall net worth over time was **roughly neutral over five years** ([the full worked example](/costs-and-savings/ev-nl-vs-keeping-petrol-car/)).
 
 I checked the calculations repeatedly. I shared them with others who were sceptical. The conclusion held.
 

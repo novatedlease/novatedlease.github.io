@@ -47,7 +47,7 @@ This is where pricing gets interesting:
 
 > **Many novated lease providers apply a fixed dollar amount as brokerage per lease, regardless of the car's value or the duration of the lease.**
 
-That single design choice has surprisingly large consequences for the effective interest rate.
+That single design choice has surprisingly large consequences for the effective interest rate. Some quotes state it outright: one [Smartleasing quote](/costs-and-savings/real-example-smartleasing-22000-cheaper/) described its brokerage as "equivalent to $97.29 per month".
 
 :::note[Not all providers do this]
 Some providers instead apply a **percentage-based brokerage** — for example, a fixed percentage of the financed amount. In that structure, a $40k car generates proportionally less brokerage than an $80k car, and a 1-year lease generates proportionally less than a 5-year lease. The distortion described in this article would not arise, because the brokerage scales naturally with the deal size and duration.
@@ -122,7 +122,7 @@ These examples illustrate a structural issue in how many novated lease providers
 
 - **The same company** can produce wildly different effective interest rates depending on the car value and lease duration.
 - Customers comparing headline rates across providers — or even across quotes from the same provider — may be comparing fundamentally incomparable figures.
-- People who choose shorter leases (often to reduce risk or manage vehicle turnover) face **proportionally worse** brokerage-related cost.
+- People who choose shorter leases (often to [reduce risk](/risks/lease-length-and-risk/) or manage vehicle turnover) face **proportionally worse** brokerage-related cost.
 
 There is also an ethical dimension worth noting. Whether it is reasonable for a provider to seek the same dollar amount from a 1-year lease vs a 5-year lease — or from a $40k car vs an $80k car — is a question I will leave to the reader.
 

@@ -79,17 +79,19 @@ For most people, realistic alternatives include:
 
 - a competitively priced car loan (e.g. ~6%)
 - cash held in an offset account
-- buying a cheaper or used vehicle
-- keeping their existing car
+- buying a cheaper or [used vehicle](/costs-and-savings/used-ev-novated-lease/)
+- keeping their existing car ([an example](/costs-and-savings/ev-nl-vs-keeping-petrol-car/))
 
 Comparing a novated lease against a deliberately inferior alternative will almost always make it appear attractive, but that does not answer the question most people actually care about: *Am I better off compared to what I would realistically do otherwise?*
 
 ### How calculators turn weak benchmarks into big “savings”
 
+In [a review of the top 20 novated lease calculators](/start-here/calculator-comparison/), 18 showed only a tax-saved figure.
+
 Most novated lease calculators and quotes then amplify this weak baseline by:
 
 - highlighting tax savings prominently (without clarifying that this is **not** net overall saving),
-- bundling in insurances, warranties, and add-ons with **embedded commissions**,
+- bundling in insurances, warranties, and add-ons with **embedded commissions** ([a real example](/costs-and-savings/real-example-smartleasing-22000-cheaper/)),
 - downplaying **financing costs**, **early-termination risks**, and sometimes **residual payments**,
 - and **glossing over caveats** behind generic disclaimers such as *“please consult a financial adviser”*.
 

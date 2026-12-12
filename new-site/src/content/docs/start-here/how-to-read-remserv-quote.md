@@ -90,4 +90,13 @@ Not shown on the short-estimate sample: **2 drive-away**, **8 luxury vehicle adj
 - **Months deferred:** Can’t find months deferred on your RemServ quote? Choose “Not sure” (we’ll assume 2) unless told otherwise.
 <!-- provider-missing:end -->
 
+<!-- provider-related:begin -->
+## Related on this site
+
+- **Rates:** 5 of the 833 quotes in the [rate study](/costs-and-savings/novated-lease-interest-rates-reddit-quotes/#by-provider) were from RemServ, with a median effective interest rate of 12.4% (all providers: 9.7%). Check yours with the [quote lookup](/tools/quote-lookup/).
+- RemServ's online calculator is one of the [20 novated lease calculators reviewed](/start-here/calculator-comparison/).
+- [How to read a novated lease quote](/start-here/how-to-read-a-novated-lease-quote/): what each line means, for any provider.
+- [How to use the calculator](/start-here/use-nl-calculator/)
+<!-- provider-related:end -->
+
 [Open Guided mode →](/calculator/) · [All provider quote guides →](/start-here/provider-quote-guides/)

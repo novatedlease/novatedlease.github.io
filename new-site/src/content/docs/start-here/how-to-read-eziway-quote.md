@@ -63,4 +63,12 @@ These quotes also print “Estimated Brokerage” and “Estimated Interest”. 
 - **Documentation fee:** Eziway quotes don't list a documentation fee. Leave this at $0 unless yours lists one. To check: “TOTAL COST (inc GST)” minus “FBT VALUE” ÷ 11 should equal “NET AMOUNT FINANCED”. If the amount financed is higher, something else is financed with the car: ask Eziway what it is, and enter it here if it's a fee.
 <!-- provider-missing:end -->
 
+<!-- provider-related:begin -->
+## Related on this site
+
+- **Rates:** compare your quote with 833 real quotes in the [rate study](/costs-and-savings/novated-lease-interest-rates-reddit-quotes/) and the [quote lookup](/tools/quote-lookup/).
+- [How to read a novated lease quote](/start-here/how-to-read-a-novated-lease-quote/): what each line means, for any provider.
+- [How to use the calculator](/start-here/use-nl-calculator/)
+<!-- provider-related:end -->
+
 [Open Guided mode →](/calculator/) · [All provider quote guides →](/start-here/provider-quote-guides/)

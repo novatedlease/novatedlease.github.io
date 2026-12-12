@@ -54,4 +54,16 @@ This [separate November 2026 quote](https://www.reddit.com/r/NovatedLeasingAU/co
 - **Drive-away price:** Smart Leasing quotes don't show a drive-away total. Get it from your car invoice, or work it out from the residual. Use the dealer's full on-road price including GST. Do not substitute FBT base value, a GST saving or a lease payment.
 <!-- provider-missing:end -->
 
+<!-- provider-related:begin -->
+## Related on this site
+
+- **Rates:** 149 of the 833 quotes in the [rate study](/costs-and-savings/novated-lease-interest-rates-reddit-quotes/#by-provider) were from Smart Leasing, with a median effective interest rate of 9.6% (all providers: 9.7%). Check yours with the [quote lookup](/tools/quote-lookup/).
+- [Smart Leasing and MillarX: why their quoted figure needs adjusting](/special-and-policy/smart-leasing-millarx-payment-structure/)
+- [Real example: a Smartleasing lease cut by $22,000](/costs-and-savings/real-example-smartleasing-22000-cheaper/)
+- [GST not passed on: a 7.9% lease that costs you like 11% (a Smart Leasing quote)](/costs-and-savings/gst-not-passed-on-inflates-eir/)
+- Smart Leasing's online calculator is one of the [20 novated lease calculators reviewed](/start-here/calculator-comparison/).
+- [How to read a novated lease quote](/start-here/how-to-read-a-novated-lease-quote/): what each line means, for any provider.
+- [How to use the calculator](/start-here/use-nl-calculator/)
+<!-- provider-related:end -->
+
 [Open Guided mode →](/calculator/) · [All provider quote guides →](/start-here/provider-quote-guides/)

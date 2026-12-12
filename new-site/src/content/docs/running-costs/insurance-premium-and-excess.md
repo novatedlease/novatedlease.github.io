@@ -154,6 +154,12 @@ If you are financially tight or strongly risk-averse, lower excess may be justif
 
 ---
 
+## Other insurance decisions in a novated lease
+
+- **Write-off cover.** After the new-for-old period, a write-off payout may not clear what you owe on the lease. See [how bad it can get](/risks/how-bad-can-early-termination-get/#example-2-insufficiently-insured-vehicle-write-off-at-2-year-1-month) and [how to cover the gap](/risks/risk-mitigation/#ensure-accident-insurance-payout-is-adequate).
+- **First-year premium in the amount financed.** Some quotes finance the first year's premium, so you pay interest on it. See [how to read a quote](/start-here/how-to-read-a-novated-lease-quote/#financed-amount-is-it-clean).
+- **Provider-arranged vs your own policy.** In [one real example](/costs-and-savings/real-example-smartleasing-22000-cheaper/), a self-arranged policy budgeted about $2,900 less over five years than the provider's. Compare what each policy covers, not just the premium.
+
 ## Important Disclaimer
 
 **This is not financial advice.**

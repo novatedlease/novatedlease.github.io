@@ -55,4 +55,12 @@ A Positive Salary Packaging quote (some say “Powered by Positive”) has two p
 - **Documentation fee:** Can’t find a documentation or establishment fee on your Positive Salary Packaging quote? Leave this at $0 unless yours lists one.
 <!-- provider-missing:end -->
 
+<!-- provider-related:begin -->
+## Related on this site
+
+- **Rates:** 9 of the 833 quotes in the [rate study](/costs-and-savings/novated-lease-interest-rates-reddit-quotes/#by-provider) were from Positive Salary Packaging, with a median effective interest rate of 9.3% (all providers: 9.7%). Check yours with the [quote lookup](/tools/quote-lookup/).
+- [How to read a novated lease quote](/start-here/how-to-read-a-novated-lease-quote/): what each line means, for any provider.
+- [How to use the calculator](/start-here/use-nl-calculator/)
+<!-- provider-related:end -->
+
 [Open Guided mode →](/calculator/) · [All provider quote guides →](/start-here/provider-quote-guides/)

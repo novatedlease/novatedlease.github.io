@@ -57,4 +57,13 @@ Check the finance payment's GST heading and footnotes on your own quote; the bas
 
 On weekly-pay quotes, both the lease rental and running costs may be shown **per week**. Choose *Per week* for each matching question in Guided mode.
 
+<!-- provider-related:begin -->
+## Related on this site
+
+- **Rates:** 171 of the 833 quotes in the [rate study](/costs-and-savings/novated-lease-interest-rates-reddit-quotes/#by-provider) were from SG Fleet, with a median effective interest rate of 8.7% (all providers: 9.7%). Check yours with the [quote lookup](/tools/quote-lookup/).
+- SG Fleet's online calculator is one of the [20 novated lease calculators reviewed](/start-here/calculator-comparison/).
+- [How to read a novated lease quote](/start-here/how-to-read-a-novated-lease-quote/): what each line means, for any provider.
+- [How to use the calculator](/start-here/use-nl-calculator/)
+<!-- provider-related:end -->
+
 [Open Guided mode →](/calculator/) · [All provider quote guides →](/start-here/provider-quote-guides/)

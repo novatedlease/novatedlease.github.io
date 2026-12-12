@@ -27,7 +27,7 @@ The budgeted amount set aside each pay cycle to cover ongoing car costs — fuel
 ---
 
 **Division 293 tax**
-An additional 15% tax on concessional superannuation contributions for high earners (currently those with income and super contributions exceeding $250,000). Because EV novated leases increase ATI, some employees near this threshold can be pushed over it by taking an EV novated lease.
+An additional 15% tax on concessional superannuation contributions for high earners (currently those with income and super contributions exceeding $250,000). Because EV novated leases increase ATI, some employees near this threshold can be pushed over it by taking an EV novated lease. See [FBT, RFBA, and ATI explained](/costs-and-savings/fbt-rfba-ati-explained/).
 
 ---
 
@@ -62,7 +62,7 @@ The FBT year runs from **1 April to 31 March** — different from the income tax
 ---
 
 **Financed amount**
-The total amount financed under the lease — typically the car's drive-away price plus documentation fee minus GST saved. Occasionally this can be altered by bundled accessories, repair services, first year comprehensive car insurance, lease protection insurance etc. This amount determines the base from which lease repayments are calculated.
+The total amount financed under the lease — typically the car's drive-away price plus documentation fee minus GST saved. Occasionally this can be altered by bundled accessories, repair services, first year comprehensive car insurance, lease protection insurance etc. This amount determines the base from which lease repayments are calculated. See [how to check the financed amount](/start-here/how-to-read-a-novated-lease-quote/#financed-amount-is-it-clean).
 
 ---
 
@@ -77,12 +77,12 @@ A 10% broad-based tax on the supply of goods and services in Australia. Business
 ---
 
 **HECS / HELP**
-Higher Education Contribution Scheme / Higher Education Loan Program — the Commonwealth student loan scheme. Repayment amounts are assessed against ATI, not taxable income. Because EV novated leases can increase ATI, HECS/HELP repayments can increase even though take-home pay also increases.
+Higher Education Contribution Scheme / Higher Education Loan Program — the Commonwealth student loan scheme. Repayment amounts are assessed against ATI, not taxable income. Because EV novated leases can increase ATI, HECS/HELP repayments can increase even though take-home pay also increases. See [novated leases and HECS/HELP](/special-and-policy/hecs-help/).
 
 ---
 
 **ICE vehicle**
-Internal Combustion Engine vehicle — a conventional petrol or diesel car. ICE novated leases are not FBT-exempt, so they require ECM, which reduces the income-tax saving compared with EV leases. However, ICE leases have zero RFBA (after full ECM), which means they generally do not worsen means-tested subsidies or HECS/HELP repayments.
+Internal Combustion Engine vehicle — a conventional petrol or diesel car. ICE novated leases are not FBT-exempt, so they require ECM, which reduces the income-tax saving compared with EV leases. However, ICE leases have zero RFBA (after full ECM), which means they generally do not worsen means-tested subsidies or HECS/HELP repayments. See [EV vs ICE novated leases](/start-here/ev-vs-ice-compared/).
 
 ---
 
@@ -117,12 +117,12 @@ A type of charitable organisation that can provide employees with a higher FBT e
 ---
 
 **Pre-tax / post-tax**
-Money paid *before* income tax is deducted (pre-tax) is worth more than money paid after tax (post-tax). For someone in the 39% income tax bracket (including Medicare levy), $1 pre-tax is equivalent to roughly $0.61 post-tax. Novated leases derive their income tax benefit by allowing lease payments to be made from pre-tax salary.
+Money paid *before* income tax is deducted (pre-tax) is worth more than money paid after tax (post-tax). For someone in the 39% income tax bracket (including Medicare levy), $1 pre-tax is equivalent to roughly $0.61 post-tax. Novated leases derive their income tax benefit by allowing lease payments to be made from pre-tax salary. See [why spending pre-tax money is a discount](/start-here/what-is-novated-lease/#why-spending-pre-tax-money-is-functionally-a-discount).
 
 ---
 
 **Residual value (balloon payment)**
-The mandatory minimum balance that must remain at the end of a novated lease, set by the ATO as a percentage of the original vehicle cost. The employee must pay this amount at lease end — either by refinancing, extending the lease, or paying it outright. It is a real future liability and must be included in any honest cost comparison. Common ATO residual percentages: 65.63% (1 year), 56.25% (2 years), 46.88% (3 years), 37.50% (4 years), 28.13% (5 years). See [All about residual values](/costs-and-savings/why-residual-values-matter/).
+The mandatory minimum balance that must remain at the end of a novated lease, set by the ATO as a percentage of the original vehicle cost. The employee must pay this amount at lease end — either by refinancing, extending the lease, or paying it outright. It is a real future liability and must be included in any honest cost comparison. Common ATO residual percentages: 65.63% (1 year), 56.25% (2 years), 46.88% (3 years), 37.50% (4 years), 28.13% (5 years). See [All about residual values](/costs-and-savings/why-residual-values-matter/) and [you don't have to sell above the residual](/costs-and-savings/residual-values-vs-sales-price/).
 
 ---
 

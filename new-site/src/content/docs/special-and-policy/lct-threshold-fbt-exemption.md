@@ -70,7 +70,7 @@ This is the critical link: under the [*Treasury Laws Amendment (Electric Car Dis
 
 In plain terms: **if the car costs more than the LCT threshold, it is ineligible for the FBT exemption**, and much of the novated lease saving disappears (see [below](#can-i-still-fund-an-ev-above-the-lct-threshold-on-a-novated-lease)).
 
-The relevant "cost" is the car's FBT **base value** — its GST-inclusive purchase price including accessories and delivery charges, but excluding registration and stamp duty. Crucially, the eligibility condition is that **LCT has never been payable** on that car at any point in its history, not merely that its current price sits below the threshold. A used EV that attracted LCT when sold new remains permanently ineligible, even if its resale price has since fallen below the threshold.
+The relevant "cost" is the car's FBT **base value** — its GST-inclusive purchase price including accessories and delivery charges, but excluding registration and stamp duty. Crucially, the eligibility condition is that **LCT has never been payable** on that car at any point in its history, not merely that its current price sits below the threshold. A used EV that attracted LCT when sold new remains permanently ineligible, even if its resale price has since fallen below the threshold (see [used EV on a novated lease](/costs-and-savings/used-ev-novated-lease/), including the proposed change from April 2027).
 
 :::tip[Watch the delivery date]
 If a car is ordered before 1 July but delivered after, it is assessed against the **new** financial year's threshold. For cars sitting close to the threshold, delivery timing can be the difference between qualifying and not.
@@ -156,7 +156,7 @@ This represents an increase of $274 from the prior year.
 Yes — you can still novate-lease an EV priced above the LCT threshold. However:
 
 - The car will **not** qualify for the FBT exemption
-- The novated lease will be structured as a standard (FBT-applicable) novated lease
+- The novated lease will be structured as a standard (FBT-applicable) novated lease, like a petrol car ([EV vs ICE novated leases](/start-here/ev-vs-ice-compared/); [a worked FBT-applicable example](/costs-and-savings/false-saving-example/))
 - You will still receive some tax benefit (GST savings, pre-tax contributions to running costs), but the headline pre-tax salary sacrifice of the entire lease payment is significantly diminished, due to significant proportion of the lease now payable with post-tax dollars. 
 
 For most employees, a novated lease on a car above the LCT threshold offers significantly reduced — though not zero — benefit compared to a fully FBT-exempt lease.

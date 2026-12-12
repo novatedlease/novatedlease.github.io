@@ -54,7 +54,7 @@ Novated leases (particularly the FBT-exempt variety) often generate such large o
 
 An additional factor is market structure. For historical and administrative reasons, many large corporations and public-sector employers have established **effectively exclusive salary-packaging arrangements with a single provider**. Within such a quasi-monopolistic setting, there is little competitive pressure on pricing.
 
-In other words, a sole workplace novated lease provider has little incentive to compete on price when employees must choose between accepting a still-reasonably-good deal (after margin extraction) or walking away from novated leasing entirely.
+In other words, a sole workplace novated lease provider has little incentive to compete on price when employees must choose between accepting a still-reasonably-good deal (after margin extraction) or walking away from novated leasing entirely. Single-provider workplaces are not always a dead end, though: some allow [BYO finance](/tools/byo-employer-check/), and in [one real case](/costs-and-savings/real-example-smartleasing-22000-cheaper/) a competing quote moved a provider from 13.69% to 7.99%.
 
 The result is that interest rates are set not by competitive lending markets, but by how much margin can be extracted without breaking the deal’s perceived attractiveness.
 
@@ -148,7 +148,7 @@ This matters because:
 
 If insurance is bundled into the financed amount, you are now **paying interest on your insurance**, which could have been avoided. It also forms part of [early termination](/risks/how-bad-can-early-termination-get/) payout, and may increase the likelihood that "you were better off if you paid cash" in the event of early termination. 
 
-Ask explicitly whether insurance can instead be funded from the running cost allowance.
+Ask explicitly whether insurance can instead be funded from the running cost allowance ([choosing insurance](/running-costs/insurance-premium-and-excess/)).
 
 ---
 
@@ -158,22 +158,9 @@ The financed amount in a novated lease *should be*:
 
 > **Vehicle drive-away price + documentation fee − GST saving**
 
-However, there have been cases where people have posted quotes showing a financed amount **significantly higher** than this — in one case by nearly **$8,000**.
+Some quotes finance a great deal more than that. In [one documented case](/costs-and-savings/real-example-smartleasing-22000-cheaper/), a first Smartleasing quote financed about $14,800 more than the car needed: the provider's own brokerage, three insurance covers and unpriced accessories.
 
-On further investigation (and only after persistent questioning), it emerged that the novated lease provider had added their **own brokerage fee** into the financed amount without clearly disclosing it.
-
-In that particular example:
-
-- Expected financed amount:  
-  > Vehicle drive-away price + documentation fee − GST saving  
-  > = **$60,000**
-
-- Actual financed amount used:  
-  > Vehicle drive-away price + documentation fee − GST saving  
-  > + undisclosed brokerage  
-  > = **$68,000**
-
-The provider then calculated and advertised their “interest rate” based on this inflated figure, making the rate appear artificially lower than that of another provider calculating interest on the correct $60,000.
+When brokerage is folded into the financed amount like this, a rate worked out on the inflated figure looks lower than it really is, compared with a provider that charges interest on the car alone. This calculator counts that brokerage as a cost of the finance, so the rates stay comparable.
 
 ---
 

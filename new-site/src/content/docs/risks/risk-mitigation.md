@@ -73,7 +73,7 @@ Why?
 - If the lease terminates early, the remaining balance must be paid out:
     - immediately,
     - using **post‑tax dollars**,
-    - at an effective interest rate that is often 8–12%, and
+    - at an effective interest rate that is often near 10% ([what 833 real quotes charge](/costs-and-savings/novated-lease-interest-rates-reddit-quotes/)), and
     - with **GST now payable**, which was previously offset via input tax credits.
 
 At that point, what was cheap pre‑tax finance instantly turns into an expensive lump‑sum obligation.
@@ -131,7 +131,7 @@ For an additional premium (which is usually bundled into the financed amount), a
 
 Like many optional insurances bundled into novated leases, this product is marketed as a way to “protect the downside”.
 
-The protection, however, comes at a **non-trivial cost**. Premiums are often **several thousand dollars**, particularly when multiple optional insurances are accepted. When these premiums are financed as part of the lease, they also attract interest over the life of the lease. There are also limitations to lease protection, e.g. a ceiling on the payout amount.
+The protection, however, comes at a **non-trivial cost**. Premiums are often **several thousand dollars**, particularly when multiple optional insurances are accepted. In [one real quote](/costs-and-savings/real-example-smartleasing-22000-cheaper/), lease protection alone was $3,742, financed with the car. When these premiums are financed as part of the lease, they also attract interest over the life of the lease. There are also limitations to lease protection, e.g. a ceiling on the payout amount.
 
 The practical consequence is that:
 

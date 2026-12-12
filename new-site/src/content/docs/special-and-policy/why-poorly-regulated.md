@@ -84,15 +84,15 @@ Even the documents that *are* provided are:
 
 This regulatory gap allows for a level of **opacity that would not be tolerated elsewhere**, including:
 
-- inconsistent definitions of “effective interest rate”,
+- inconsistent definitions of “effective interest rate” ([why the rates can't be compared](/costs-and-savings/why-nl-interest-looks-high/#why-novated-lease-interest-rates-are-inherently-unreliable)),
 - selective inclusion or exclusion of:
     - brokerage,
     - commissions,
     - admin fees,
     - insurance premiums,
-- unclear inflation of the “financed amount”,
-- marketing that emphasises “tax saved” while failing to disclose that this is not the net saving.  
-- downplaying risks and caveats.
+- unclear inflation of the “financed amount” ([a real example](/costs-and-savings/real-example-smartleasing-22000-cheaper/)),
+- marketing that emphasises [“tax saved”](/costs-and-savings/why-tax-saved-is-wrong/) while failing to disclose that this is not the net saving.
+- downplaying risks and caveats (see [20 calculators reviewed](/start-here/calculator-comparison/)).
 
 None of this is necessarily illegal; but much of it would be **much harder to get away with** if novated leases were regulated like other consumer finance products.
 

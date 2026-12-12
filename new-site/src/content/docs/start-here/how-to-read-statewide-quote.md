@@ -47,4 +47,12 @@ Statewide Novated Leasing is on the Queensland Government novated leasing panel.
 
 **The Queensland Government summary table** (the third page) repeats the figures in a standard format. Its “Lease Payment” is with GST, and its “Total Amount Financed” subtracts the residual, so don't enter either. Queensland Government staff also pay a separate fortnightly salary packaging fee to RemServ or Smartsalary, which Statewide's figures leave out.
 
+<!-- provider-related:begin -->
+## Related on this site
+
+- **Rates:** compare your quote with 833 real quotes in the [rate study](/costs-and-savings/novated-lease-interest-rates-reddit-quotes/) and the [quote lookup](/tools/quote-lookup/).
+- [How to read a novated lease quote](/start-here/how-to-read-a-novated-lease-quote/): what each line means, for any provider.
+- [How to use the calculator](/start-here/use-nl-calculator/)
+<!-- provider-related:end -->
+
 [Open Guided mode →](/calculator/) · [All provider quote guides →](/start-here/provider-quote-guides/)

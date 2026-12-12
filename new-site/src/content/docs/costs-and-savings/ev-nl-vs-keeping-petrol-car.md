@@ -103,7 +103,7 @@ The Mazda losing $11,000 in value over five years is a real cost that's easy to 
 
 **3. Fuel has become a significant expense while electricity is cheaper and more stable**
 
-At $1.75/L, petrol already costs over $2,300/year for 15,000 km at 9 L/100 km. At $2.30/L it rises to over $3,100/year. Electricity for the Tesla costs around $371/year at a blended $0.15/kWh. In practice, my charging costs are likely lower still, given solar panels at home, free public chargers, and an off-peak tariff of $0.08/kWh when charging at midday.
+At $1.75/L, petrol already costs over $2,300/year for 15,000 km at 9 L/100 km. At $2.30/L it rises to over $3,100/year. Electricity for the Tesla costs around $371/year at a blended $0.15/kWh. In practice, my charging costs are likely lower still, given solar panels at home (the [ATO's 5.47c/km shortcut](/running-costs/ev-home-charging-shortcut/) pays the same however cheaply I charge), free public chargers, and an off-peak tariff of $0.08/kWh when charging at midday.
 
 **4. EVs have very low maintenance costs**
 
@@ -133,7 +133,7 @@ The scenario above is helped significantly by the Mazda continuing to depreciate
 
 **A longer lease may not be appropriate for your situation**
 
-For EV novated leases, a longer term generally achieves a higher saving. However, it also comes with greater exposure to risks — including [early termination risk](/risks/early-termination/) and reduced borrowing capacity for those planning to take out a property loan. (Counter-intuitively, a *longer* lease is the gentler option on [borrowing capacity](/special-and-policy/borrowing-capacity/), because servicing calculators look at the size of the repayment rather than its duration.) If your job security is uncertain, or if you plan to buy property in the near future, a shorter lease may be more appropriate, which limits the achievable benefit.
+For EV novated leases, a longer term generally achieves a higher saving ([choosing the right lease length](/risks/lease-length-and-risk/)). However, it also comes with greater exposure to risks — including [early termination risk](/risks/early-termination/) and reduced borrowing capacity for those planning to take out a property loan. (Counter-intuitively, a *longer* lease is the gentler option on [borrowing capacity](/special-and-policy/borrowing-capacity/), because servicing calculators look at the size of the repayment rather than its duration.) If your job security is uncertain, or if you plan to buy property in the near future, a shorter lease may be more appropriate, which limits the achievable benefit.
 
 **A high-interest-rate lease provider changes the equation**
 

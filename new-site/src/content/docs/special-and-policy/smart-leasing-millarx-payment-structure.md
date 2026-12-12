@@ -129,6 +129,9 @@ For a Smart Leasing quote of $600/fortnight on a 5-year lease, this is roughly 2
 ## Related reading
 
 - [Novated Lease Calculator](/calculator/)
+- [Real example: a Smartleasing lease cut by $22,000](/costs-and-savings/real-example-smartleasing-22000-cheaper/)
+- [How to read a Smart Leasing quote](/start-here/how-to-read-smartleasing-quote/) and [a MillarX quote](/start-here/how-to-read-millarx-quote/)
+- [Running cost budgets are a "piggy bank"](/running-costs/running-costs-piggy-bank/)
 - [Why effective interest rates look high](/costs-and-savings/why-nl-interest-looks-high/)
 - [Effective rates on short leases and cheaper cars](/costs-and-savings/effective-interest-rate-short-leases-cheaper-cars/)
 - [GST not passed on: a 7.9% lease that costs you like 11%](/costs-and-savings/gst-not-passed-on-inflates-eir/)

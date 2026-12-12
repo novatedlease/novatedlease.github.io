@@ -21,6 +21,10 @@ But that assumption is not universally true.
 
 When GST savings are not passed on, **most running costs (fuel, servicing, tyres and insurance) become about 10% more expensive than they need to be**, quietly eroding the benefit of the novated lease.
 
+:::note[The lease payment can be affected too]
+Some of these employers don't pass on GST on the **lease payment itself** either, which usually costs more than the GST on running costs. See [GST not passed on: a 7.9% lease that costs you like 11%](/costs-and-savings/gst-not-passed-on-inflates-eir/).
+:::
+
 ---
 
 ## Can your employer claim the GST? How GST savings normally work
@@ -168,5 +172,3 @@ If you remember nothing else:
 Do not assume this happens automatically.
 
 Check your quote. A 10% leakage on running costs can quietly undo a meaningful chunk of the benefit you thought you were getting.
-
-Some of these employers don't pass on GST on the **lease payment itself** either, which can cost more than the GST on running costs. See [GST not passed on: a 7.9% lease that costs you like 11%](/costs-and-savings/gst-not-passed-on-inflates-eir/).

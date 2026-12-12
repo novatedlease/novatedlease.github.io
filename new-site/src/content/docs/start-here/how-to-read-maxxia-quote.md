@@ -60,4 +60,13 @@ The financed payment can include fees or insurance that another provider lists s
 - **Months deferred:** Can’t find months deferred on your Maxxia quote? Choose “Not sure” (we’ll assume 2) unless told otherwise.
 <!-- provider-missing:end -->
 
+<!-- provider-related:begin -->
+## Related on this site
+
+- **Rates:** 43 of the 833 quotes in the [rate study](/costs-and-savings/novated-lease-interest-rates-reddit-quotes/#by-provider) were from Maxxia, with a median effective interest rate of 11.4% (all providers: 9.7%). Check yours with the [quote lookup](/tools/quote-lookup/).
+- Maxxia's online calculator is one of the [20 novated lease calculators reviewed](/start-here/calculator-comparison/).
+- [How to read a novated lease quote](/start-here/how-to-read-a-novated-lease-quote/): what each line means, for any provider.
+- [How to use the calculator](/start-here/use-nl-calculator/)
+<!-- provider-related:end -->
+
 [Open Guided mode →](/calculator/) · [All provider quote guides →](/start-here/provider-quote-guides/)

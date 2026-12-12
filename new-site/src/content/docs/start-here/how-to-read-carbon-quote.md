@@ -51,4 +51,12 @@ On the October quote, CarBon [explained](https://www.reddit.com/r/NovatedLeasing
 - **Documentation fee:** CarBon quotes we've seen don't list fees added to the loan. Ask CarBon for the amount financed and any establishment fee. Leave this at $0 if CarBon confirms there are none.
 <!-- provider-missing:end -->
 
+<!-- provider-related:begin -->
+## Related on this site
+
+- **Rates:** compare your quote with 833 real quotes in the [rate study](/costs-and-savings/novated-lease-interest-rates-reddit-quotes/) and the [quote lookup](/tools/quote-lookup/).
+- [How to read a novated lease quote](/start-here/how-to-read-a-novated-lease-quote/): what each line means, for any provider.
+- [How to use the calculator](/start-here/use-nl-calculator/)
+<!-- provider-related:end -->
+
 [Open Guided mode →](/calculator/) · [All provider quote guides →](/start-here/provider-quote-guides/)

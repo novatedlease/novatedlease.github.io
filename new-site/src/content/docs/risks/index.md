@@ -28,7 +28,7 @@ In these situations, the same lease that looked attractive on a fortnightly cash
 This section focuses on:
 
 - [how lease length and residuals affect risk](/risks/lease-length-and-risk/),
-- [why early termination is disproportionately expensive and some ways to mitigate it](/risks/early-termination/),
+- [why early termination is disproportionately expensive](/risks/early-termination/) and [how to mitigate it](/risks/risk-mitigation/),
 - [how bad outcomes can get with worked examples](/risks/how-bad-can-early-termination-get/), and
 - [why "positive expected value" doesn't mean everyone should take the bet](/risks/novated-lease-risk-adjusted-decision/)
 

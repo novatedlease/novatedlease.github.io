@@ -115,7 +115,7 @@ Because it flows back through payroll, it will be taxed at that point (as normal
 
 Over-budgeting just means you temporarily parked too much pre-tax money in the piggy bank.
 
-Importantly, the over-budgeted running costs **can't be used to pay down the residual value** of the car, as this has to be paid with post-tax dollars. 
+Importantly, the over-budgeted running costs **can't be used to pay down the [residual value](/costs-and-savings/why-residual-values-matter/)** of the car, as this has to be paid with post-tax dollars. 
 
 ---
 
@@ -156,7 +156,7 @@ Eventually, one of the following happens:
 
 - higher-than-expected mileage,
 - an expensive service or tyre replacement,
-- rising insurance premium etc.
+- rising insurance premium ([choosing premium vs excess](/running-costs/insurance-premium-and-excess/)) etc.
 
 At that point, the novated lease company will require the budget to be corrected via:
 

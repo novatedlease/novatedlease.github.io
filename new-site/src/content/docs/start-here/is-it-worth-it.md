@@ -45,7 +45,7 @@ It varies widely with your income, the car and what you compare it against, so t
 
 6. **Lease interest offset by other savings**  
 
-    - While the effective interest rates under the hood of a lease may be high (often 8–12% if not higher), in many cases, this is outweighed by the overall saving in other aspects.
+    - While the effective interest rates under the hood of a lease may be high ([a median of 9.7% across 833 real quotes](/costs-and-savings/novated-lease-interest-rates-reddit-quotes/), and one in five at 12% or more), in many cases, this is outweighed by the overall saving in other aspects.
 
 ---
 
@@ -71,7 +71,7 @@ For readers who prefer a high-level summary before diving deeper:
 
 | Potential Advantages | Potential Downsides |
 |----------------------|--------------------|
-| Pre-tax funding creates "discount" effect | Higher effective interest rate (often 8–12% or higher) |
+| Pre-tax funding creates "discount" effect | Higher effective interest rate ([median 9.7%](/costs-and-savings/novated-lease-interest-rates-reddit-quotes/)) |
 | GST savings on vehicle and running costs | [Significantly reduced borrowing capacity](/special-and-policy/borrowing-capacity/) |
 | FBT exemption for eligible EVs | May affect HECS, childcare subsidy, Div 293, super contribution |
 | Opportunity cost saved from not spending cash upfront | Residual (balloon) payment may surprise some |
@@ -112,10 +112,10 @@ A novated lease tends to be more favourable if you:
   a small but non-trivial number of payroll departments calculate super on *post-novated-lease salary*, which can cost you $1,000+ per year in lost employer contributions.
 
 - **have considered and mitigated the [possible risk of vehicle write-off](/risks/how-bad-can-early-termination-get/#example-2-insufficiently-insured-vehicle-write-off-at-2-year-1-month)**.  
-  if the leased car is written-off and does not have new-for-old or adequate payout to repay all remaining obligation, the default insurance payout amount may leave you significantly out of pocket.
+  if the leased car is written-off and does not have new-for-old or adequate payout to repay all remaining obligation, the default insurance payout amount may leave you significantly out of pocket. See [risk mitigation](/risks/risk-mitigation/#ensure-accident-insurance-payout-is-adequate) and [choosing insurance](/running-costs/insurance-premium-and-excess/).
 
 - **have a clear exit strategy at the end of the lease**  
-  you should be prepared (and able) to pay out the residual if you want to own the car outright at the end of the lease. 
+  you should be prepared (and able) to pay out the residual if you want to own the car outright at the end of the lease (and you [don't have to sell above the residual](/costs-and-savings/residual-values-vs-sales-price/) for the lease to have been worth it). 
   Otherwise, you risk being stuck perpetually leasing, which may no longer be attractive if FBT exemptions change. 
 
 ---
@@ -131,7 +131,7 @@ You should slow down and be more sceptical if several of the following apply:
 - you are stretching financially to afford the lease payment
 - you are thinking of buying a house in the near future which is close to [your borrowing capacity](/special-and-policy/borrowing-capacity/)
 
-In these cases, **downside risks are more likely to outweigh headline savings**.
+In these cases, **downside risks are more likely to outweigh headline savings**. [Think like a gambler](/risks/novated-lease-risk-adjusted-decision/) explains why the same lease can suit one person and not another.
 
 ---
 
@@ -187,7 +187,7 @@ Despite the potential saving under Benchmark 1, if you change the benchmark to "
 
 In the case of FBT-exempt EV novated leases, this **may or may not be true – especially if you belong to a higher tax bracket**. 
 
-In my personal circumstances, based on a few reasonable assumptions, over 5-years the net financial position for "keeping current $25k car" is roughly similar to "selling this car and getting a $81k EV via NL and paying the balloon to own outright in the end". 
+In my personal circumstances, based on a few reasonable assumptions, over 5-years the net financial position for "keeping current $25k car" is roughly similar to "selling this car and getting a $81k EV via NL and paying the balloon to own outright in the end" ([the full worked example](/costs-and-savings/ev-nl-vs-keeping-petrol-car/)). 
 
 Some people might find the even more **counterintuitive finding** that "converting to new $70k EV via NL" actually improves their 5-year net worth compared to "keeping current $40k car". 
 
@@ -218,7 +218,7 @@ Lease length therefore involves a trade-off between:
 - maximising tax-advantaged pay-down, and
 - limiting worst-case outcomes.
 
-This is explored in detail in the **[Risks & exit strategies](/risks/)** section and should not be treated as an afterthought.
+This is explored in [choosing the right lease length](/risks/lease-length-and-risk/) and the rest of the **[Risks & exit strategies](/risks/)** section and should not be treated as an afterthought.
 
 ---
 

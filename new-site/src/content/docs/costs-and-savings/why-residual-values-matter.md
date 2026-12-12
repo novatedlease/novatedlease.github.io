@@ -74,7 +74,7 @@ It does not.
 
 The residual is an **accounting construct**, not a valuation estimate or guarantee.
 
-As a result, the car’s market value and the end‑of‑lease residual value are **independent variables**. When evaluating the total financial outcome of a novated lease, both must be considered separately.
+As a result, the car’s market value and the end‑of‑lease residual value are **independent variables**. When evaluating the total financial outcome of a novated lease, both must be considered separately. And you [don't have to sell above the residual](/costs-and-savings/residual-values-vs-sales-price/) for a lease to have been worthwhile.
 
 ---
 
@@ -276,6 +276,8 @@ In other words:
 
 > **Higher savings may come with higher compliance risk.**
 
+For how this fits the wider choice of term, see [choosing the right lease length](/risks/lease-length-and-risk/).
+
 ---
 
 ## How residual values work when a lease is extended
@@ -302,7 +304,7 @@ The ATO made this explicit in TD 93/142, including worked examples (see Example 
 
 It is worth noting that **some novated lease providers and financiers still apply a “repeated 65.63%” style calculation** when leases are extended (i.e. compounding the residual on the prior residual rather than referencing the original vehicle value).
 
-This approach sits in a **legally murky and risky area**, and risks the lease no longer meeting the ATO’s definition of a genuine lease.
+This approach sits in a **legally murky and risky area**, and risks the lease no longer meeting the ATO’s definition of a genuine lease. Extensions also interact with the EV FBT wind-back: see [choosing the right lease length](/risks/lease-length-and-risk/#policy-risk-the-fbt-exemption-wind-back).
 
 ---
 

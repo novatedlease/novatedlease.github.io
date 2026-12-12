@@ -182,6 +182,8 @@ which is now lower than the $100,000 original income.
 
 The joy of Australian tax laws.
 
+Under the proposed EV FBT wind-back, a car on the 25% discount tier has a smaller but non-zero reportable amount; see [the 25% tier and your reportable fringe benefits](/special-and-policy/ev-fbt-exemption-phase-out-budget-2026/#the-25-tier-and-your-reportable-fringe-benefits).
+
 ### Taxable income vs ATI vs childcare-subsidy ATI (FBT-exempt employers)
 
 Using the same example above, we end up with **three different income figures**, each used for a **different purpose**:

@@ -87,7 +87,7 @@ Although EV novated leases are FBT-exempt, the benefit is still reported as a **
 
 - RFBA does not affect income tax
 - but it *does* affect adjusted taxable income (ATI)
-- which in turn affects HECS/HELP repayments, childcare subsidy, Division 293 tax, and other means-tested outcomes
+- which in turn affects [HECS/HELP repayments](/special-and-policy/hecs-help/), [childcare subsidy](/special-and-policy/childcare-subsidy/), Division 293 tax, and other means-tested outcomes
 
 This creates a genuine trade-off:
 

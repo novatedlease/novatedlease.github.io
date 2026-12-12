@@ -90,7 +90,7 @@ Since employers generally do not want to pay FBT, a workaround is commonly used.
 
 ATO rules allow the employer’s **FBT liability to be reduced to zero** if the employee pays **part of the lease using post-tax income**.
 
-This is commonly called the **Employee Contribution Method (ECM)**.
+This is commonly called the **Employee Contribution Method (ECM)** ([how ECM works](/costs-and-savings/fbt-rfba-ati-explained/#who-pays-fbt--and-what-is-its-relationship-with-ecm)).
 
 However, this has an important consequence:
 
@@ -120,7 +120,7 @@ This is why, for most of its history, novated leasing was **often not as good a 
 
 Everything changed when the government introduced the **FBT exemption for low-emission vehicles** in 2022.
 
-For eligible **EVs (and previously PHEVs)** below the luxury car tax threshold (FY 2026-27: $91,661):
+For eligible **EVs (and previously PHEVs)** below the [luxury car tax threshold](/special-and-policy/lct-threshold-fbt-exemption/) (FY 2026-27: $91,661):
 
 - the car benefit is **exempt from FBT**
 - there is **no need for ECM**
@@ -140,9 +140,9 @@ Without the FBT encumbrance, **the pre-tax “discount effect” is amplified**.
 
 In practical terms, this removes a cost that was previously **many thousands of dollars per year** for an equivalently priced car.
 
-Novated lease providers and financiers still take their cut via high “effective interest rates” and fees, but if you do the calculations carefully, the numbers can now work out much more in the employees' favour.
+Novated lease providers and financiers still take their cut via high “effective interest rates” ([a median of 9.7% across 833 real quotes](/costs-and-savings/novated-lease-interest-rates-reddit-quotes/)) and fees, but if you do the calculations carefully, the numbers can now work out much more in the employees' favour.
 
-In some cases, the difference can be **many tens of thousands of dollars** over the life of the car, compared to cash or a conventional loan. 
+In some cases, the difference can be **many tens of thousands of dollars** over the life of the car, compared to cash or a conventional loan ([a worked example](/costs-and-savings/ev-nl-vs-keeping-petrol-car/)). 
 
 ---
 

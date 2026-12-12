@@ -23,7 +23,7 @@ This matters because it **significantly reduces the net benefit** of salary pack
 
 At the federal level, public hospital employees are entitled to **FBT-exempt salary packaging**, most commonly:
 
-- **$9,010 per year** for living expenses  
+- **$9,010 per year** for living expenses ([don't double-count this cap](/special-and-policy/fbt-exemption-double-counting/))  
 - **$2,650 per year** for meals and entertainment  
 - Plus **FBT-exempt novated lease amounts**
 

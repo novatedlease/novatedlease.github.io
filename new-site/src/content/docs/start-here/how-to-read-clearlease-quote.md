@@ -51,4 +51,12 @@ The red ✕ marks figures to avoid: *Vehicle Finance Amount* for the drive-away 
 - **Months deferred:** Can’t find months deferred on your Clear Lease quote? Choose “Not sure” (we’ll assume 2) unless told otherwise.
 <!-- provider-missing:end -->
 
+<!-- provider-related:begin -->
+## Related on this site
+
+- **Rates:** compare your quote with 833 real quotes in the [rate study](/costs-and-savings/novated-lease-interest-rates-reddit-quotes/) and the [quote lookup](/tools/quote-lookup/).
+- [How to read a novated lease quote](/start-here/how-to-read-a-novated-lease-quote/): what each line means, for any provider.
+- [How to use the calculator](/start-here/use-nl-calculator/)
+<!-- provider-related:end -->
+
 [Open Guided mode →](/calculator/) · [All provider guides →](/start-here/provider-quote-guides/)

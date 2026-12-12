@@ -107,9 +107,9 @@ Therefore it is extremely important to **anticipate, quantify and mitigate** the
 
 These are some suggested strategies (not financial advice and not a comprehensive list)
 
-- **job security**: if redundancy risk is significant, either [split the lease to 1 + x](/risks/risk-mitigation/#why-1-4-materially-reduces-worstcase-outcomes); and/or [consider "lease protection" insurance](/risks/risk-mitigation/#lease-protection-insurance-reducing-risk-by-paying-away-savings). 
-- possibility of **relocating internationally, going sole trader** etc in the future: minimise lease duration. 
-- **insufficient insurance payout**: either consider "gap assist" type insurance, go for insurance with extended new-for-old option, or consider increasing agreed value such that it would cover the payout. 
+- **job security**: if redundancy risk is significant, either [split the lease to 1 + x](/risks/risk-mitigation/#why-14-materially-reduces-worstcase-outcomes); and/or [consider "lease protection" insurance](/risks/risk-mitigation/#lease-protection-insurance-reducing-risk-by-paying-away-savings). 
+- possibility of **relocating internationally, going sole trader** etc in the future: minimise lease duration ([choosing the right lease length](/risks/lease-length-and-risk/)). 
+- **insufficient insurance payout**: either consider "gap assist" type insurance, go for insurance with extended new-for-old option, or consider increasing agreed value such that it would cover the payout ([choosing insurance](/running-costs/insurance-premium-and-excess/)). 
 
 ---
 

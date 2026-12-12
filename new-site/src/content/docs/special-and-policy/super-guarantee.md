@@ -186,7 +186,7 @@ Before committing to a novated lease, **ask payroll explicitly**:
 
 > “Is my super guarantee calculated on my pre-novated-lease salary, or post-novated-lease salary?”
 
-If you don’t get a clear written answer, assume nothing.
+If you don’t get a clear written answer, assume nothing. If it is post-lease, Section 5 of the [calculator](/calculator/) shows what you would lose, and the [checklist](/tools/checklist/) keeps this with the other questions to ask before signing (see also [how to read a quote](/start-here/how-to-read-a-novated-lease-quote/#super-guarantee)).
 
 ---
 

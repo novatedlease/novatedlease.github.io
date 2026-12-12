@@ -57,7 +57,7 @@ It is entirely possible for a quote touting huge "savings" figure to in fact be 
 
 ### Interest rate vs "base" rate
 
-This is a poorly regulated area and one of the most common sources of confusion.
+This is a [poorly regulated area](/special-and-policy/why-poorly-regulated/) and one of the most common sources of confusion.
 
 Effective interest rates in novated leases:
 
@@ -78,7 +78,7 @@ See: [Why novated lease interest rates are inherently unreliable](/costs-and-sav
 :::warning[Do not reject or accept a quote based on interest rate alone]
 A lower interest rate can still produce a worse overall outcome. A quoted “8%” can easily translate to 11% or higher when calculated using standard amortisation methods.
 
-Company A's 8% could sometimes be more expensive than Company B's 10%. 
+Company A's 8% could sometimes be more expensive than Company B's 10%. Rates also run higher on [short leases and cheaper cars](/costs-and-savings/effective-interest-rate-short-leases-cheaper-cars/), and look lower than your real cost when [your employer doesn't pass on GST](/costs-and-savings/gst-not-passed-on-inflates-eir/). 
 :::
 
 ---
@@ -116,7 +116,7 @@ The financed amount should broadly equal:
 
 If the financed amount cannot be reconciled, the quote is incomplete and may contain undisclosed brokerage. Ask your novated lease consultant to explain their derivation of the financed figure if it does not match the above. 
 
-Many novated lease providers incorporate the first-year comprehensive insurance premium into the financed amount. Reject this if possible and insist on claiming the comprehensive insurance under "running costs". 
+Many novated lease providers incorporate the first-year comprehensive insurance premium into the financed amount. Reject this if possible and insist on claiming the comprehensive insurance under "running costs" (see [choosing insurance](/running-costs/insurance-premium-and-excess/)). 
 
 When the insurance premium is included in the financed amount, it attracts interest over time, and may also contribute to worse payout figures in the event of [early termination](/risks/early-termination/). 
 
@@ -178,7 +178,7 @@ This total is what you should compare against:
 
 Some employers calculate superannuation contributions based on **post–novated lease income** rather than your pre‑salary‑packaging salary. The specific calculation method needs to be explicitly clarified with your payroll department.
 
-If superannuation contributions are calculated on post-novated lease income, this can result in a **significant reduction in employer super contributions**, potentially amounting to many thousands of dollars over the life of the lease.
+If superannuation contributions are calculated on post-novated lease income, this can result in a **significant reduction in employer super contributions**, potentially amounting to many thousands of dollars over the life of the lease. See [super guarantee and payroll risks](/special-and-policy/super-guarantee/).
 
 While this practice is not common (about 5% of respondents in an informal poll), it represents a **non‑trivial downside risk**.
 
@@ -230,7 +230,7 @@ Before accepting a quote, ask:
 
 ## Using the calculator to validate a quote
 
-The [novated lease calculator](/calculator/) is designed to:
+The [novated lease calculator](/calculator/) ([how to use it](/start-here/use-nl-calculator/)) is designed to:
 
 - strip out running-cost noise
 - validate the effective interest rate

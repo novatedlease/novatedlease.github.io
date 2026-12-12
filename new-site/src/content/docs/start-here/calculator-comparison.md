@@ -79,45 +79,45 @@ That last point has since changed for this site. Since late October 2026, this c
 
 ## Calculator notes
 
-**1. SG Fleet** — Saving benchmarked to a hypothetical "same lease paid with post-tax money (what interest?) and no GST saving". No disclosure of interest rate. Mentions inclusion of fuel, insurance, registration, servicing and tyres but no breakdown of actual budgets. No mention of NL caveats. [📄](/assets/pdf/SG%20Fleet%20Calculator.pdf)
+**1. SG Fleet** ([quote guide](/start-here/how-to-read-sgfleet-quote/)) — Saving benchmarked to a hypothetical "same lease paid with post-tax money (what interest?) and no GST saving". No disclosure of interest rate. Mentions inclusion of fuel, insurance, registration, servicing and tyres but no breakdown of actual budgets. No mention of NL caveats. [📄](/assets/pdf/SG%20Fleet%20Calculator.pdf)
 
-**2. Toyota Fleet Management** — Best affiliated calculator in the market. Benchmarks against loan or cash while considering opportunity cost (return assumed to be term deposit rate). Generated savings figure is in the same ballpark as this site. Some caveats mentioned e.g. RFBA, though the rest is summarised with "seek independent advice". [📄](/assets/pdf/Toyota%20Fleet%20Calculator.pdf)
+**2. Toyota Fleet Management** ([quote guide](/start-here/how-to-read-toyotafleet-quote/)) — Best affiliated calculator in the market. Benchmarks against loan or cash while considering opportunity cost (return assumed to be term deposit rate). Generated savings figure is in the same ballpark as this site. Some caveats mentioned e.g. RFBA, though the rest is summarised with "seek independent advice". [📄](/assets/pdf/Toyota%20Fleet%20Calculator.pdf)
 
-**3. FleetPartners** — Detail unverifiable as the page leads to "our team will be in touch". Appears to be benchmarked to tax savings according to FAQ. [📄](/assets/pdf/FleetPartners%20Calculator.pdf)
+**3. FleetPartners** ([quote guide](/start-here/how-to-read-fleetpartners-quote/)) — Detail unverifiable as the page leads to "our team will be in touch". Appears to be benchmarked to tax savings according to FAQ. [📄](/assets/pdf/FleetPartners%20Calculator.pdf)
 
-**4. Remserv** — Saving benchmarked to a hypothetical "same lease paid with post-tax money (what interest?)". Unclear if GST is exempted in this benchmark. No disclosure of interest rate. Some caveats mentioned e.g. RFBA, HECS/HELP. [📄](/assets/pdf/Remserv%20Calculator.pdf)
+**4. Remserv** ([quote guide](/start-here/how-to-read-remserv-quote/)) — Saving benchmarked to a hypothetical "same lease paid with post-tax money (what interest?)". Unclear if GST is exempted in this benchmark. No disclosure of interest rate. Some caveats mentioned e.g. RFBA, HECS/HELP. [📄](/assets/pdf/Remserv%20Calculator.pdf)
 
-**5. Easi Fleet** — Extremely simple output: only "Annual Savings", "Fortnightly Cost / running cost / cost of car". No methodology or assumptions disclosed. Back-engineering suggests same benchmark as most affiliated calculators. Zero mention of caveats. [📄](/assets/pdf/Easi%20Calculator.pdf)
+**5. Easi Fleet** ([quote guide](/start-here/how-to-read-easi-quote/)) — Extremely simple output: only "Annual Savings", "Fortnightly Cost / running cost / cost of car". No methodology or assumptions disclosed. Back-engineering suggests same benchmark as most affiliated calculators. Zero mention of caveats. [📄](/assets/pdf/Easi%20Calculator.pdf)
 
-**6. Novated Lease Australia** — Output shows $X weekly and "estimated savings" = sum of GST savings and income tax reduction. Saving benchmarked to hypothetical "same lease paid post-tax and no GST saving". Some elaboration on assumptions. Zero mention of caveats e.g. RFBA impact. [📄](/assets/pdf/NLA%20Calculator.pdf)
+**6. Novated Lease Australia** ([quote guide](/start-here/how-to-read-nla-quote/)) — Output shows $X weekly and "estimated savings" = sum of GST savings and income tax reduction. Saving benchmarked to hypothetical "same lease paid post-tax and no GST saving". Some elaboration on assumptions. Zero mention of caveats e.g. RFBA impact. [📄](/assets/pdf/NLA%20Calculator.pdf)
 
-**7. Smart** — Saving benchmarked to "same lease paid post-tax and no GST saving" (described in fine print), but headline "you save $X" is falsely labelled "compared to buying a car with cash or loan" — directly contradicting the numerical derivation shown below. One of few affiliated sites showing residual value. Some caveats mentioned. [📄](/assets/pdf/Smart%20Calculator.pdf)
+**7. Smart** ([quote guide](/start-here/how-to-read-smartleasing-quote/)) — Saving benchmarked to "same lease paid post-tax and no GST saving" (described in fine print), but headline "you save $X" is falsely labelled "compared to buying a car with cash or loan" — directly contradicting the numerical derivation shown below. One of few affiliated sites showing residual value. Some caveats mentioned. [📄](/assets/pdf/Smart%20Calculator.pdf)
 
-**8. Autopia** — Same structure as Smart: benchmark described correctly in fine print, but headline "you save $X" is falsely labelled "compared to buying a car with cash or loan". One of few affiliated sites showing residual value. Some caveats mentioned. [📄](/assets/pdf/Autopia%20Calculator.pdf)
+**8. Autopia** ([quote guide](/start-here/how-to-read-autopia-quote/)) — Same structure as Smart: benchmark described correctly in fine print, but headline "you save $X" is falsely labelled "compared to buying a car with cash or loan". One of few affiliated sites showing residual value. Some caveats mentioned. [📄](/assets/pdf/Autopia%20Calculator.pdf)
 
-**9. Custom Fleet** — Saving benchmarked to "same lease paid post-tax and no GST saving". The "initial GST saving" and "fleet discount" are double-counted in the final savings figure. Currently no EV calculation. No mention of caveats. [📄](/assets/pdf/Custom%20Fleet%20Calculator.pdf)
+**9. Custom Fleet** ([quote guide](/start-here/how-to-read-customfleet-quote/)) — Saving benchmarked to "same lease paid post-tax and no GST saving". The "initial GST saving" and "fleet discount" are double-counted in the final savings figure. Currently no EV calculation. No mention of caveats. [📄](/assets/pdf/Custom%20Fleet%20Calculator.pdf)
 
 **10. Summit Fleet** — Saving benchmarked to "same lease paid post-tax and no GST saving". No disclosure of interest rate. No mention of assumptions or caveats. [📄](/assets/pdf/Summit%20Fleet%20Calculator.pdf)
 
 **11. AANT** — Requires email and phone number before any result is displayed. Extremely simple output with zero explanation of derivations. Claims "savings comparison" is "compared to a car loan", yet a later paragraph with a similar figure claims it is a tax saving — contradictory framing. [📄](/assets/pdf/AANT%20Calculator.pdf)
 
-**12. Driva** — Requires email and phone number before any result is displayed. Claims saving "compared to cash" but methodology is unclear; the footnote suggests that it is still based on income tax and GST savings (but include interest and lease costs). Derived savings figure is lower than other sites so it is possible that they have already accounted for these costs. Residual shown as percentage rather than true value. No mention of caveats e.g. RFBA. [📄](/assets/pdf/Driva%20Calculator.pdf)
+**12. Driva** ([quote guide](/start-here/how-to-read-driva-quote/)) — Requires email and phone number before any result is displayed. Claims saving "compared to cash" but methodology is unclear; the footnote suggests that it is still based on income tax and GST savings (but include interest and lease costs). Derived savings figure is lower than other sites so it is possible that they have already accounted for these costs. Residual shown as percentage rather than true value. No mention of caveats e.g. RFBA. [📄](/assets/pdf/Driva%20Calculator.pdf)
 
-**13. Oly** — Saving benchmarked to "same lease paid post-tax (what interest?)". Unclear if GST is exempted in this benchmark. No disclosure of interest rate. Some caveats mentioned e.g. RFBA, HECS/HELP. [📄](/assets/pdf/Oly%20Calculator.pdf)
+**13. Oly** ([quote guide](/start-here/how-to-read-oly-quote/)) — Saving benchmarked to "same lease paid post-tax (what interest?)". Unclear if GST is exempted in this benchmark. No disclosure of interest rate. Some caveats mentioned e.g. RFBA, HECS/HELP. [📄](/assets/pdf/Oly%20Calculator.pdf)
 
-**14. ORIX Australia** — Saving benchmarked to "same lease paid post-tax and no GST saving". No disclosure of interest rate. No mention of NL caveats. [📄](/assets/pdf/Orix%20Calculator.pdf)
+**14. ORIX Australia** ([quote guide](/start-here/how-to-read-orix-quote/)) — Saving benchmarked to "same lease paid post-tax and no GST saving". No disclosure of interest rate. No mention of NL caveats. [📄](/assets/pdf/Orix%20Calculator.pdf)
 
-**15. Flare HR** — Requires email and phone number before any result is displayed. Saving benchmarked to "same lease paid post-tax and no GST saving". No disclosure of interest rate. No mention of NL caveats. [📄](/assets/pdf/Flare%20Calculator.pdf)
+**15. Flare HR** ([quote guide](/start-here/how-to-read-flare-quote/)) — Requires email and phone number before any result is displayed. Saving benchmarked to "same lease paid post-tax and no GST saving". No disclosure of interest rate. No mention of NL caveats. [📄](/assets/pdf/Flare%20Calculator.pdf)
 
-**16. Salary Packaging Australia** — Calculator page is a funnel to collect email and phone for a fleet consultant call. After email provision, output only shows estimated fortnightly cost plus GST and tax savings figures. [📄](/assets/pdf/SPA%20Calculator.pdf)
+**16. Salary Packaging Australia** ([quote guide](/start-here/how-to-read-spa-quote/)) — Calculator page is a funnel to collect email and phone for a fleet consultant call. After email provision, output only shows estimated fortnightly cost plus GST and tax savings figures. [📄](/assets/pdf/SPA%20Calculator.pdf)
 
-**17. Alliance Leasing** — Outputs "annual savings" with no definition of savings, methodology, or assumptions disclosed. Back-derivation confirms same benchmark as most affiliated calculators. [📄](/assets/pdf/Alliance%20Leasing%20Calculator.pdf)
+**17. Alliance Leasing** ([quote guide](/start-here/how-to-read-alliance-quote/)) — Outputs "annual savings" with no definition of savings, methodology, or assumptions disclosed. Back-derivation confirms same benchmark as most affiliated calculators. [📄](/assets/pdf/Alliance%20Leasing%20Calculator.pdf)
 
-**18. Maxxia** — Saving benchmarked to "same lease paid post-tax (what interest?)". Unclear if GST is exempted. No disclosure of interest rate. Some caveats mentioned e.g. RFBA, HECS/HELP. [📄](/assets/pdf/Maxxia%20Calculator.pdf)
+**18. Maxxia** ([quote guide](/start-here/how-to-read-maxxia-quote/)) — Saving benchmarked to "same lease paid post-tax (what interest?)". Unclear if GST is exempted. No disclosure of interest rate. Some caveats mentioned e.g. RFBA, HECS/HELP. [📄](/assets/pdf/Maxxia%20Calculator.pdf)
 
 **19. StreetFleet** — Calculator page is a funnel to collect email and phone for a fleet consultant call. Zero calculation output shared otherwise. [📄](/assets/pdf/Street%20Fleet%20Calculator.pdf)
 
-**20. Leaselab** — Headline remains "tax savings", but an expandable section shows comparison to car loan / cash. Methodology unclear; from example calculation appears to be cashflow difference without opportunity cost. Some assumptions described; very few caveats. [📄](/assets/pdf/Leaselab%20Calculator.pdf)
+**20. Leaselab** ([quote guide](/start-here/how-to-read-leaselab-quote/)) — Headline remains "tax savings", but an expandable section shows comparison to car loan / cash. Methodology unclear; from example calculation appears to be cashflow difference without opportunity cost. Some assumptions described; very few caveats. [📄](/assets/pdf/Leaselab%20Calculator.pdf)
 
 **★ [Novatedlease.guide](/calculator/) (this site)** — The calculator this comparison was built around. Independent and unaffiliated. Benchmarks against cash purchase, car loan, and keeping the current car. Shows a net saving with itemised GST, income tax, and running cost components. Includes salary packaging administration fees and residual value in the cost calculation. Full methodology and assumptions disclosed. Detailed caveats throughout (RFBA, HECS/HELP impact, residual risk, early termination, etc.). No account or contact details required.
 
