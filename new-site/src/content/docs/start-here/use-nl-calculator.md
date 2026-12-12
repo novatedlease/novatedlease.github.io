@@ -15,13 +15,17 @@ It is a fully web-based, interactive calculator. Results update automatically as
 
 The calculator opens in **Guided mode** by default. It walks you through one screen at a time, showing an example quote so you can see where each figure lives, and warning you when a number looks off (for example a monthly payment typed under "per fortnight", or a residual value that includes GST).
 
-If you don't have a quote yet, answer **"No, I'm just exploring"** at the start. You're then asked just a handful of questions: vehicle type, approximate drive‑away price, lease term, annual kilometres, your taxable income and where your cash would otherwise sit (for an electric car, also whether the lease would start before or after 1 April 2027, when the EV FBT phase-out begins). The calculator fills in the rest (running costs, lease rate, residual value, and more) using reasonable market assumptions. Every one of these assumptions is listed transparently under **"Assumptions we made for you,"** each with a note explaining how it was derived, so nothing is hidden. The estimate assumes your employer calculates super on your pre-lease salary (the most common case), so your super isn't reduced; entering a quote lets you change that. On the results page, **"Try different numbers"** lets you drag the drive‑away price, kilometres, income, lease term and assumed interest rate and watch the result change.
+**No quote yet?** Answer **"No, I'm just exploring"** at the start. You're asked a handful of questions: vehicle type, approximate drive‑away price, lease term, annual kilometres, your taxable income and where your cash would otherwise sit (for an electric car, also whether the lease starts before or after 1 April 2027, when the EV FBT phase-out begins).
+
+- The calculator fills in the rest (running costs, lease rate, residual value and more) and lists every assumption under **"Assumptions we made for you,"** with a note on how each was derived.
+- It assumes your employer pays super on your pre-lease salary, the most common case; entering a quote lets you change that.
+- On the results page, **"Try different numbers"** lets you drag the price, kilometres, income, lease term and interest rate and watch the result change.
 
 If you have a real quote, Guided mode asks for it screen by screen and checks each figure as you go. The results screen lets you prepare an editable plain-text summary for a forum post, copy a share link, or save the result. Your answers stay on your device so you can come back later.
 
 For every input on one page, plus the deeper analysis (effective interest rate, take‑home pay impact, super guarantee effects, worst‑case early‑termination scenarios), open **Advanced mode**: use **"See full details in Advanced mode"** under any result, **"Open full workings in Advanced mode"** at the bottom of the results screen, or the **Guided | Advanced** toggle at the top of the calculator. Your Guided answers are copied across, so you can refine or override any assumption with your own figures. It's a one-way copy: changes you make in Advanced mode don't flow back to Guided mode, and the calculator asks before replacing figures you've changed there. Share links and saved quotes open in Advanced mode. The steps below describe Advanced mode's full set of inputs.
 
-First time here? Click **"✨ New here? Take the quick tour"** for a short guided walkthrough of both modes. You can dismiss it permanently once you're comfortable with the calculator — it stays reachable afterwards from a link in the footer.
+First time here? **"✨ New here? Take the quick tour"** walks you through both modes; once dismissed, it stays reachable from the footer.
 
 ---
 

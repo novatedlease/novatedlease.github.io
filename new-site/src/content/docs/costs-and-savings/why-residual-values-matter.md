@@ -176,61 +176,30 @@ Although the published table uses whole years, it is derived from a **linear equ
 
 ### What "cost" does the percentage actually apply to?
 
-The ATO's residual percentages (28.13% for a 5‑year lease, and so on) are unambiguous. What is **less** clear — and where providers genuinely differ in practice — is what dollar figure that percentage is applied to. Most of the ATO's own documentation (IT 28, TD 93/142) refers only to the car's "cost," without elaborating on what is truly incorporated in the cost.
+The ATO's percentages (28.13% for a 5‑year lease, and so on) are unambiguous. What is **less** clear is the dollar figure they apply to: IT 28 and TD 93/142 only say the car's "cost". Two methods are in use:
 
-In practice, there are two methodologies in use:
+- **Method A** (almost every financier except CBA): drive‑away cost − GST saved (capped at $6,353 this financial year)
+- **Method B** (CBA): pre‑on‑road price − GST saved
 
-**Method A** (the more common approach — used by almost every financier except CBA):
-
-> Cost base = drive‑away cost − GST saved (capped at $6,353 this financial year)
-
-**Method B** (used by CBA specifically):
-
-> Cost base = pre‑on‑road price of the vehicle − GST saved (capped at $6,353 this financial year)
-
-Note that the documentation fee is **not** part of the residual cost base under either method — it's only added into the separately‑calculated financed amount used for interest purposes. The real difference between the two methods is narrower than it first appears: Method A starts from the **drive‑away cost** (which includes on‑road costs — stamp duty, registration, CTP), while Method B starts from the **pre‑on‑road price**, excluding those on‑road costs from the base entirely.
-
-Method B will always produce a **lower dollar residual** than Method A for the same vehicle, by the amount of on‑road costs excluded from the base.
-
-This calculator defaults to Method A — the residual field is automatically pre‑filled using this formula — but you can override it with any figure you like, including a Method B figure if your quote is CBA‑financed.
+The documentation fee is in neither. The only difference is on-road costs (stamp duty, registration, CTP): Method A includes them, Method B leaves them out, so Method B always gives a **lower dollar residual** for the same car. This calculator pre-fills Method A; override it with a Method B figure if your quote is CBA-financed.
 
 :::note[The residual you pay includes GST]
-Both methods give the residual **ex GST**. The amount you actually pay at the end of the lease has **10% GST added**, and most quotes show both figures.
-
-For example, take a $65,000 drive-away price that includes about $4,800 of stamp duty and registration, so the GST saved is about $5,470. Under Method A:
+Both methods give the residual **ex GST**; you pay it with **10% GST added**, and most quotes show both. For a $65,000 drive-away price including about $4,800 of stamp duty and registration, the GST saved is about $5,470. Under Method A:
 
 - cost base: $65,000 − $5,470 = $59,530
 - residual ex GST: $59,530 × 28.13% = $16,745
 - **residual payable, inc GST: $16,745 × 1.1 = $18,420**
 
-A common shortcut is to apply the percentage straight to the drive-away price: $65,000 × 28.13% = $18,285. It lands close to the GST-inclusive figure, but slightly low, because it treats the whole drive-away price as if it carried GST, when stamp duty and registration carry none. It is fine as a rough check, not as the method.
+The common shortcut, $65,000 × 28.13% = $18,285, lands close but slightly low, because stamp duty and registration carry no GST. Fine as a rough check, not as the method.
 :::
 
-The ATO is not particularly clear on which is "correct" — the guidance simply isn't specific enough to settle it either way.
+The ATO's guidance doesn't settle which method is "correct". The closest it comes is the "Patrick" example in [Car leasing and FBT](https://www.ato.gov.au/businesses-and-organisations/hiring-and-paying-your-workers/fringe-benefits-tax/types-of-fringe-benefits/fbt-on-cars-other-vehicles-parking-and-tolls/cars-and-fbt/car-leasing-and-fbt), where the residual is 46.88% of the $40,000 car price and the $1,600 of on-road costs is left out, which leans towards Method B. It isn't a perfect match, though: Patrick pays those on-road costs himself, so they are never financed.
 
-There is one ATO example that arguably leans toward Method B: the "Patrick" example in the ATO's [Car leasing and FBT](https://www.ato.gov.au/businesses-and-organisations/hiring-and-paying-your-workers/fringe-benefits-tax/types-of-fringe-benefits/fbt-on-cars-other-vehicles-parking-and-tolls/cars-and-fbt/car-leasing-and-fbt) guidance:
-
-> Patrick's employer plans to provide him with a new car for private use, to the value of $40,000, under a novated lease. Patrick chooses a car with a purchase price of $41,600, which includes $1,600 in on-road costs (registration, stamp duty, and dealer delivery fee). Patrick pays the car dealer $1,600 of his own money to cover the on-road costs...
->
-> ...residual value is calculated as 46.88% of $40,000 = $18,752... For the purpose of calculating the taxable value of the car fringe benefit, the base value of the car is $40,000.
-
-Here, the $40,000 residual base excludes the $1,600 of on-road costs entirely — consistent with Method B's "strip out everything except the core vehicle price" approach.
-
-:::note[This isn't a perfect match]
-There is a slight discrepancy: in the Patrick example, Patrick pays the $1,600 on-road cost himself, directly to the dealer — it never forms part of the financed amount at all. That's a different scenario to a typical novated lease, where on-road costs and the GST saving both flow through the financed amount together. So while this is the closest thing to explicit ATO support for Method B, it isn't a precise match for how CBA (or any financier) actually applies the formula in a standard novated lease.
-:::
-
-**Why this matters to you:** the residual value is one of the inputs used to back out the [effective interest rate](/costs-and-savings/why-nl-interest-looks-high/) from a lease's monthly payments. Once two financiers are using different residual values for the same percentage, their quoted "effective interest rates" are no longer directly comparable — a 9% rate calculated against a Method A residual is not the same economic deal as a 9% rate calculated against a Method B residual.
-
-In practice, this means you shouldn't try to compare a CBA‑financed quote against a quote using a different financier purely on effective interest rate. Instead, compare the **full out‑of‑pocket impact** of both — the monthly finance repayments *and* the final residual payment, added together over the life of the lease — rather than relying on the EIR figure alone to judge which deal is better.
+**Why this matters to you:** the residual is one of the inputs used to back out the [effective interest rate](/costs-and-savings/why-nl-interest-looks-high/). A 9% rate against a Method A residual is not the same deal as 9% against a Method B residual, so don't compare a CBA-financed quote with another financier's on rate alone. Compare the total out of pocket: the finance repayments plus the final residual.
 
 ### The friction this causes with BYO finance
 
-This mismatch can also cause a practical problem if you're arranging a [BYO / self‑managed novated lease](/tools/byo-employer-check/) and your chosen financier is CBA. Some novated lease providers will refuse to accept a CBA‑derived Method B residual, citing it as **"too low" and non‑compliant**.
-
-Strictly speaking, that objection isn't well‑founded on its own: Method B still applies the exact same ATO‑mandated percentage as Method A — it's simply applying that percentage to a smaller cost base (pre‑on‑road price rather than drive‑away cost). A lower dollar residual calculated this way isn't automatically below the ATO's minimum; it's a different — and arguably, per the Patrick example above, at least as defensible — interpretation of what "cost" means.
-
-In practice, though, this is exactly the kind of grey area a risk‑averse novated lease provider would rather avoid. If you run into this pushback, it's worth understanding that it may reflect the provider's own internal compliance comfort rather than a clear ATO ruling against Method B.
+If you arrange a [BYO / self‑managed novated lease](/tools/byo-employer-check/) with CBA, some novated lease providers reject the Method B residual as **"too low" and non‑compliant**. That objection isn't well-founded on its own: Method B applies the same ATO percentage to a smaller cost base, and the Patrick example arguably supports it. But it is the kind of grey area a risk‑averse provider avoids, so the pushback may reflect their compliance comfort rather than a clear ATO ruling.
 
 ---
 

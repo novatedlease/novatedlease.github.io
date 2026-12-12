@@ -66,7 +66,7 @@ Our [study of real quotes posted online](/costs-and-savings/novated-lease-intere
 **Scenario:** $40k car vs $80k car, both on a 5-year lease, hypothetical 8% base rate, with the provider seeking $5,000 brokerage from each deal.
 
 :::info[Try it yourself]
-You can use the [novated lease calculator](/calculator/) to simulate these scenarios. Enter the respective car prices and adjust the interest rate to observe the effect on lease payments.
+You can simulate both examples in the [novated lease calculator](/calculator/): change the car price or the lease duration and adjust the interest rate to see the effect on lease payments.
 :::
 
 At 8% base rate:
@@ -90,10 +90,6 @@ To recover $5,000 brokerage across 130 fortnights (5 years), the provider adds *
 ## Example 2 — Shorter vs longer lease
 
 **Scenario:** $40k car on a 1-year vs 5-year lease, same hypothetical 8% base rate[^4], with the provider seeking $5,000 brokerage from each deal.
-
-:::info[Try it yourself]
-You can use the [novated lease calculator](/calculator/) to simulate these scenarios. Adjust the lease duration and interest rate to observe the effect on lease payments.
-:::
 
 At 8% base rate:
 

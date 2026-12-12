@@ -11,10 +11,6 @@ description: "The introduced Tax Reform No. 4 Bill proposes a phased EV FBT wind
 The [Treasury Laws Amendment (Tax Reform No. 4) Bill 2026](https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=r7566) was introduced on 27 October. :billstatus ([ATO legislation status](https://www.ato.gov.au/about-ato/new-legislation/in-detail/businesses/electric-car-discount-more-sustainable-fbt-treatment-of-electric-cars)). The proposed rules below could change before passage. The calculator models the bill as introduced, rather than the law that applies today.
 :::
 
-:::note[What changed since Treasury's September draft?]
-The [September exposure draft](https://consult.treasury.gov.au/c2026-800622) was a consultation document. The introduced bill retains the $75,000 cutoff, the April 2027 and April 2029 dates, and the default last-commitment grandfathering rules. It also adds two time-limited powers for the Minister to preserve earlier treatment in further circumstances, an extra reportable-benefits provision, and explicit day-count wording for the post-2029 reduction. No additional circumstance is protected merely because the bill would allow an instrument: the Minister would have to make one.
-:::
-
 On 4 May 2026, the federal treasurer [announced](https://www.abc.net.au/news/2026-05-04/electric-vehicle-tax-discount-to-be-wound-back/106639618) the partial wind-back of the Fringe Benefits Tax (FBT) exemption for electric vehicles. The bill proposes three stages, with treatment depending on **the date of the binding commitment** and **the value of the vehicle**.
 
 Under the bill's default rules, qualifying existing commitments generally retain their earlier treatment until that commitment ends. A later ministerial instrument could extend protection in specified circumstances; none is assumed here.
@@ -130,18 +126,7 @@ As discussed in [What is a novated lease](/start-here/what-is-novated-lease/), F
 
 ### How ECM works in practice
 
-Under a **fully FBT-exempt** novated lease, the entire fortnightly or monthly lease payment is funded from **pre-tax income**. The effective discount you receive is for any spending in this structure therefore equal to your marginal tax rate plus the 2% Medicare levy — i.e. 47% for top-bracket earners, 39% for the next bracket, and so on.
-
-Under a lease with **full FBT**, the ECM rule requires that **20% of the car's pre-on-road purchase price** be converted from pre-tax to **post-tax payment** each year. This substantially reduces the proportion of the lease that can be funded pre-tax — and therefore materially reduces the tax benefit.
-
-**Example:** For a car with an FBT base value of $75,500:
-
-- Under the FBT-exempt structure, let's say $19,000 per year is paid pre-tax for a 5-year lease (which was my actual figure).
-- If this becomes a full-FBT structure, approximately $15,100 per year must instead be paid **post-tax**, with only around $4,000 remaining as a pre-tax deduction.[^4]
-
-The consequence is a dramatically lower saving, because much less of the lease payment is sheltered from income tax.
-
-[^4]: Within a full-FBT structure, there is an additional component where GST on the post-tax contribution must also be paid — though this GST component itself is funded pre-tax. This detail is explained in the second half of this article.
+Under a **fully FBT-exempt** lease, the whole lease payment comes from **pre-tax income**, at a discount equal to your marginal tax rate plus the 2% Medicare levy. Under **full FBT**, ECM moves **20% of the car's pre-on-road price** each year from pre-tax to **post-tax** payment, which sharply reduces the tax benefit. [What is a novated lease](/start-here/what-is-novated-lease/#the-workaround-paying-part-of-the-lease-post-tax-ecm) shows this with a $75,500 car; the mechanics are in [FBT, RFBA and ATI explained](/costs-and-savings/fbt-rfba-ati-explained/#who-pays-fbt--and-what-is-its-relationship-with-ecm). The sections below put a dollar figure on it, including the GST on the post-tax contribution.
 
 ---
 
@@ -253,3 +238,5 @@ For **people planning a lease from April 2029 onward**, the bill would remove th
 ---
 
 *Published 4 May 2026 from the treasurer's announcement. Updated 17 November 2026 for [Schedule 5 of the introduced bill](https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=r7566), compared with [Treasury's September exposure draft](https://consult.treasury.gov.au/c2026-800622). Parliamentary status and instruments should be rechecked before relying on this proposal.*
+
+*Changes since Treasury's [September exposure draft](https://consult.treasury.gov.au/c2026-800622):* the introduced bill retains the $75,000 cutoff, the April 2027 and April 2029 dates, and the default last-commitment grandfathering rules. It also adds two time-limited powers for the Minister to preserve earlier treatment in further circumstances, an extra reportable-benefits provision, and explicit day-count wording for the post-2029 reduction. No additional circumstance is protected merely because the bill would allow an instrument: the Minister would have to make one.

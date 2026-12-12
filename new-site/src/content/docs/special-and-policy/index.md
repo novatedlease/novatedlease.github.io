@@ -78,28 +78,3 @@ The section concludes with a broader observation on the novated leasing industry
 
 - **[Why novated leasing is poorly regulated](/special-and-policy/why-poorly-regulated/)**  
   Novated leases sit in a regulatory grey zone — neither a financial product nor a regulated credit product. This explains why disclosure is inconsistent, comparisons are opaque, and practices that would be unacceptable elsewhere persist here.
-
----
-
-## Why this section matters
-
-Many people evaluate novated leases purely on:
-
-- fortnightly take-home pay, or
-- headline “tax saved”.
-
-That approach works **only** if none of the above special cases apply.
-
-If *any* of the following are true for you:
-
-- you work for a hospital, NFP, or public-sector employer,
-- you work for NSW Health and are affected by employer share policy,
-- you are planning to buy a property during the lease term,
-- you receive childcare subsidy or other family assistance,
-- you have HELP debt or are near Division 293 thresholds,
-- your employer uses a less common (but still legal) method of calculating super contributions,
-- or you are relying on FBT-exemption remaining in place,
-
-then these “special cases” are **important for your consideration**.
-
-This section is therefore best read **before** committing to a lease, not after discovering the consequences.

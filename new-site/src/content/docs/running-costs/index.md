@@ -18,16 +18,16 @@ Managed poorly — or with an employer who doesn't pass on all the entitlements 
 ## What this section covers
 
 - **[Running cost budgets are a "piggy bank"](/running-costs/running-costs-piggy-bank/)**
-  Running costs are not a fee charged to you — they are pre-tax money set aside in a separate account, claimed back as you spend. This article explains the mechanics, what happens if you over- or under-budget, and why getting the budget right matters.
+  Running costs are not a fee charged to you — they are pre-tax money set aside in a separate account, claimed back as you spend.
 
 - **[The ATO 5.47c/km EV charging shortcut — how it actually works](/running-costs/ev-home-charging-shortcut/)**
-  EV owners can claim 5.47c/km for home charging costs without keeping electricity records. This article explains the three permitted methods, how the shortcut works in the context of a novated lease, and the counter-intuitive finding that you can make extra money by claiming this — even if your charging is free.
+  EV owners can claim 5.47c/km for home charging costs without keeping electricity records.
 
 - **[Failure to pass on GST savings — an overlooked cost in some novated leases](/running-costs/failure-to-pass-gst-saving/)**
-  When running costs are paid through a novated lease, the employer can claim the GST back as an input tax credit and pass the saving on to you. Not all employers do this — effectively making most running costs 10% more expensive than they should be. This article explains how to tell whether your employer passes on the saving.
+  Some employers keep the GST credit on running costs instead of passing it on; how to tell from your quote.
 
 - **[Insurance premium vs excess in a novated lease](/running-costs/insurance-premium-and-excess/)**
-  Insurance is typically included in the running cost budget and paid pre-tax, which changes the premium vs excess trade-off analysis. This article explains the mechanics and how the pre-tax discount affects the decision between a lower premium and a lower excess.
+  Both premium and excess are paid pre-tax, which changes the trade-off.
 
 - **[GST not passed on: a 7.9% lease that costs you like 11%](/costs-and-savings/gst-not-passed-on-inflates-eir/)**
-  The finance-side companion to the GST article above: when your employer keeps the GST credit on the lease payment too, you pay as much as someone on a much dearer lease.
+  The finance-side companion: when the GST credit on the lease payment is kept too.

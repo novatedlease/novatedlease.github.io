@@ -63,7 +63,7 @@ Their profit comes from a **separate service fee** of, say, $500 — charged for
 1. **Find a dealer willing to act as middleman**, and agree the fee in writing. Some novated lease providers can point you to one. Reputable used-car dealers are often happy to do this for a flat fee — it is pure margin for some routine paperwork.
 2. **Agree who wears the fee** (buyer or seller) as part of the price negotiation.
 3. **Make sure a proper tax invoice is issued** by the dealer to the financier — that is what the financier needs to claim the credit.
-4. **Make sure the dealer keeps the [Division 66](https://www.legislation.gov.au/C2004A00446/latest/text) records** of the purchase from the private seller (name, address, date, description, price). Without these, the credit is not claimable.
+4. **Make sure the dealer keeps the Division 66 records** of the purchase from the private seller (name, address, date, description, price). Without these, the credit is not claimable.
 
 ---
 
@@ -71,7 +71,7 @@ Their profit comes from a **separate service fee** of, say, $500 — charged for
 
 If a dealer can claim a notional credit on a private purchase, why can't your novated lease provider or the underlying financier buy the car directly and do the same?
 
-Because [Division 66](https://www.legislation.gov.au/C2004A00446/latest/text) only applies to goods acquired for **sale or exchange in the ordinary course of business**.
+Because Division 66 only applies to goods acquired for **sale or exchange in the ordinary course of business**.
 
 A financier buying your car is acquiring it to **lease** it, not to sell it, so it can't use Division 66, and with no tax invoice it has nothing to claim. A car dealer, whose ordinary business *is* buying and selling cars, can.
 
@@ -115,7 +115,7 @@ It feels too good to be true, so it's worth being clear: **this is the intended 
 
 That said, the "secret" only holds up if it's done properly.
 
-The dealer must **genuinely take title** — actually buy the car and sell it on, with the records [Division 66](https://www.legislation.gov.au/C2004A00446/latest/text) requires (the private seller's name and address, the date, a description of the car, and the price). A fee to "paper" a transaction the dealer is not really part of does not qualify.
+The dealer must **genuinely take title** — actually buy the car and sell it on, with the records Division 66 requires (the private seller's name and address, the date, a description of the car, and the price). A fee to "paper" a transaction the dealer is not really part of does not qualify.
 
 The dealer must also issue a **proper tax invoice** to the financier on the on-sale. That tax invoice is what the financier relies on to claim the GST credit.
 
@@ -145,14 +145,6 @@ For buyers, that means private-sale pricing *and* the GST saving on the same car
 
 ---
 
-## Not advice
-
-This page is general information about how Division 66 of the GST Act and the car limit interact with novated-lease purchases of second-hand cars. It is not financial, tax, or legal advice and does not take your circumstances into account. Tax law, thresholds, and ATO administrative practice can change. Before relying on this in a transaction, **confirm the current rules and your specific eligibility with your lease provider and a registered tax agent**.
-
-See the full [disclaimer](/about/disclaimer/).
-
----
-
 ## Related reading
 
 - [Used EV on a novated lease instead of buying new?](/costs-and-savings/used-ev-novated-lease/)
@@ -161,4 +153,4 @@ See the full [disclaimer](/about/disclaimer/).
 - [Failure to pass on GST savings — an overlooked cost in some novated leases](/running-costs/failure-to-pass-gst-saving/)
 - [Novated Lease Calculator](/calculator/)
 
-[^1]: Novated lease companies often claim that this full amount of GST is saved; however on closer scrutiny this is not entirely true if one chooses to pay the residual value to own the vehicle outright at the end of the lease. The residual value payable includes GST, and therefore part of the initially "exempted" GST is still payable at this stage.
+[^1]: Part of this GST saving is paid back if you buy the car at the end of the lease, because the residual is paid including GST. See [All about residual values](/costs-and-savings/why-residual-values-matter/#what-cost-does-the-percentage-actually-apply-to).

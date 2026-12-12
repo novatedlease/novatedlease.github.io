@@ -127,42 +127,15 @@ That last point has since changed for this site. Since late October 2026, this c
 
 ## Summary findings
 
-### Commercial affiliation
+The box at the top has the headline numbers. Across the 22 calculators (20 from Google plus two independent ones):
 
-All 20 calculators returned by Google are affiliated with novated lease providers. Neither independent calculator appears in organic search results without specifically searching for it by name. *(As at March 2026. Since late October 2026, this site has ranked on the first page; see the update at the top.)*
-
-### Net saving vs tax saving
-
-Of the 22 calculators reviewed:
-
-- **3** (Toyota Fleet Management, Leasecheck.au and this site) correctly benchmark against a genuine net saving
-- **1** (Leaselab) shows a tax saving headline with a net saving tucked in an expandable section
-- **18** show only a :tip[tax saving]{id=taxSaved} — or a "saving" defined as the cost of the lease paid post-tax without a GST exemption, which is not a realistic alternative. 
-
-The tax saving figure [consistently overstates the true benefit](/costs-and-savings/false-saving-example/), such that it's entirely possible for a claimed $21,000 tax savings to translate to $5,000 loss when compared to a cash purchase alternative. 
-
-### Comparison against alternatives
-
-A novated lease is only worth taking if it is genuinely cheaper than the alternative. Of the 22:
-
-- **4** compare against a cash purchase (Toyota, Leaselab, Leasecheck.au and this site)
-- **4** compare against a car loan (Toyota, Leaselab, Leasecheck.au and this site)
-- **1** compare against keeping the current car (this site)
-
-No other calculator compares against keeping the current car.
-
-### Calculators used as lead generation funnels
-
-Five calculators (AANT, Driva, Flare HR, Salary Packaging Australia, StreetFleet) require you to submit your email address and/or phone number before displaying any result. You are handing over your contact details to a sales team before you have seen a single number.
-
-Of the remaining calculators, most display a headline "you save $X" figure with no explanation of how it was derived. Only a handful disclose the benchmark used, and fewer still explain what is and is not included in the running costs budget.
+- **Net saving:** only Toyota Fleet Management, Leasecheck.au and this site benchmark against a genuine net saving; Leaselab tucks one into an expandable section. The other 18 show a [tax saving](/costs-and-savings/why-tax-saved-is-wrong/), which can turn [a claimed $21,000 saving into a $5,000 loss](/costs-and-savings/false-saving-example/) against paying cash.
+- **Alternatives compared:** four compare against cash and four against a car loan (Toyota, Leaselab, Leasecheck.au and this site). Only this site compares against [keeping your current car](/costs-and-savings/ev-nl-vs-keeping-petrol-car/).
+- **Lead funnels:** five (AANT, Driva, Flare HR, Salary Packaging Australia, StreetFleet) want your email or phone number before showing any result.
 
 ### What most calculators get wrong
 
-The patterns that appear across virtually every affiliated calculator:
-
-- **Tax saving presented as the headline saving** — framing income tax reduction as "the saving" [which is fallacious](/costs-and-savings/false-saving-example/). 
-- **Implicit benchmark seldom explained** — most calculators compare against a hypothetical "same lease paid with post-tax dollars, no GST saving", which is not a realistic counterfactual. 
-- **Interest rate hidden or absent** — only a small minority show the lease interest rate, making it impossible to assess whether the underlying financing is competitive
-- **Residual value omitted** — the balloon payment at end of lease is a real future liability; most calculators do not include it in the cost calculation. Without the residual in view, a lease can appear cheaper than a car loan on a fortnightly basis — while leaving a large liability unpaid at the end.
-- **Caveats absent** — fewer than half mention any [caveats of novated leasing](/start-here/is-it-worth-it/) (e.g. RFBA impact on HECS/HELP, childcare subsidy, Medicare levy surcharge, reduced borrowing capacity, early-termination risk, reduced superannuation contributions). Even those that do typically mention only RFBA and nothing else.
+- **The benchmark is seldom explained.** Most compare against a hypothetical "same lease paid with post-tax dollars, no GST saving", which nobody would actually do.
+- **The interest rate is hidden.** Only a small minority show it, so you can't tell whether the financing is competitive ([what 833 real quotes charge](/costs-and-savings/novated-lease-interest-rates-reddit-quotes/)).
+- **The residual is left out.** Without the balloon payment in view, a lease can look cheaper than a car loan fortnight to fortnight while leaving a large liability at the end ([about residual values](/costs-and-savings/why-residual-values-matter/)).
+- **Caveats are missing.** Fewer than half mention any [caveats](/start-here/is-it-worth-it/) (HECS/HELP and childcare subsidy, borrowing capacity, early termination, super), and most of those mention only RFBA.

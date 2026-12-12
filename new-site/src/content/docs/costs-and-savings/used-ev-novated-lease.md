@@ -9,8 +9,6 @@ description: A used EV two to three years old skips the steepest part of the dep
 
 It's a question that comes up constantly: there are plenty of 2023–2024 EVs around with low kilometres, priced well below a brand new equivalent. Does it make more sense to pick up a used one and take advantage of the lower purchase price, rather than getting a brand new EV under a novated lease?
 
-Big topic. Here are some thoughts around it.
-
 ---
 
 ## Does it make more sense to take advantage of the lower price?
@@ -167,14 +165,6 @@ For a used EV it will also ask you to confirm the two eligibility criteria above
 Check the two eligibility criteria and your provider's age limit before you commit, get the stamp duty and transfer fee into the financed amount from the get-go, and be aware that a private sale costs you the GST saving unless you go through a dealer middleman.
 
 Beyond that, whether you take the cheapest EV that works or spend more on something fresher is a value judgement, not a calculation.
-
----
-
-## Not advice
-
-This page is general information about how novated leases apply to second-hand electric vehicles. It is not financial, tax, or legal advice and does not take your circumstances into account. Eligibility rules, thresholds, and state on-road costs change. Confirm FBT exemption eligibility for a specific vehicle with your lease provider before committing.
-
-See the full [disclaimer](/about/disclaimer/).
 
 ---
 

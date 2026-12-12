@@ -55,7 +55,7 @@ To keep this project sustainable and fair to everyone, I’m not able to respond
 
 If your provider's quote looks different from a [numbered example](/start-here/provider-quote-guides/), email **[contact@novatedlease.guide](mailto:contact@novatedlease.guide)** with the provider name, the month on your quote, and the headings or field labels that changed. Please attach a redacted copy of the quote: remove names, contact details, employer and vehicle details, quote numbers, dates, barcodes, and all amounts before sending. Please do not send an unredacted quote.
 
-I use layout feedback to keep the field guides current. I cannot review your individual quote or advise whether it is a good deal.
+I use layout feedback to keep the field guides current.
 
 ---
 

@@ -9,6 +9,16 @@ description: Super guarantee and payroll risks in a novated lease — how some e
 
 One of the least discussed — and most poorly understood — risks of novated leasing is **how your employer calculates super guarantee (SG)** i.e. the minimum employer superannuation contribution, currently 12% of your ordinary time earnings (renamed **qualifying earnings** from 1 July 2026 under Payday Super).
 
+:::warning[Super lower since 1 July 2026? Check this]
+Since **Payday Super** started on 1 July 2026, some employers have switched to calculating super on your **post-novated-lease** salary. That can cost 12% of everything you sacrifice: **$10,000+ over the life of an EV lease**.
+
+Payday Super did not force this. The rule that only salary given up *for super* is added back simply moved to a new section ([explained below](#what-the-legislation-says-s15a-now-s10a1h)); employers could always use the post-lease figure, and most chose not to. A drop is likely either a payroll software default from the changeover, or a quiet move to the legal minimum.
+
+1. **Ask payroll** what salary base they now calculate your super on.
+2. **Check your award or Enterprise Bargaining Agreement (EBA).** If it requires super on your total or pre-sacrifice salary, that is a **contractual entitlement**, whatever Payday Super says.
+3. **If it does,** raise the shortfall with payroll in writing.
+:::
+
 ---
 
 Most people assume that:
@@ -130,53 +140,9 @@ Sources: [SG Act as in force from 1 July 2026 (legislation.gov.au)](https://www.
 
 ## What this means in practice
 
-Legally, both before and after Payday Super:
+Legally, both before and after Payday Super, employers **must** add back salary sacrificed **into super** when working out SG, but **may** calculate SG on your **post-novated-lease** salary. Most still pay super on your pre-lease salary. In a poll I ran in an EV Facebook group, and in repeated forum reports, about **5% of respondents** said their employer uses the post-lease figure.
 
-- Employers **must** calculate SG on pre-sacrifice income **for salary sacrificed into super**
-- Employers **may** calculate SG on **post-novated-lease income** for novated leases
-
-There is **no requirement** for them to add novated lease amounts back.
-
----
-
-## What most employers actually do
-
-In practice:
-
-- **Most employers still pay SG on your pre-novated-lease salary**, which is beneficial for employees
-- However, **some employers do not**
-
-Based on:
-
-- repeated reports in forums and comment threads, and
-- a poll I previously ran in an EV Facebook group,
-
-around **~5% of respondents** reported that their employer calculates SG on **post-novated-lease income**.
-
-This is a minority, but with significant impact. 
-
----
-
-## Why this matters financially
-
-If your employer calculates SG on post-NL income:
-
-- your compulsory super contribution is lower
-- the impact compounds over decades
-- the loss can easily exceed **$1,000+ per year**. 
-
-This potential loss is rarely disclosed clearly in novated lease marketing.
-
----
-
-## This is a payroll risk, not a novated lease feature
-
-To be clear:
-
-- this is **not** caused by novated leasing itself
-- this is a **payroll policy choice** made by your employer
-
-Two employees on identical leases can have different outcomes depending purely on payroll implementation.
+Where that happens, your compulsory super is lower, often by **$1,000+ a year**, and the loss compounds over decades. It is a **payroll policy choice**, not something the novated lease causes: two people on identical leases can get different outcomes, and lease marketing rarely mentions it.
 
 ---
 
@@ -192,34 +158,6 @@ If you don’t get a clear written answer, assume nothing. If it is post-lease, 
 
 ## Key takeaway
 
-If you remember nothing else:
-
-> **While most employers pay the same amount of super after novated lease, a minority reduce their super contribution due to the use of post-NL income figure in the calculation.**
-
-Most employers still do the “right thing” for employees.
-
-But legally, they don’t have to — and some don’t.
-
-That makes this a **real, if uncommon, risk** worth understanding before you sign.
-
----
-
-:::warning[Alert: check your super after 1 July 2026 — the Payday Super changeover]
-**Payday Super** — the new regime requiring employers to remit super contributions within days of each payday rather than quarterly — took effect from **1 July 2026**. It came to my attention that this new policy has led to some employers switching their calculation to **post-novated-lease income**, even when it was previously calculated on pre-NL income. If this happened to you, you permanently lose 12% of your sacrificed amount — which can add up to **$10,000+ over the life of an EV novated lease**.
-
-**Has Payday Super actually forced this? No.** Payday Super repealed section 15A, but moved the same rule into the new “qualifying earnings” definition at section 10A(1)(h) ([explained above](#what-the-legislation-says-s15a-now-s10a1h)). Only salary given up in return for a super contribution is added back; non-super sacrifice (novated leases, laptops, and similar arrangements) is still excluded from the SG minimum — the same GN 2020/1 rule, in substance unchanged. Employers *could* always calculate SG on your post-NL figure; most simply chose to keep the pre-NL figure and “do the right thing.” Nothing about Payday Super changed that choice either way.
-
-**So if your super has dropped since 1 July 2026, it's most likely one of two things:** (1) payroll was reconfigured for Payday Super and the new software defaulted to excluding the novated lease portion — an implementation issue rather than a deliberate policy change, or (2) your employer used the changeover as cover to quietly drop to the legal minimum — exactly the risk this page has always described, just newly triggered by an unrelated administrative change.
-
-**Before you accept “Payday Super made us do it”:** check your award or Enterprise Bargaining Agreement (EBA) first. If it requires super on your total remuneration or pre-sacrifice salary, your pre-NL super is a **contractual entitlement, not goodwill** — and dropping it is a breach of that agreement regardless of Payday Super. That's your strongest ground if you need to push back.
-
-**Do this now if your new-financial-year super looks lower:**
-
-1. **Ask payroll**: “What salary base are you now calculating my super guarantee on?”
-2. **Ask**: “Does my award/EBA require super on my pre-sacrifice salary?”
-3. **If yes to #2**: they owe you the difference — raise it in writing.
-
-Share this with anyone you know on a novated lease — this is an easy one to miss until a full financial year of contributions has already gone through.
-:::
+> **Most employers pay the same super after a novated lease, but legally they don't have to, and a minority don't. Ask before you sign.**
 
 [^sg_rate]: The 9.5% SG rate used in this example is reproduced directly from GN 2020/1, which was written when that rate was current. The SG rate has since increased to 12% (from 1 July 2025). The principle illustrated by the example is unchanged.

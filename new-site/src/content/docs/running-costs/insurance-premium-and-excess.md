@@ -20,7 +20,7 @@ That may change how you approach the trade-off between premium and excess.
 
 ---
 
-## Step 1: Translate Everything Into Post-Tax Equivalent
+## Step 1: Translate everything into post-tax equivalent
 
 Assume you are in the 37% marginal tax bracket + 2% Medicare levy.
 
@@ -66,7 +66,7 @@ That framing shift alone can change how the decision feels.
 
 ---
 
-## The General Principle: Insurance Has Negative Expected Value
+## The general principle: insurance has negative expected value
 
 There’s a fundamental actuarial truth:
 
@@ -89,42 +89,19 @@ On average, you pay more than you receive. That is how insurance works.
 
 ---
 
-## When Higher Excess May Be Rational
+## When a higher or lower excess makes sense
 
-Higher excess + lower premium may make sense if:
+| A higher excess (lower premium) may suit you if | A lower excess (higher premium) may suit you if |
+|---|---|
+| you believe you are a low-risk driver | you have more accidents, or drive in high-risk conditions |
+| you have strong financial buffers | a sudden $2,000 bill would cause real stress |
+| you are comfortable with occasional volatility | you value peace of mind highly |
 
-- You believe you are a low-risk driver  
-- You have strong financial buffers  
-- A $2,000 outlay would not materially affect your finances  
-- You are comfortable accepting occasional volatility  
-
-In a novated lease context, remember:
-
-- The premium is certain (you always pay it).  
-- The excess is probabilistic (you only pay if something happens).
-
-If you believe your personal risk is lower than the insurer’s priced risk, shifting toward higher excess may be economically rational.
+The premium is certain; the excess is paid only if something happens. If your own risk is lower than the insurer has priced, a higher excess is economically rational. But insurance is about smoothing risk, not maximising expected value: if a large unexpected bill would destabilise you, paying more premium **can be rational even if mathematically suboptimal**.
 
 ---
 
-## When Lower Excess May Be Rational
-
-Lower excess may be worth paying for if:
-
-- You have higher accident frequency  
-- You drive in high-risk environments  
-- You value peace of mind highly  
-- A sudden $2,000 payment would create stress  
-
-Insurance is not about maximising expected value.
-
-It is about smoothing risk.
-
-If a large unexpected expense would destabilise you financially or psychologically, paying extra premium **can be rational even if mathematically suboptimal**.
-
----
-
-## The Novated Lease Framing Effect
+## The novated lease framing effect
 
 NL introduces two behavioural distortions:
 
@@ -140,17 +117,11 @@ Both can be mistakes if not thought through properly.
 
 ---
 
-## A Structured Way to Decide
+## A structured way to decide
 
-Ask yourself:
-
-1. What is the true post-tax equivalent cost of each option?  
-2. If I had to pay the higher excess tomorrow, would it materially hurt?  
-3. Is the insurer likely overpricing my personal risk?  
-
-If you are financially strong and low risk, higher excess often makes sense.
-
-If you are financially tight or strongly risk-averse, lower excess may be justified.
+1. What is the true post-tax equivalent cost of each option?
+2. If I had to pay the higher excess tomorrow, would it materially hurt?
+3. Is the insurer likely overpricing my personal risk?
 
 ---
 
@@ -159,18 +130,6 @@ If you are financially tight or strongly risk-averse, lower excess may be justif
 - **Write-off cover.** After the new-for-old period, a write-off payout may not clear what you owe on the lease. See [how bad it can get](/risks/how-bad-can-early-termination-get/#example-2-insufficiently-insured-vehicle-write-off-at-2-year-1-month) and [how to cover the gap](/risks/risk-mitigation/#ensure-accident-insurance-payout-is-adequate).
 - **First-year premium in the amount financed.** Some quotes finance the first year's premium, so you pay interest on it. See [how to read a quote](/start-here/how-to-read-a-novated-lease-quote/#financed-amount-is-it-clean).
 - **Provider-arranged vs your own policy.** In [one real example](/costs-and-savings/real-example-smartleasing-22000-cheaper/), a self-arranged policy budgeted about $2,900 less over five years than the provider's. Compare what each policy covers, not just the premium.
-
-## Important Disclaimer
-
-**This is not financial advice.**
-
-It is a general framework for thinking about insurance decisions within a novated lease structure.
-
-Always consider your own financial buffer, job stability, broader novated lease risks (e.g. total loss, redundancy), and personal risk tolerance before deciding. 
-
-This article provides general principles only — tailored advice requires consultation with a licensed financial adviser.
-
----
 
 ## The key takeaway
 

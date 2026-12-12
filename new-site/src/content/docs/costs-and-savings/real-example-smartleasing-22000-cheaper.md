@@ -206,11 +206,9 @@ The car needs about its drive-away price plus any fees financed, minus the GST s
 
 The residual drops too, because it is a fixed percentage of the car's price including accessories.
 
-Of the $22,265, about **$8,900** is the lower rate alone, including Smart's smaller brokerage (financing the final package at quote 1's 13.69% instead of 7.99%). That is the genuine negotiating win. For scale: 13.69% was dearer than about 92% of the [833 real quotes we studied](/costs-and-savings/novated-lease-interest-rates-reddit-quotes/), and 7.99% cheaper than about 84% of them.
+The [breakdown at the top](#executive-summary) splits the $22,265: about $8,900 from the lower rate (the genuine negotiating win), $9,200 from extras no longer financed, and $4,200 from running-cost budgets, of which only about $2,900 (cheaper insurance) is a real saving. Budgets are estimates ([they work like a piggy bank](/running-costs/running-costs-piggy-bank/)), and unused amounts are refunded at the end of the lease.
 
-About **$9,200** is the accessories and covers that were no longer financed. Whether that counts as a saving depends on whether he wanted them.
-
-The remaining **$4,200** is the running-cost budgets. About $2,900 is cheaper insurance[^ins]. The last $1,300 or so is not a saving: it comes from budgeting for fewer kilometres and small differences between the quotes. Budgets are estimates ([they work like a piggy bank](/running-costs/running-costs-piggy-bank/)), and unused amounts are refunded at the end of the lease.
+For scale: 13.69% was dearer than about 92% of the [833 real quotes we studied](/costs-and-savings/novated-lease-interest-rates-reddit-quotes/), and 7.99% cheaper than about 84% of them.
 
 
 ---

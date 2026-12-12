@@ -21,9 +21,8 @@ All the figures in this article are indicative only. Your own result will differ
 
 - **Your income level matters just as much.** The same 5-year novated lease that costs 1.7× the car's price on a $130,000 income costs only **1.3×** on $300,000.
 
-- **A five-year novated lease costs less borrowing power than a five-year car loan.** This was the surprise. A five-year car loan cost 2.6×–3.2× the car's price in borrowing power; a five-year EV lease cost 1.7×–2.0×, and even the petrol lease (2.5×–2.6×) came in under the petrol car loan (2.9×–3.2×). The worst lease in the grid, a two-year lease at 15%, only drew level with the car loan. The common assumption that a novated lease must hurt your borrowing capacity more than a car loan does not hold on these numbers. Paying cash still beats both for borrowing power, though it costs you deposit instead ([point 6](#6-paying-cash-is-still-best-for-servicing-but-it-comes-out-of-your-deposit)).
+- **A five-year novated lease costs less borrowing power than a five-year car loan.** A five-year car loan cost 2.6×–3.2× the car's price in borrowing power; a five-year EV lease 1.7×–2.0×, and even the petrol lease (2.5×–2.6×) beat the petrol loan. Paying cash still beats both for borrowing power, though it comes out of your deposit ([point 6](#6-paying-cash-is-still-best-for-servicing-but-it-comes-out-of-your-deposit)).
 
-- **Both lenders assess the lease the same way.** Bankwest and Macquarie both assess you on the reduced salary that actually reaches your payslip, and do not count the pre-tax deduction as a debt repayment ([how lenders assess a novated lease](#how-lenders-assess-a-novated-lease)).
 
 - **What to actually do:** get a real novated lease quote, then ask a mortgage broker to run your borrowing capacity **with and without it**.
 

@@ -9,7 +9,7 @@ description: Strategies to reduce the early termination risk of a novated lease 
 
 This article builds on the discussion of [early termination and the risk of high payouts](/risks/early-termination/).
 
-As discussed there, a lump-sum payout is the **worst-case cashflow outcome** of early termination — not the only one. It is also possible to continue the lease directly with the financier as a non-salary-packaged arrangement, which spreads payments over time rather than crystallising the full obligation immediately. The pre-tax and GST advantages are still lost either way; the difference is timing and cashflow impact.
+(Paying out a lump sum is the worst case for cashflow, not the only way out: see [your options](/risks/early-termination/#can-you-pay-out-a-novated-lease-early).)
 
 This article focuses on strategies that reduce the *magnitude* of that financial penalty in the first place.
 
@@ -29,54 +29,7 @@ If job security is a concern, one practical risk‑mitigation strategy is to avo
 Under the proposed [wind-back](/special-and-policy/ev-fbt-exemption-phase-out-budget-2026/), extending a lease counts as a **new commitment**. An EV lease committed before 1 April 2027 and extended after that date moves onto the new rules at the extension: a 100% discount only for cars up to $75,000 until 31 March 2029, and only a 25% discount after that. A single 5-year commitment made before April 2027 keeps the current exemption for its whole term. The bill is not yet law.
 :::
 
-One of the biggest caveats of a novated lease is the **outsized payout** required if the lease has to be terminated prematurely, as discussed earlier.
-
-Understanding why 1 + 4 helps requires understanding how residual values behave.
-
----
-
-### Residual values do *not* fall linearly
-
-<img src="/images/RV.png" alt="" style="max-width: 50%; height: auto;">
-
-[Residual values](/costs-and-savings/why-residual-values-matter/) are not linear over time.
-
-Under the ATO residual framework:
-
-- At the end of year 1, the residual **drops 34.37% from 100%**:
-    - Year 1 → 65.63%
-- Each subsequent year, the residual drops by a further **9.37% / 9.38% (depending on rounding)**:
-    - Year 2 → 56.25%  
-    - Year 3 → 46.88% 
-    - Year 4 → 37.50%  
-    - Year 5 → 28.13%
-
-Notice the asymmetry:
-
-- the **first year alone** accounts for a **34.37%** reduction, whereas  
-- the **next four years combined** account for a further **37.5%** reduction.
-
-This asymmetry is what makes shorter initial terms disproportionately important for risk control.
-
----
-
-### What is actually “at risk” in a novated lease
-
-When you enter a novated lease, you are effectively paying down the car’s value from its original price down to the residual value using **pre‑tax dollars**, with financing costs attached.
-
-You can think of this pre-tax financed portion as the **“at-risk portion”** — the part that causes disproportionate damage in a catastrophic early‑termination scenario.
-
-Why?
-
-- During normal operation, this portion is cheap because it is funded with pre‑tax income  
-  (effectively receiving a 32%, 39%, or 47% discount depending on your tax bracket).
-- If the lease terminates early, the remaining balance must be paid out:
-    - immediately,
-    - using **post‑tax dollars**,
-    - at an effective interest rate that is often near 10% ([what 833 real quotes charge](/costs-and-savings/novated-lease-interest-rates-reddit-quotes/)), and
-    - with **GST now payable**, which was previously offset via input tax credits.
-
-At that point, what was cheap pre‑tax finance instantly turns into an expensive lump‑sum obligation.
+Why 1 + 4 helps comes down to how residual values fall. The ATO residual drops 34.37% in the first year, then only about 9.4% a year after that ([the full table](/risks/lease-length-and-risk/#residual-values-are-predefined-and-highly-asymmetric)). The part of the car you pay down pre-tax is the **"at-risk portion"**: cheap while the lease runs, but if it ends early the rest must be paid with post-tax dollars, plus GST, at the lease's effective interest rate ([what 833 real quotes charge](/costs-and-savings/novated-lease-interest-rates-reddit-quotes/)).
 
 ---
 

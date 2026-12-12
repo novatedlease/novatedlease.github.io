@@ -161,43 +161,11 @@ While one-year is traditionally proposed to be the optimal length for FBT-applic
 
 ---
 
-### Why longer leases look attractive for FBT-exempt NL
+### Longer leases save more, and put more at risk
 
-All else being equal, longer novated leases tend to look better in quotes because:
+All else being equal, a 5-year lease will almost always show **greater savings** than a 1- or 2-year lease: more of the car is paid down pre-tax, GST concessions run for longer, and deductions look smaller. Shorter leases also tend to carry [higher effective interest rates](/costs-and-savings/effective-interest-rate-short-leases-cheaper-cars/) when a provider charges a fixed dollar brokerage.
 
-- more of the vehicle cost is funded with pre-tax income,
-- GST concessions are applied for longer,
-- monthly payroll deductions look smaller,
-- headline “tax saved” numbers increase.
-
-From a purely mechanical perspective, this is correct.
-
-A 5-year lease will almost always produce **greater apparent savings** than a 1- or 2-year lease.
-
-The problem is that this optimisation comes with **asymmetric risk**.
-
----
-
-### Lease length determines how much is “at risk”
-
-As discussed [elsewhere](/costs-and-savings/why-residual-values-matter/) in this guide, residual values do not decline linearly.
-
-Under the ATO framework:
-
-- the first year reduces the residual by **34.37%**,  
-- the next four years combined reduce it by a further **37.5%**.
-
-This has an important implication:
-
-> **A large portion of the vehicle’s value is exposed early in the lease.**
-
-When you commit to a long lease upfront, you immediately place a substantial proportion of the car’s value inside a structure that relies on:
-
-- continued employment,
-- continued novation,
-- continued tax concessions.
-
-That exposure is cheap **only while those conditions hold**. However the same exposed portion is also the at-risk part which makes NL expensive in the event of early termination. In other words, these amounts drive both the magnitude of potential savings (if everything goes well) *and* the magnitude of potential loss (in the event of early termination). 
+The catch is the same asymmetry shown [above](#residual-values-are-predefined-and-highly-asymmetric): the part of the car you pay down pre-tax is also the part that becomes an expensive post-tax payout if the lease ends early. Commit to five years upfront and about 72% of the car's value sits in that structure from day one, relying on continued employment, continued novation and continued tax concessions. It drives both the size of the saving if all goes well and the size of the loss if it doesn't.
 
 ---
 
@@ -226,24 +194,7 @@ This matters for lease structure:
 
 ### Early termination and worst-case outcomes
 
-Lease length also governs the severity of worst-case scenarios, such as:
-
-- redundancy,
-- employer change,
-- prolonged unpaid leave, or
-- a vehicle write-off where insurance does not fully cover the payout.
-
-As explained in detail in the [early termination](/risks/early-termination/) section, early termination can cause:
-
-- loss of income tax savings,
-- loss of GST concessions,
-- immediate crystallisation of residual exposure.
-
-Longer leases concentrate more value inside this at-risk structure earlier.
-
-Shorter initial leases materially limit the size of that exposure.
-
-(For the **risk-mitigation strategies**, see [risk mitigation strategies for early termination](/risks/risk-mitigation/).)
+Redundancy, a change of employer, long unpaid leave or an under-insured write-off can all end a lease early, with the tax and GST benefits lost and the residual payable at once ([what happens](/risks/early-termination/)). Longer leases put more value at risk earlier; shorter initial leases limit it. For ways to reduce the damage, see [risk mitigation strategies](/risks/risk-mitigation/).
 
 ---
 
@@ -267,21 +218,9 @@ Therefore, the other factors earlier matter far more than "paying more of the ca
 
 ---
 
-### Paying down more of the car with repeated 65.63% residualisation
+### Extensions and "repeated 65.63%" residuals
 
-Under the ATO’s clarified position ([TD 93/142 addendum, 2021](https://www.ato.gov.au/law/view/document?LocID=%22TXD%2FTD93142%2FNAT%2FATO%22&PiT=99991231235958)):
-
-- when leases are extended (e.g. 1 + 1 + 1),  
-- the residual must continue to follow the **original residual table**, based on the original vehicle value.
-
-Some novated lease providers still apply a **[compounding residual method](/costs-and-savings/why-residual-values-matter/#how-residual-values-work-when-a-lease-is-extended)** (e.g. repeatedly applying 65.63% to the prior residual).
-
-This allows more of the vehicle to be paid down using pre-tax dollars and increases apparent savings.
-
-However:
-
-- this approach is **legally questionable**,  and
-- it introduces compliance risk that sits entirely with the employee.
+When a lease is extended (e.g. 1 + 1 + 1), the residual must keep following the original ATO table, based on the car's original value. Some providers instead compound 65.63% on the previous residual, which pays down more of the car pre-tax but is legally questionable, and the compliance risk sits with you. See [how residual values work when a lease is extended](/costs-and-savings/why-residual-values-matter/#how-residual-values-work-when-a-lease-is-extended).
 
 ---
 

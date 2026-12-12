@@ -119,17 +119,6 @@ Importantly, the over-budgeted running costs **can't be used to pay down the [re
 
 ---
 
-## What running costs are *not*
-
-Running costs are **not**:
-
-- a fee you are forced to spend,
-- a loan,
-- something that attracts interest,
-- money the novated lease company keeps if you don’t use it.
-
-They are simply **pre-tax money set aside and reimbursed later**.
-
 ## When the wrong budget becomes practically problematic
 
 While under- or over-budgeting running costs is **mechanically harmless**, it *can* become problematic in one specific way:

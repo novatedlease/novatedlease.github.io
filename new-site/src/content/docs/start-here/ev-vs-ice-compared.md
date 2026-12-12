@@ -37,7 +37,7 @@ For ICE vehicles, the provision of a car under a novated lease creates a taxable
 
 Because employers generally do not want to pay FBT themselves, ICE novated leases are almost always structured to **eliminate the employer’s FBT liability**.
 
-This is done using the **Employee Contribution Method (ECM)**:
+This is done using the **Employee Contribution Method (ECM)** ([how ECM works](/costs-and-savings/fbt-rfba-ati-explained/#who-pays-fbt--and-what-is-its-relationship-with-ecm)):
 
 - a substantial portion of lease repayments and running costs is paid using **post-tax income**.
 - this brings the employer’s FBT payable down to zero.
@@ -46,9 +46,11 @@ The practical consequences are:
 
 - only a relatively small portion of the lease is funded pre-tax
 - therefore most people only achieve modest tax savings
-- the net outcome is often only marginally better than straightforward alternatives (except in cases of high marginal tax rates, high running costs, and [a short lease term](/risks/lease-length-and-risk/#one-year-is-best-rule-of-thumb-when-fbt-applies))
+- the net outcome is often only marginally better than straightforward alternatives
 
 This is why many people conclude that “novated leases aren’t worth it”, based largely on their previous experience with ICE vehicles.
+
+ICE novated leases are not *always* irrational, though. A modest net benefit is possible with some combination of a [very short lease term](/risks/lease-length-and-risk/#one-year-is-best-rule-of-thumb-when-fbt-applies) (e.g. 12 or 13 months), a high marginal tax rate and unusually high running costs, such as very high annual mileage. For the same person, an eligible EV of similar value usually does substantially better.
 
 ---
 
@@ -73,10 +75,6 @@ On 4 May 2026, the treasurer announced a staged wind-back of the EV FBT exemptio
 
 If these distinctions sound abstract, the [novated lease calculator](/calculator/) allows you to model EV and ICE scenarios side by side under their respective rules. You could simulate the financial differences by choosing between EV and non-EV in the first toggle and reviewing the outputs. 
 
-:::note[Why discussions often go nowhere]
-Many arguments about novated leases fail because one person is implicitly discussing EV novated leases, while the other is thinking about ICE novated leases — without realising they are analysing functionally different products.
-:::
-
 ---
 
 ## RFBA and adjusted taxable income: where the trade-off appears
@@ -97,49 +95,21 @@ This creates a genuine trade-off:
 - **ICE novated leases**:  
   costlier lease, but typically no RFBA (once structured with post-tax payment) and hence a smaller impact on adjusted taxable income (often better means-tested benefits)
 
-As a general observation, the take-home pay benefit of an EV novated lease often outweighs the reduction in means-tested subsidies. However, this is highly dependent on individual circumstances and should [always be calculated](https://novatedlease.guide/calculator/) rather than assumed. You can model the **net outcome** — including income tax savings, RFBA effects, and opportunity cost — using the [novated lease calculator](/calculator/).
-
----
-
-## When ICE novated leases might still make sense
-
-None of the above implies that ICE novated leases are *always* irrational.
-
-They can still make sense in specific, relatively narrow circumstances, typically involving some combination of:
-
-- a [very short lease term](/risks/lease-length-and-risk/#one-year-is-best-rule-of-thumb-when-fbt-applies) (e.g. 12/13 months)
-- a high marginal tax rate
-- unusually high running costs (for example, very high annual mileage)
-
-In such cases, it is possible to calculate a modest net benefit from an ICE novated lease (compared to funding the same vehicle with offset cash or a car loan). 
-
-However, for the same individuals and usage patterns, the **numerical benefit is usually substantially larger for an EV novated lease**, assuming eligibility and similar vehicle value.
-
----
-
-## The correct mental model
-
-A more accurate way to think about novated leasing today is:
-
-> **There are now two different products that share the same name.**
-
-- EV novated leases are a **policy-driven tax concession delivered through the novated lease structure**.
-- ICE novated leases are the **original novated lease product, constrained by the impact of FBT**.
-
-Discussing them as if they are the same thing risks **conflating the pros and cons of each variant**.
+As a general observation, the take-home pay benefit of an EV novated lease often outweighs the reduction in means-tested subsidies. However, this is highly dependent on individual circumstances and should always be calculated rather than assumed: the [novated lease calculator](/calculator/) models the **net outcome**, including income tax savings, RFBA effects and opportunity cost.
 
 ---
 
 ## Key takeaway
 
-If you remember nothing else:
+> **There are now two different products that share the same name, and they should be analysed separately.**
 
-> **EV and ICE novated leases should be analysed as different products, not as variations of the same one.**
+- EV novated leases are a **policy-driven tax concession delivered through the novated lease structure**.
+- ICE novated leases are the **original novated lease product, constrained by the impact of FBT**.
 
 ---
 
 ## Ready to run the numbers for your situation?
 
-The [Novated Lease Calculator](https://novatedlease.guide/calculator/) supports both EV and ICE novated leases and models the full net financial outcome — not just tax savings. You can compare your novated lease against a cash purchase, car loan, or keeping your current car.
+The [Novated Lease Calculator](/calculator/) supports both EV and ICE novated leases and models the full net financial outcome — not just tax savings. You can compare your novated lease against a cash purchase, car loan, or keeping your current car.
 
-[Open the Novated Lease Calculator →](https://novatedlease.guide/calculator/)
+[Open the Novated Lease Calculator →](/calculator/)

@@ -137,16 +137,6 @@ This indicates that, despite the advertised "$21,320.53 savings," the novated le
 
 ---
 
-## Important Distinction: FBT‑Applicable vs FBT‑Exempt Novated Lease
-
-The misleading “tax savings” problem illustrated in this example is most severe in FBT‑applicable novated leases. These leases incur Fringe Benefits Tax and associated costs, which create a structural drag on the financial benefits and can significantly reduce or even eliminate net savings.
-
-In contrast, FBT‑exempt novated leases for eligible electric vehicles (EVs) remove the largest structural drag — the Fringe Benefits Tax and associated Employee Contribution Method (ECM) costs. This materially changes the economics of the lease, often resulting in a much more favourable financial outcome.
-
-While net‑outcome analysis remains important for all novated leases, genuine savings of a much larger magnitude are commonly observed for FBT‑exempt EV novated leases. These savings more reliably translate into positive net benefits for the lessee compared to FBT‑applicable leases.
-
----
-
 ## Additional Comparison: Novated Lease vs Car Loan
 
 <img src="/images/Calculator-output-5.png" alt="Calculator-output-5.png" style="max-width: 80%; height: auto;">
@@ -175,11 +165,6 @@ While novated leasing may be financially preferable to some loan options, the tr
 
 ## Key Takeaways
 
-- The advertised "total savings" in novated lease quotes often represent tax savings only and do not reflect the full financial picture.
-- Opportunity costs related to home loan interest are important to consider.
-- Novated leasing may be financially beneficial compared to some car loans but usually not as advantageous as headline savings suggest.
-- Early termination risks and other caveats can impact the overall utility of a novated lease.
-- Always evaluate the **net financial outcome** rather than relying on partial or tax-focused savings figures.
-- The conclusions in this article primarily apply to FBT‑applicable novated leases and should not be misread as a blanket criticism of FBT‑exempt EV novated leasing.
-
----
+- The advertised "total savings" is a tax saving, not the net outcome: against paying cash from the offset account, this lease was a **$5,591 loss**, and only **$2,775** better than a fairly expensive car loan.
+- Home loan interest saved by not paying cash, interest, fees and the residual all belong in the comparison, and so do [risks such as early termination](/start-here/is-it-worth-it/).
+- This is an FBT-applicable lease. An eligible EV avoids the biggest drag (FBT and the post-tax ECM contributions), so its savings are usually much larger: see [EV vs ICE novated leases](/start-here/ev-vs-ice-compared/).

@@ -59,15 +59,7 @@ Adjust the fuel price, income, interest rate, or current car values to model you
 :::
 
 :::tip[Don't need an $81k EV — used EVs can work too]
-The example above was for a new Tesla Model 3 Long Range at $81,400 which was the price back in 2023. That's not everyone's budget and it doesn't need to be.
-
-A used EV can be significantly cheaper and available immediately. Under **current law**, it can qualify for the FBT exemption if it was first held and used on or after 1 July 2022 and Luxury Car Tax was never payable on it. <span class="draft-tag">Proposed</span> For commitments from 1 April 2027, section 9A of the introduced bill omits those two history tests; see [used EV on a novated lease](/costs-and-savings/used-ev-novated-lease/).
-
-Buying two to three years old saves you the steepest portion of the depreciation curve while still netting most of the novated lease savings — which can make the "vs keeping your current car" comparison even more compelling. There are a few things that change when the car is used, though: the GST treatment of a private sale, the on-road costs a used-car invoice leaves out, and the eligibility checks above.
-
-[Used EV on a novated lease instead of buying new?](/costs-and-savings/used-ev-novated-lease/) covers all of it.
-
-[The calculator](/calculator/) supports used EVs. Set "Vehicle condition" to "Used" and fill in the relevant eligibility fields to model your scenario.
+A two-to-three-year-old EV skips the steepest part of the depreciation curve and keeps most of the novated lease savings, which can make the "vs keeping your current car" comparison even better. [Used EV on a novated lease](/costs-and-savings/used-ev-novated-lease/) covers eligibility, GST on a private sale and on-road costs; the calculator supports used cars under "Vehicle condition".
 :::
 
 ---
@@ -95,11 +87,11 @@ Several factors align to make this scenario work:
 
 **1. FBT-exempt EV at the top tax bracket**
 
-At top tax bracket income, the marginal rate is 47% (including Medicare levy). The FBT exemption means the entire lease payment is made from pre-tax dollars — that "discount effect" is substantial. The same lease at $90,000 income would produce a smaller saving.
+At top tax bracket income, the marginal rate is 47% (including Medicare levy). The FBT exemption means the entire lease payment is made from pre-tax dollars, so roughly 47 cents in every dollar of lease cost is discounted. At 32% (income between $45k and $135k) the discount is smaller, and the comparison with keeping your current car may be less favourable.
 
 **2. The Mazda's depreciation is a hidden cost**
 
-The Mazda losing $11,000 in value over five years is a real cost that's easy to ignore when you're just looking at monthly outgoings. The calculator makes this explicit. If your current car is nearly fully depreciated — say, a 15-year-old Corolla that's already near its floor value — this advantage shrinks considerably.
+The Mazda losing $11,000 in value over five years is a real cost that's easy to ignore when you're just looking at monthly outgoings. The calculator makes this explicit. If your current car is nearly fully depreciated — say, a 15-year-old Corolla that's already near its floor value — this advantage shrinks considerably, and "keeping current car" becomes much harder to beat. The flip side: a current car still worth $45,000, with plenty of depreciation ahead, may tip the comparison further towards the lease.
 
 **3. Fuel has become a significant expense while electricity is cheaper and more stable**
 
@@ -121,35 +113,13 @@ Insurance is often cited as a hidden cost of EV ownership, and for some there is
 
 ## This is not a bed of roses — here's when it might not work for you
 
-The scenario above involved several favourable conditions that don't apply to everyone. Before drawing conclusions for your own situation (you should definitely run some numbers for your own car!), consider the following:
+The scenario above had several favourable conditions, and the two biggest (top tax bracket, a still-depreciating current car) are covered above. Run your own numbers, and check these too:
 
-**Your tax bracket matters enormously**
-
-The pre-tax benefit of an FBT-exempt EV is directly proportional to your marginal tax rate. At the top 47% bracket, roughly 47 cents in every dollar of lease cost is discounted due to the tax benefit. At 32% (income between $45k–$135k), the benefit is smaller — and the comparison with keeping your current car may be less favourable.
-
-**Your current car's depreciation profile matters**
-
-The scenario above is helped significantly by the Mazda continuing to depreciate. A well-depreciated older car approaching its floor value won't show the same ongoing depreciation. If your current car is a reliable, low-maintenance vehicle that has already absorbed most of its depreciation, the "keeping current car" option becomes much harder to beat. (The flip side: if you currently own a car still worth $45,000 with plenty of depreciation ahead, this calculation may favour EV novated leasing even more.)
-
-**A longer lease may not be appropriate for your situation**
-
-For EV novated leases, a longer term generally achieves a higher saving ([choosing the right lease length](/risks/lease-length-and-risk/)). However, it also comes with greater exposure to risks — including [early termination risk](/risks/early-termination/) and reduced borrowing capacity for those planning to take out a property loan. (Counter-intuitively, a *longer* lease is the gentler option on [borrowing capacity](/special-and-policy/borrowing-capacity/), because servicing calculators look at the size of the repayment rather than its duration.) If your job security is uncertain, or if you plan to buy property in the near future, a shorter lease may be more appropriate, which limits the achievable benefit.
-
-**A high-interest-rate lease provider changes the equation**
-
-The effective interest rate on this lease is 9.13%, which is not the lowest possible but within a normal range. Some workplaces — especially those with exclusive provider arrangements — have quoted effective rates in the mid-teens. At those rates, the lease cost rises substantially and the comparison deteriorates. Always check the effective interest rate before proceeding; 8–12% represents the more typical competitive market range at the time of writing.
-
-**Impact on childcare subsidy, child support, and HECS repayments**
-
-Novated leasing reduces your taxable income. However, for FBT-exempt EV leases, the exempt amount is still reported as a Reportable Fringe Benefits Amount (RFBA), which is added back when calculating your Adjusted Taxable Income (ATI) for means-tested purposes. This means novated leasing may negatively affect your childcare subsidy entitlement, child support assessments, and HECS/HELP repayment amount. See [the page on ATI / RFBA](/costs-and-savings/fbt-rfba-ati-explained/) and [childcare subsidy](/special-and-policy/childcare-subsidy/) for a detailed explanation.
-
-**How your employer calculates super contributions**
-
-This scenario assumes super is calculated on your pre-NL income. However, some employers calculate super on your post-salary-sacrifice income — meaning a lower super guarantee contribution. This reduces the net benefit of salary sacrifice and affects your long-term superannuation balance. This is a payroll policy issue, not something determined by the NL provider. See [Super guarantee and payroll risks](/special-and-policy/super-guarantee/) for details on what to ask your employer before signing.
-
-**NSW Health and similar employer-specific traps**
-
-Employees of NSW Health face a specific issue: the "employer share" arrangement means "half" of the tax saving is to be shared with the employer, and this erodes your savings significantly. See [NSW Health's "Employer Share" — a special novated lease trap](/special-and-policy/nsw-health-employer-share/) for a full explanation. The [novated lease calculator](/calculator/) accounts for this effect. 
+- **Lease length.** A longer EV lease usually saves more but carries more [early termination risk](/risks/early-termination/); a *shorter* one is harder on [borrowing capacity](/special-and-policy/borrowing-capacity/). See [choosing the right lease length](/risks/lease-length-and-risk/).
+- **Interest rate.** This lease was 9.13%, close to the [median of 833 real quotes](/costs-and-savings/novated-lease-interest-rates-reddit-quotes/) (9.7%). Some single-provider workplaces quote in the mid-teens, and the comparison deteriorates quickly at those rates.
+- **Means-tested payments.** An EV lease can raise your adjusted taxable income, affecting [childcare subsidy](/special-and-policy/childcare-subsidy/), [HECS/HELP](/special-and-policy/hecs-help/) and child support ([how](/costs-and-savings/fbt-rfba-ati-explained/)).
+- **Super.** This scenario assumes super is paid on your pre-lease salary; [some employers don't](/special-and-policy/super-guarantee/).
+- **Employer-specific traps.** NSW Health doctors and nurses lose a large share of the tax benefit to the [employer share](/special-and-policy/nsw-health-employer-share/); the calculator accounts for it.
 
 ---
 

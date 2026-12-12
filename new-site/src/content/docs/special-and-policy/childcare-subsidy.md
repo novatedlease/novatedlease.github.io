@@ -15,85 +15,11 @@ This page focuses on the **mechanics and calculations** behind adjusted taxable 
 
 ---
 
-## Taxable income vs adjusted taxable income
+## The short version
 
-Everyone starts with **taxable income**.
+A novated lease lowers your **taxable income**, which is what income tax and the Medicare levy are worked out on. But for an FBT-exempt EV lease, the car benefit is still reported as a **reportable fringe benefits amount (RFBA)**, roughly 37.7% of the car's FBT base value each year (FBT base value × 20% × 1.8868). RFBA is added back to make your **adjusted taxable income (ATI)**, and ATI is what childcare subsidy, HECS/HELP, child support and Division 293 are assessed on. For a petrol car under the employee contribution method, RFBA is usually zero.
 
-Taxable income is:
-
-> **all assessable income minus all deductions**
-
-This is the bolded figure on your annual tax return, and it is what the ATO uses to calculate:
-
-- income tax, and  
-- the Medicare levy.
-
----
-
-### What a novated lease does to taxable income
-
-When you take out a novated lease, part of your **pre-tax income** is diverted to pay for the lease.
-
-This reduces your taxable income.
-
-For example:
-
-- Pre-NL taxable income: $100,000  
-- Annual lease payments funded pre-tax: $19,065.98  
-- Post-NL taxable income:  
-  > $100,000 − $19,065.98 = **$80,934.02**
-
-Income tax and Medicare levy are calculated using this lower figure.  
-This reduction is a major source of the **headline “tax saving”** from a novated lease.
-
----
-
-### Reportable fringe benefits (RFBA) is added back to produce adjusted taxable income (ATI)
-
-With **EV novated leases**, the car benefit is **FBT-exempt**. 
-
-Even though no tax is payable, the benefit is still considered a **reportable fringe benefit**, and the **grossed-up value** is added back when calculating **adjusted taxable income (ATI)**.
-
-ATI is used for means-testing, including:
-
-- childcare subsidy,  
-- HECS / HELP repayments,  
-- child support,  
-- Division 293 tax, and  
-- some Centrelink assessments.
-
-This is the part most novated lease marketing quietly glosses over.
-
----
-
-### How RFBA is calculated for EV novated leases vs ICE novated leases
-
-For most EV novated leases, RFBA is calculated using the statutory formula:
-
-> **RFBA = FBT base value × 20% × 1.8868 × proportion of FBT year available for private use**
-
-Where:
-
-- **FBT base value** is the car’s GST-inclusive value for FBT purposes  
-- **20%** is the statutory fraction for car fringe benefits  
-- **1.8868** is the current type-2 gross-up rate  
-- **Proportion of FBT year** is usually close to 1 unless the lease starts mid-year  
-
----
-
-### ICE novated leases RFBA is usually ZERO
-
-For ICE novated leases, the **Employee Contribution Method (ECM)** is usually used to reduce the employer’s FBT liability to zero.
-
-When ECM fully offsets FBT (which is the usual structure for ICE leases):
-
-- **RFBA becomes zero**, and  
-- adjusted taxable income always ends up **lower than pre-NL income**.
-
-In other words:
-
-- **EV novated leases** are usually cheaper for the car itself, but worsen ATI-based outcomes.  
-- **ICE novated leases** are usually more expensive for the car, but are often better for ATI-based means testing.
+The full explanation is in [FBT, RFBA and adjusted taxable income explained](/costs-and-savings/fbt-rfba-ati-explained/). This page works through the numbers, then the special childcare rule for hospital and PBI employees.
 
 ---
 

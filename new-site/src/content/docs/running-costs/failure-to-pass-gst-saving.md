@@ -7,17 +7,7 @@ description: "Your employer claims the GST on novated lease running costs, but s
 
 # Failure to pass on GST savings — an overlooked cost in some novated leases
 
-In Australia, most goods and services attract a **10% Goods and Services Tax (GST)**.
-
-For example:
-
-- you pay **$110** for an item,
-    - **$100** is the base price,
-    - **$10** is GST.
-
-Under a *typical* novated lease arrangement, this GST should **not be a real cost to you**.
-
-But that assumption is not universally true.
+Most goods and services in Australia carry **10% GST**: a $110 bill is $100 plus $10 GST. Under a *typical* novated lease, that GST should **not be a real cost to you**, but not every employer makes it so.
 
 When GST savings are not passed on, **most running costs (fuel, servicing, tyres and insurance) become about 10% more expensive than they need to be**, quietly eroding the benefit of the novated lease.
 
@@ -29,69 +19,16 @@ Some of these employers don't pass on GST on the **lease payment itself** either
 
 ## Can your employer claim the GST? How GST savings normally work
 
-Under most novated lease arrangements:
+Your employer can usually claim back the GST on running costs (fuel, insurance, servicing, maintenance) as **input tax credits (ITC)** and pass that credit on to you, so you pay only the GST-exclusive amount from pre-tax salary. Some employers claim the credit **but keep it**, and you pay the full GST-inclusive amount instead.
 
-- your employer can claim **input tax credits (ITC)** for the GST incurred on running costs such as:
-    - fuel,
-    - insurance,
-    - servicing,
-    - maintenance,
-- those GST credits are then **passed on to you**, meaning:
-    - you effectively pay only the *GST-exclusive* amount
-    - funded using pre-tax income from your salary.
+Take an $11 car wash ($10 plus $1 GST) on the top tax bracket (45% + 2% Medicare levy):
 
-### Example: when GST savings *are* passed on
+| | You pay (pre-tax) | Take-home cost |
+|---|---|---|
+| GST credit passed on | $10 | $10 × (1 − 47%) = **$5.30** |
+| GST credit kept by employer | $11 | $11 × (1 − 47%) = **$5.83** |
 
-Suppose you pay **$11** for a car wash:
-
-- $10 base cost  
-- $1 GST  
-
-If your employer passes on the GST credit:
-
-- you effectively only pay the **$10 base cost**,
-- funded using pre-tax income from your salary.
-
-If you are on the **top marginal tax bracket (45% + 2% Medicare levy)**:
-
-- take-home cost = $10 × (1 − 47%) = **$5.30**
-
-The GST component has effectively disappeared.
-
-This is how novated leases are *usually* expected to work.
-
----
-
-## What happens when GST savings are **not** passed on
-
-Some employers choose **not to pass on** the GST input tax credit.
-
-In effect:
-
-- the employer may still claim the GST credit from ATO, **but keeps it**, and
-- you pay the **full GST-inclusive amount**, even though it is funded pre-tax.
-
-Using the same $11 car wash example:
-
-- you now pay the full **$11** using pre-tax income from your salary,
-- at the top tax bracket:
-  - take-home cost = $11 × (1 − 47%) = **$5.83**
-
-That is a **10% increase in effective cost**, purely because the GST credit was not passed on.
-
----
-
-## Why this matters
-
-Failing to pass on GST credits means:
-
-- **most running costs become 10% more expensive** than they should be (registration and CTP carry no GST),
-- every fuel fill, service, tyre replacement, and insurance premium is affected,
-- the cumulative impact over a multi-year lease can be material.
-
-Over a five-year lease, this can amount to **thousands of dollars of unnecessary extra cost**.
-
-This erodes the “savings” people expect from novated leasing.
+That is **10% more** on every fuel fill, service, tyre and insurance premium (registration and CTP carry no GST). Over a five-year lease it can add up to **thousands of dollars**.
 
 ---
 

@@ -17,8 +17,6 @@ The “interest rate” on a novated lease is not directly comparable to a stand
 
 This is one of the most common conceptual errors in novated leasing, alongside the [common fixation on “tax saved”](/costs-and-savings/why-tax-saved-is-wrong/).
 
-And no — you also can’t “convert” a novated lease rate into a post-tax equivalent and treat that as a valid comparison. That calculation is conceptually wrong, because the tax treatment does not apply neatly to the interest component.
-
 > **What are people actually being charged?** We worked out the effective interest rate on 833 real novated lease quotes posted on r/NovatedLeasingAU, all in the same way. The median was 9.7%, and half were between 8.4% and 11.5%. [See the rates by provider, car value and lease term →](/costs-and-savings/novated-lease-interest-rates-reddit-quotes/) · [Compare your own quote →](/tools/quote-lookup/)
 
 ---
@@ -76,14 +74,6 @@ The tax benefit does **not** apply neatly to the interest component alone. Inste
 - and running costs receive their own “discount effect”,  
 
 As a result, attempting to “convert” a novated lease interest rate into a post-tax equivalent (e.g. “12% becomes 8.4%”) is conceptually wrong.
-
-:::info[Myth-busting: 'Just convert it to a post-tax interest rate']
-Converting a novated lease interest rate into a post-tax “equivalent” assumes that tax applies cleanly to the interest component.
-
-It does not.
-
-Tax concessions apply unevenly across lease payments, running costs as well as their associated GST — which makes any single “equivalent rate” mathematically invalid.
-:::
 
 ## Why novated lease interest rates are inherently unreliable
 
@@ -209,10 +199,4 @@ Obviously, all else being equal, a quote with a lower effective interest rate wi
 
 ## Key takeaway
 
-If you remember nothing else:
-
-> **A high-looking interest rate does not automatically make a novated lease bad — and a low-looking interest rate does not automatically make one good.**
-
-A novated lease provider’s self-reported “effective interest rate” often means very little because of large discrepancies in methodology, and should not be used for direct comparison across providers.
-
-What matters is your **overall net financial position**, not the headline rate. Only careful calculation and a proper benchmark can answer the question; not intuition that “x% interest is too high”.
+> **A high-looking interest rate does not automatically make a novated lease bad, and a low-looking one does not make it good.** Providers' self-reported rates often can't be compared, so judge the lease on your overall net position against a realistic alternative.

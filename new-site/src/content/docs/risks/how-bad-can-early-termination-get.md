@@ -52,21 +52,13 @@ The damage arises because the remaining lease commitments lose their pre-tax tre
 
 Note that
 
-- This assumes that I choose to pay out the termination in a **lump sum with cash** — the worst-case cashflow scenario. There are other options, such as continuing the lease directly with the financier as a non-salary-packaged arrangement, or refinancing it as a personal loan. These alternatives spread payments over time, preserving the time value of your cash and avoiding depleting your offset account in one hit. However, all pre-tax and GST advantages are still lost regardless of which path is taken, so the total financial penalty over the remaining term is broadly similar. The lump-sum payout numbers above represent the *worst-case cashflow outcome*, not the only one.
+- This assumes a **lump-sum cash payout**, the worst case for cashflow. Continuing with the financier or refinancing spreads the cost, but the tax and GST advantages are lost either way ([your options](/risks/early-termination/#can-you-pay-out-a-novated-lease-early)).
 - There is also the option of de-novating the lease and continuing payments post-tax, with the view to finding new employment that supports novated leasing and re-novating as a new FBT-exempt novated lease.
 
 ---
 ## Example 2: Insufficiently insured vehicle write-off at 2-year 1-month. 
 
-Let us reuse the identical vehicle. Re-attaching the details here:
-
-- **Tesla Model 3 Long Range**
-- **Drive-away price:** $81,422.50
-- **Lease duration:** 5 years
-- **Income tax bracket:** 45+2%
-- **Lease (only the vehicle component), pretax figure:** $597.47 per fortnight, or $77,671.10 over 5 years. 
-- **Lease (only the vehicle component), post-tax equivalent (i.e. actual take home impact):** $316.66 per fortnight, or $41,165.68 over 5 years. 
-- **Residual value payable (inc GST):** $23,234.63. 
+Same car and lease as Example 1 (vehicle-only lease $597.47 a fortnight pre-tax, $316.66 after tax; residual $23,234.63 inc GST).
 
 Assume that this car is unfortunate enough to be written off in an own-fault accident, 2 years and 1 month after the lease. 
 

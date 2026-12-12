@@ -23,12 +23,6 @@ A novated lease quote typically combines:
 
 Many of the numbers shown are **estimations**, not guaranteed outcomes. Most importantly, the quoted outcomes assume continuous employment and uneventful leasing for the entire lease term.
 
-:::warning[Do not treat a quote as a guaranteed cost]
-A novated lease quote assumes that employment, tax settings, and vehicle use remain stable for the full lease term.
-
-If these assumptions fail, outcomes can change significantly.
-:::
-
 ---
 
 ## The numbers people focus on (and why they mislead)
@@ -45,13 +39,7 @@ This number:
 
 See: [why “tax saved” is misleading](/costs-and-savings/why-tax-saved-is-wrong/)
 
-:::warning[High tax savings do not imply a good deal]
-Tax saving is not synonymous with net saving.
-
-The correct question is whether the *net outcome* beats realistic alternatives.
-
-It is entirely possible for a quote touting huge "savings" figure to in fact be a net loss when compared to a realistic alternative as I explore in [this article](/costs-and-savings/false-saving-example/). 
-:::
+A quote touting a huge "saving" can still be [a net loss against a realistic alternative](/costs-and-savings/false-saving-example/).
 
 ---
 
@@ -98,10 +86,6 @@ Therefore, when comparing fortnightly deductions between two quotes, either comp
 
 See: [running costs as a piggy bank](/running-costs/running-costs-piggy-bank/)
 
-:::warning[Do not compare deductions between quotes directly without reconciling running-cost budget discrepancies]
-Different quotes may assume different running-cost budgets, making overall deductions non-comparable.
-:::
-
 ---
 
 ## The numbers that actually matter
@@ -119,10 +103,6 @@ If the financed amount cannot be reconciled, the quote is incomplete and may con
 Many novated lease providers incorporate the first-year comprehensive insurance premium into the financed amount. Reject this if possible and insist on claiming the comprehensive insurance under "running costs" (see [choosing insurance](/running-costs/insurance-premium-and-excess/)). 
 
 When the insurance premium is included in the financed amount, it attracts interest over time, and may also contribute to worse payout figures in the event of [early termination](/risks/early-termination/). 
-
-:::warning[Bundled add-ons inflate financing]
-Insurance, servicing, or accessories bundled into the financed amount increase interest and early-termination risk.
-:::
 
 **Add-ons hiding in the financed amount**
 
@@ -184,10 +164,6 @@ While this practice is not common (about 5% of respondents in an informal poll),
 
 If this applies in your case, the lost super should be incorporated into your overall cost–benefit analysis. 
 
-:::warning[Always check how your payroll calculates your super guarantee]
-You could lose many thousands in your super if the contribution is based on your post-NL income.
-:::
-
 ### Impact on HECS / childcare subsidy / child support / Div 293
 
 This impact is often buried in fine print — or omitted entirely — despite being one of the most financially significant side effects of a novated lease.
@@ -207,10 +183,6 @@ The direction of the impact depends on the **FBT treatment** of the lease:
 Use [the calculator](/calculator/) to estimate changes in your **adjusted taxable income**, and assess downstream effects on repayments and subsidies before accepting a quote.
 
 See: [adjusted taxable income explained](/costs-and-savings/fbt-rfba-ati-explained/), [novated leases and the childcare subsidy](/special-and-policy/childcare-subsidy/), and [novated leases and HECS/HELP](/special-and-policy/hecs-help/) if you have a HELP debt.
-
-:::warning[Always check how novated lease affects your government liability and subsidy]
-You could lose thousands in subsidies, particularly under an EV (FBT‑exempt) novated lease.
-:::
 
 ---
 

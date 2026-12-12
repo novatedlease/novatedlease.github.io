@@ -157,53 +157,27 @@ Having a **realistic savings figure** helps you arrive at a **more informed deci
 
 ## Two completely different ways people define “saving”
 
-When people talk about “saving money” with a novated lease, it is crucial to be clear about **what the comparison actually is**.
-
-There are at least two very different frames of reference that people implicitly use, often without realising it.
+People often mean one of two very different comparisons, without realising it.
 
 ### Benchmark 1: Saving compared to buying the same car with cash or a loan
 
-This is the comparison most novated lease calculators (and most discussions) are built around:
-
 > “If I were to buy **this exact car**, would a novated lease cost me less than paying cash or taking out a car loan?”
 
-This is the comparison under which statements like:
-
-> “I was $46,000 better off than paying cash for this car”
-
-are potentially meaningful.
+This is what most calculators and discussions compare, and it is the frame in which “I was $46,000 better off than paying cash for this car” is meaningful.
 
 ### Benchmark 2: Saving compared to *not buying a new car at all*
 
-However, there is another baseline that is often overlooked:
-
 > “What if I simply kept my existing car and didn’t get a new one?”
 
-This comparison is often the **most important yet the most overlooked**. 
+This is often the **most important yet the most overlooked** comparison. The old rule that "keeping your current car is always cheapest" still holds for many people, so a lease can win on Benchmark 1 and still leave you worse off than keeping your car.
 
-The traditional rule of thumb is that "keeping your current car is always the cheapest". And for many people and many scenarios, this remains true. 
-
-Despite the potential saving under Benchmark 1, if you change the benchmark to "not buying a new car at all", you may still end up worse off financially. 
-
-In the case of FBT-exempt EV novated leases, this **may or may not be true – especially if you belong to a higher tax bracket**. 
-
-In my personal circumstances, based on a few reasonable assumptions, over 5-years the net financial position for "keeping current $25k car" is roughly similar to "selling this car and getting a $81k EV via NL and paying the balloon to own outright in the end" ([the full worked example](/costs-and-savings/ev-nl-vs-keeping-petrol-car/)). 
-
-Some people might find the even more **counterintuitive finding** that "converting to new $70k EV via NL" actually improves their 5-year net worth compared to "keeping current $40k car". 
-
-This is where FBT-exempt novated leases genuinely challenge many traditional rules of car financing. Without careful number crunching, it can be challenging to arrive at the correct conclusion. 
+With an FBT-exempt EV, especially in a higher tax bracket, it may not hold. In my own case, keeping a $25k car came out roughly level over five years with selling it for an $81k EV on a novated lease and paying the balloon to own it ([the full worked example](/costs-and-savings/ev-nl-vs-keeping-petrol-car/)). Only careful number crunching tells you which way it goes for you.
 
 ### Why this distinction matters
 
-Saving money compared to other financing methods (cash or loan) can feel like great bang for the buck. 
+A good saving against cash or a loan can still be the wrong decision if keeping your current car, or buying a much cheaper one, would cost less. Someone who "**saved $30k** by bargaining a Mercedes **from $150k down to $120k**" saved real money, yet a $40k Toyota costs far less again.
 
-However, it may not be the best overall decision if you fail to consider the alternative of simply "keeping your current car" or "buying a much cheaper ICE car". 
-
-An analogy would be someone saying they "**saved 30k** by bargaining the Mercedes **from 150k down to 120k**"; but such saving pales in comparison to simply getting a $40k Toyota. 
-
-Neither option is objectively superior. For someone who values the Mercedes, the $30k “value saving” is absolutely real; for someone focused purely on minimising total cost, the Toyota still represents the greater saving. 
-
-You need to be clear what the **benchmark** is. The [novated lease calculator](/calculator/) helps you make such benchmarking as it is written with this in mind. 
+Neither choice is wrong: for someone who values the Mercedes, the $30k saving is real; for someone minimising total cost, the Toyota wins. Just be clear which **benchmark** you are using. The [novated lease calculator](/calculator/) can compare against both.
 
 ---
 
@@ -254,5 +228,5 @@ Not because of the tax maths. Anyone in the 30% bracket, from $45,001 to $135,00
 
 Yes. Lenders either enter the lease as a liability (adding the sacrificed salary back as non-taxable income) or assess you on your reduced salary, and either way it can significantly reduce borrowing capacity — often by around twice the car’s purchase price. [A dedicated article](/special-and-policy/borrowing-capacity/) works through modelled figures from two lender servicing calculators, and explains why a five-year lease can cost less borrowing power than a car loan while a short lease can cost far more.
 
-[^1]: Novated lease companies often claim that this full amount of GST is saved; however on closer scrutiny this is not entirely true if one chooses to pay the residual value to own the vehicle outright at the end of the lease. The residual value payable includes GST, and therefore part of the initially "exempted" GST is still payable at this stage. 
+[^1]: Not all of this GST is saved if you buy the car at the end of the lease: the residual is paid including GST. See [All about residual values](/costs-and-savings/why-residual-values-matter/#what-cost-does-the-percentage-actually-apply-to).
 [^2]: A car bought by private sale has no GST in its price, so there is normally no GST saving when it is leased, unless a GST-registered dealer acts as middleman. See [the used-car GST secret](/costs-and-savings/used-car-gst-saving/).
