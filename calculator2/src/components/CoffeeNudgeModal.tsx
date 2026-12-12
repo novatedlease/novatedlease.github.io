@@ -101,8 +101,11 @@ export function CoffeeNudgeModal(props: {
             the industry's sales maths, not only those willing to pay.
           </p>
           <p>
-            It is working. Readers tell me they took the effective interest rate back to their provider, negotiated several percentage points off,
-            and saved thousands. Others understood a quote better, spotted a risk, or talked themselves out of an expensive mistake.{" "}
+            It is working. Readers tell me they took the effective interest rate back to their provider,{" "}
+            <a href="/costs-and-savings/real-example-smartleasing-22000-cheaper/" target="_blank" rel="noopener">
+              negotiated several percentage points off, and saved thousands
+            </a>
+            . Others understood a quote better, spotted a risk, or talked themselves out of an expensive mistake.{" "}
             <a href="/about/what-readers-say/" target="_blank" rel="noopener">
               Read what they say.
             </a>
