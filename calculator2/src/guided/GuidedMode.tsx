@@ -147,6 +147,7 @@ import {
   checkResidual,
   checkExtrasFinanced,
   checkBrokerageSplit,
+  checkFinancedBelowCarAndFees,
   diagnosePayment,
   type Finding,
 } from "./checks";
@@ -246,7 +247,12 @@ function findingsFor(d: GuidedDraft) {
     providerPayment: providerChecks.filter((f) => f.code !== "provider_driveaway_trap"),
     docFee: checkDocFee(moneyValue(d.docFee)),
     // While the brokerage split is unknown, its note (with the question to ask Smart) replaces the generic extras note.
-    amountFinanced: moneyValue(d.brokerage) === null && amountAboveCarAndFees(d) >= 100 ? [] : checkExtrasFinanced(financedExtrasAmount(d), extrasBoughtAnywayAmount(d)),
+    amountFinanced: [
+      ...(moneyValue(d.brokerage) === null && amountAboveCarAndFees(d) >= 100 ? [] : checkExtrasFinanced(financedExtrasAmount(d), extrasBoughtAnywayAmount(d))),
+      ...(asksAmountFinanced(d.provider)
+        ? checkFinancedBelowCarAndFees(moneyValue(d.amountFinanced), carAndFeesAmount(d), moneyValue(d.docFee), d.driveaway.estimated)
+        : []),
+    ],
     brokerage: checkBrokerageSplit(
       amountAboveCarAndFees(d),
       moneyValue(d.brokerage) !== null,
@@ -354,7 +360,7 @@ function emptyFindingMap(findings: FindingMap, editingField: string): FindingMap
 }
 
 /** Where a finding's action button should land. */
-const FIELD_SCREEN: Record<string, StepId> = { amountFinanced: "lease", brokerage: "lease" };
+const FIELD_SCREEN: Record<string, StepId> = { amountFinanced: "lease", brokerage: "lease", docFee: "lease", driveaway: "price" };
 
 const STEP_FIELDS: Partial<Record<StepId, (keyof FindingMap)[]>> = {
   quick: ["evThreshold", "mileage"],
@@ -1057,11 +1063,10 @@ function Intro({
 function QuickStep({ d, set, f }: StepPropsF) {
   return (
     <>
-      <Lead>Three rough figures are enough for an estimate.</Lead>
-      <NoteBox mb={18}>
-        We fill in the rest with typical figures and list them on the results
-        page.
-      </NoteBox>
+      <Lead>
+        Three rough figures are enough. We fill in the rest with typical figures,
+        listed on the results page.
+      </Lead>
       <MoneyInput
         field="driveaway"
         label="Approximate drive-away price"
@@ -1098,7 +1103,7 @@ function QuickStep({ d, set, f }: StepPropsF) {
         suffix="km"
         value={d.mileage}
         onChange={(m) => set("mileage", m)}
-        where="Your best estimate. The average Australian drives about 12,000 km."
+        where="The average Australian drives about 12,000 km."
         findings={f.mileage}
       />
     </>
@@ -1108,10 +1113,10 @@ function QuickStep({ d, set, f }: StepPropsF) {
 function CompareStep({ d, set }: StepProps) {
   return (
     <>
-      <Lead>Select the choice that's most realistic for you.</Lead>
       <NoteBox color="var(--nlc-warn)" mb={20}>
-        <strong>This choice matters most.</strong> The same lease can beat a car
-        loan yet lose to keeping a paid-off car. Paying cash is always shown too.
+        <strong>This choice matters most.</strong> A lease can cost less than
+        buying the same car with a loan, yet more than keeping the car you have.
+        Paying cash is always shown too.
       </NoteBox>
       <Choices
         field="compareLoan"
@@ -1140,7 +1145,6 @@ function CompareStep({ d, set }: StepProps) {
           { value: false, label: "Replace my car either way" },
         ]}
         columns={2}
-        hint="Only if keeping it is a real option, not if it's dying or already gone."
       />
     </>
   );
@@ -1165,7 +1169,6 @@ function CarStep({ d, set }: StepProps) {
             sub: "Including plug-in hybrids (PHEVs)",
           },
         ]}
-        hint="Plug-in hybrids no longer qualify for the EV FBT exemption."
       />
       <Choices
         field="vehicleCondition"
@@ -1329,7 +1332,6 @@ function PriceStep({ d, set, f }: StepPropsF) {
   const luxury = isLuxuryRange(d);
   return (
     <Side highlight={["baseValue", "driveaway"]} followAlso={["residual"]} d={d}>
-      <Lead>Two different prices from your quote. They're easy to mix up.</Lead>
       <MoneyInput
         field="baseValue"
         label="FBT base value (including GST)"
@@ -1410,7 +1412,6 @@ function LeaseStep({ d, set, f }: StepPropsF) {
       : String(d.monthsDeferred);
   return (
     <Side highlight={["term", "defer", "docFee", "financedCovers", "amountFinanced", "brokerage", "financedInsurance", "residual"]} d={d}>
-      <Lead>The finance terms from your quote.</Lead>
       <Choices
         field="leaseYears"
         label="Lease term"
@@ -1486,7 +1487,7 @@ function LeaseStep({ d, set, f }: StepPropsF) {
           label="Optional covers financed up front (if any)"
           value={d.financedCovers}
           onChange={(m) => set("financedCovers", m)}
-          where="Type each as printed and add them together. Leave blank if you have none."
+          where="Add them together. Leave blank if none."
         />
         <ProviderPointers d={d} field="financedCovers" />
       </>}
@@ -1496,7 +1497,7 @@ function LeaseStep({ d, set, f }: StepPropsF) {
           label="Total amount financed (optional)"
           value={d.amountFinanced}
           onChange={(m) => set("amountFinanced", m)}
-          where="Same terms clause: “based on a total amount financed of …”. Type it as printed."
+          where="Same terms clause: “based on a total amount financed of …”."
           findings={f.amountFinanced}
         />
         {amountAboveCarAndFees(d) >= 100 && (
@@ -1879,11 +1880,16 @@ function ProviderSelect({ d, setProvider }: { d: GuidedDraft; setProvider: (prov
   </> : guide ? <span className="gd-provider-confirm">
     We'll show you where each figure is on {articleFor(providerLabel(guide.id))} {providerLabel(guide.id)} quote.
     {guideMayHaveChanged(guide.seen) && ` Our example is from ${seenLabel(guide.seen)}.`}
-  </span> : "The company named at the top of your quote, not your employer or the car dealer.";
+  </span> : "This enables provider-specific instructions for a more accurate calculation.";
   return (
     <div className="gd-provider">
     <SelectField<ProviderId | "">
-      label="Who is your quote from? (optional)"
+      label="Who is your quote from? (Recommended)"
+      tooltip={<InfoTooltip text={<>
+        <p><strong>Beta:</strong> guidance for 33 providers. Pick the company named at the top of your quote, not your employer or the car dealer.</p>
+        <p>We manually checked each provider template and its figures. Your quote may vary, especially in its GST treatment, and give a different result.</p>
+        <p>Feedback is welcome by <a href="mailto:contact@novatedlease.guide">email</a>, on <a href="https://www.reddit.com/r/NovatedLeasingAU/" target="_blank" rel="noreferrer">r/NovatedLeasingAU</a>, or in the <a href="https://www.facebook.com/groups/602788952082399" target="_blank" rel="noreferrer">Novated Lease Q&amp;A Australia Facebook group</a>.</p>
+      </>} />}
       hint={hint}
       value={d.provider ?? ""}
       onChange={(v) => {
@@ -1898,14 +1904,6 @@ function ProviderSelect({ d, setProvider }: { d: GuidedDraft; setProvider: (prov
         { value: "other", label: providerLabel("other"), group: "All providers" },
       ]}
     />
-    <p className="gd-provider-beta">
-      <span className="gd-provider-beta__tag">Beta</span>
-      Provider guidance for 33 companies.
-      <InfoTooltip text={<>
-        <p>We manually checked each provider template and its figures. Your quote may vary, especially in its GST treatment, and give a different result.</p>
-        <p>Feedback is welcome by <a href="mailto:contact@novatedlease.guide">email</a>, on <a href="https://www.reddit.com/r/NovatedLeasingAU/" target="_blank" rel="noreferrer">r/NovatedLeasingAU</a>, or in the <a href="https://www.facebook.com/groups/602788952082399" target="_blank" rel="noreferrer">Novated Lease Q&amp;A Australia Facebook group</a>.</p>
-      </>} />
-    </p>
     {smartRelated && (
       <p className="nlc-field__hint gd-provider-note">
         Smartsalary and Smart Leasing are the same company (now “Smart”), with the same quote layout.
@@ -2763,7 +2761,6 @@ function NswQuestions({ d, set }: StepProps) {
           { value: true, label: "Yes" },
         ]}
         columns={2}
-        hint="If that's not you, answer No."
         tooltip={
           <Tip>
             NSW Health doctors and nurses must share some of their tax savings

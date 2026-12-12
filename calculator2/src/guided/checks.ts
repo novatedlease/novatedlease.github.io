@@ -45,6 +45,40 @@ export function checkExtrasFinanced(extras: number, boughtAnyway = 0, where: "fi
 }
 
 /**
+ * Smart Leasing: the printed total amount financed is BELOW what the reader's car and fee come to. Smart's
+ * total always covers the car and its fee, so the reader's figures overstate the amount financed and the
+ * rate shown is too low. Usual causes: a drive-away price from elsewhere (Smart quotes don't print one)
+ * that is higher than Smart used, or the documentation fee typed including GST. Reddit 1yf1nkg (Dec 2026):
+ * a dealer drive-away $2,021 too high plus a $605 fee gave 7.4% for a quote at about 10.5%.
+ */
+export function checkFinancedBelowCarAndFees(
+  printed: number | null,
+  carAndFees: number | null,
+  docFee: number | null,
+  driveawayFromResidual: boolean,
+): Finding[] {
+  if (printed == null || carAndFees == null || !(printed > 0)) return [];
+  const short = carAndFees - printed;
+  // The whole gap is the GST on the fee (typically $40–$70, under the general threshold): say exactly that.
+  const feeGst = !!docFee && docFee >= 220 && Math.abs(short - docFee / 11) < 5;
+  if (short < 100 && !feeGst) return [];
+  const cents = (n: number) => `$${n.toLocaleString("en-AU", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+  const lead = `Your quote's total amount financed (${cents(printed)}) is ${fmt(short)} less than the car and fee come to (${cents(carAndFees)}), so the rate shown is too low.`;
+  if (feeGst && docFee)
+    return [{ code: "financed_below_car", level: "warn", message: `${lead} That's the GST on your documentation fee: enter it without GST (${cents(docFee / GST)}).`, action: { field: "docFee", label: "Fix the documentation fee" } }];
+  return [
+    {
+      code: "financed_below_car",
+      level: "warn",
+      message: driveawayFromResidual
+        ? `${lead} Check that the documentation fee is without GST, and that the FBT base value matches your quote.`
+        : `${lead} Your drive-away price may be higher than the one Smart used. Try working it out from the residual instead, and check that the documentation fee is without GST.`,
+      action: driveawayFromResidual ? { field: "docFee", label: "Check the documentation fee" } : { field: "driveaway", label: "Work out the drive-away price" },
+    },
+  ];
+}
+
+/**
  * Smart Leasing: the amount financed sits above the car and fee, and the reader hasn't said how much of that is
  * Smart's brokerage. Brokerage is a cost of the finance; counting it as financed makes the rate look lower.
  */

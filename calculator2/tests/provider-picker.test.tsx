@@ -109,7 +109,7 @@ describe("provider picker", () => {
   test("is optional, on the first screen once the reader has a quote, and the choice is saved", () => {
     on("intro", quoteDraft());
     expect(picker().value).toBe("");
-    expect(screen.getByText(/The company named at the top of your quote/)).toBeTruthy();
+    expect(screen.getByText(/provider-specific instructions/)).toBeTruthy();
     expect(missingForStep("intro", saved()).join()).not.toMatch(/quote from/);
     fireEvent.change(picker(), { target: { value: "sgfleet" } });
     expect(saved().provider).toBe("sgfleet");
@@ -188,9 +188,8 @@ describe("provider picker", () => {
     const rest = [...picker().querySelectorAll('optgroup[label="All providers"] option')].map((o) => o.textContent);
     expect(rest.slice(0, -1)).toEqual([...rest.slice(0, -1)].sort((a, b) => a!.localeCompare(b!)));
     expect(rest.at(-1)).toBe("Other / not listed");
-    expect(screen.getByText("Beta")).toBeTruthy();
-    expect(screen.getByText(/Provider guidance for 33 companies/)).toBeTruthy();
     fireEvent.mouseEnter(screen.getByRole("button", { name: /more information/i }));
+    expect(screen.getByText(/guidance for 33 providers/)).toBeTruthy();
     expect(screen.getByText(/We manually checked each provider template/)).toBeTruthy();
     expect(screen.getByRole("link", { name: "email" }).getAttribute("href")).toBe("mailto:contact@novatedlease.guide");
   });
