@@ -132,7 +132,7 @@ Accessories and protection products can sit inside the financed total without be
 2. Look at page 1 for accessories, and at any insurance and service row for items that are ticked, crossed out or unpriced. Crossed-out and unpriced items make it hard to tell what is actually being financed.
 3. Ask for anything you did not choose to be taken out, and ask for a revised quote. A first quote is an opening offer.
 
-For a worked example, see [how one reader's first quote financed about $14,700 more than the car](/costs-and-savings/real-example-smartleasing-22000-cheaper/).
+For a worked example, see [how one reader's first quote financed about $14,800 more than the car](/costs-and-savings/real-example-smartleasing-22000-cheaper/).
 
 ---
 
@@ -180,7 +180,7 @@ Some employers calculate superannuation contributions based on **post–novated 
 
 If superannuation contributions are calculated on post-novated lease income, this can result in a **significant reduction in employer super contributions**, potentially amounting to many thousands of dollars over the life of the lease.
 
-While this practice is not common (estimated at around 5–10% based on informal polling), it represents a **non‑trivial downside risk**.
+While this practice is not common (about 5% of respondents in an informal poll), it represents a **non‑trivial downside risk**.
 
 If this applies in your case, the lost super should be incorporated into your overall cost–benefit analysis. 
 
@@ -206,7 +206,7 @@ The direction of the impact depends on the **FBT treatment** of the lease:
 
 Use [the calculator](/calculator/) to estimate changes in your **adjusted taxable income**, and assess downstream effects on repayments and subsidies before accepting a quote.
 
-See: [adjusted taxable income explained](/special-and-policy/childcare-subsidy/), and [novated leases and HECS/HELP](/special-and-policy/hecs-help/) if you have a HELP debt.
+See: [adjusted taxable income explained](/costs-and-savings/fbt-rfba-ati-explained/), [novated leases and the childcare subsidy](/special-and-policy/childcare-subsidy/), and [novated leases and HECS/HELP](/special-and-policy/hecs-help/) if you have a HELP debt.
 
 :::warning[Always check how novated lease affects your government liability and subsidy]
 You could lose thousands in subsidies, particularly under an EV (FBT‑exempt) novated lease.

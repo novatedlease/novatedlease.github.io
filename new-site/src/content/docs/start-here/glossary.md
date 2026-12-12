@@ -37,7 +37,7 @@ The mechanism used in FBT-applicable (ICE) novated leases to eliminate the emplo
 ---
 
 **EV FBT exemption**
-A legislated exemption under which eligible electric vehicles provided under a novated lease are exempt from Fringe Benefits Tax. This significantly reduces the cost of an EV novated lease compared with an ICE vehicle lease. PHEVs that were not on order before 1 April 2025 are no longer eligible. A phased wind-back was announced in May 2026 and included in the Tax Reform No. 4 Bill introduced in October 2026. **The bill is not yet law.** If enacted in its current form, new commitments from 1 April 2027 would get a 100% or 25% FBT discount instead, depending on value and date. See [EV vs ICE novated leases compared](/start-here/ev-vs-ice-compared/) and [EV FBT exemption wind-back](/special-and-policy/ev-fbt-exemption-phase-out-budget-2026/).
+A legislated exemption under which eligible electric vehicles provided under a novated lease are exempt from Fringe Benefits Tax. This significantly reduces the cost of an EV novated lease compared with an ICE vehicle lease. PHEVs that were not on order before 1 April 2025 are no longer eligible. A phased wind-back was announced in May 2026. :billstatus If enacted in its current form, new commitments from 1 April 2027 would get a 100% or 25% FBT discount instead, depending on value and date. See [EV vs ICE novated leases compared](/start-here/ev-vs-ice-compared/) and [EV FBT exemption wind-back](/special-and-policy/ev-fbt-exemption-phase-out-budget-2026/).
 
 ---
 
@@ -87,7 +87,7 @@ Internal Combustion Engine vehicle — a conventional petrol or diesel car. ICE 
 ---
 
 **LCT — Luxury Car Tax**
-A tax applied to vehicles with a GST-inclusive value above a threshold set by the ATO each year ($91,387 for FY 2024–25 and 2025–26; $91,661 from 1 July 2026 for fuel-efficient vehicles; lower for other vehicles). EVs above the LCT threshold lose the FBT-exemption status.
+A tax applied to vehicles with a GST-inclusive value above a threshold set by the ATO each year ($91,661 for fuel-efficient vehicles in 2026–27; lower for other vehicles). EVs above the LCT threshold lose the FBT-exemption status. See [LCT threshold and the FBT exemption](/special-and-policy/lct-threshold-fbt-exemption/).
 
 ---
 

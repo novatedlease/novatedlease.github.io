@@ -145,7 +145,7 @@ Theoretical savings must always be balanced against:
 
 - higher downside risk in redundancy or early termination,
 - [vehicle write-off scenarios](/risks/how-bad-can-early-termination-get/#example-2-insufficiently-insured-vehicle-write-off-at-2-year-1-month),
-- policy risk (e.g. [FBT exemption review](/special-and-policy/ev-fbt-exemption-review-timing/)),
+- policy risk (e.g. the [EV FBT exemption wind-back](/special-and-policy/ev-fbt-exemption-phase-out-budget-2026/)),
 - career flexibility, 
 - [borrowing capacity impact](/special-and-policy/borrowing-capacity/) etc. 
 
@@ -204,12 +204,12 @@ That exposure is cheap **only while those conditions hold**. However the same ex
 ### Policy risk: the FBT-exemption wind-back
 
 :::warning[Review concluded; bill introduced]
-The legislated review of the EV FBT exemption has concluded. The treasurer announced a phased wind-back in May 2026; a bill was introduced in October and remains before Parliament as checked on 17 November 2026. See the [full wind-back article](/special-and-policy/ev-fbt-exemption-phase-out-budget-2026/) for the proposed rules.
+The legislated review of the EV FBT exemption has concluded. The treasurer announced a phased wind-back in May 2026. :billstatus See the [full wind-back article](/special-and-policy/ev-fbt-exemption-phase-out-budget-2026/) for the proposed rules.
 :::
 
 Lease length also determines how exposed you are to **policy change risk**.
 
-The EV FBT exemption was [subject to a formal legislative review](/special-and-policy/ev-fbt-exemption-review-timing/) (to be completed within the 18-month period of 1/1/2026 to 1/7/2027). [^1] That review has now concluded with the May 2026 Budget announcement. The introduced bill proposes a partial wind-back:
+The EV FBT exemption was subject to a formal legislative review, which concluded with the May 2026 Budget announcement. The introduced bill proposes a partial wind-back:
 
 - **leases committed to before 1 April 2027** on eligible vehicles remain grandfathered until that commitment ends,
 - **eligible new leases from 1 April 2027** get a 100% FBT discount for cars up to $75,000, or a 25% discount above $75,000 up to the fuel-efficient LCT threshold, and
@@ -221,8 +221,6 @@ This matters for lease structure:
 - a 1 + 1 + 1 + 1 structure exposes each renewal to the new rules on renewal.
 
 <span class="draft-tag">Proposed</span> Under the introduced bill's default rule, a renewal, refinance, change of term or residual, or a **change of employer** (even within the same corporate group) can create a new commitment, moving the car onto the rules then in force. The bill also allows the Minister to preserve earlier treatment in additional circumstances by legislative instrument until 1 April 2032; no such protection is assumed here. If you committed before 1 April 2027 and stay with the same employer on the same terms, the earlier treatment continues until that commitment ends. See [what ends your grandfathering](/special-and-policy/ev-fbt-exemption-phase-out-budget-2026/#what-ends-your-grandfathering).
-
-[^1]: It is not clear whether the review would last the entire duration. Therefore it is theoretically possible for the review process to be completed within 2026 itself and recommendation to terminate (for example) to be tabled to parliament prior to 2027.
 
 ---
 
@@ -245,7 +243,7 @@ Longer leases concentrate more value inside this at-risk structure earlier.
 
 Shorter initial leases materially limit the size of that exposure.
 
-(For a detailed discussion of the **risk-mitigation strategy**, see the [early termination](/risks/early-termination/) page.)
+(For the **risk-mitigation strategies**, see [risk mitigation strategies for early termination](/risks/risk-mitigation/).)
 
 ---
 
@@ -254,7 +252,7 @@ Shorter initial leases materially limit the size of that exposure.
 A common intuition is that:
 
 - paying more earlier must reduce total interest over the car's lifetime.
-- "you get more "tax benefit in the first year! 
+- "you get more tax benefit in the first year!"
 
 This is only half the story.
 

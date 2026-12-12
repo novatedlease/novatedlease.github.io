@@ -15,6 +15,10 @@ In 2023, I sold my four-year-old Mazda 6 (worth $25,000 at the time) for a Tesla
 
 This is neither a typo nor mental gymnastics. 
 
+:::warning[Not repeatable for new leases from April 2027]
+This lease was committed in 2023 under the current EV FBT exemption. Under the proposed [wind-back](/special-and-policy/ev-fbt-exemption-phase-out-budget-2026/), a car above $75,000 committed from 1 April 2027 would get only a 25% FBT discount, and the same comparison would come out far worse. Cars up to $75,000 keep the full benefit until 31 March 2029.
+:::
+
 ---
 
 ## My situation
@@ -42,7 +46,7 @@ I was driving a four-year-old Mazda 6 and considering whether to lease a Tesla M
 | Insurance | $1,300 | $1,000 |
 | Management fees | $516.88 | — |
 
-*Fuel modelled at $1.75/L — petrol has since climbed to around $2.30/L in many parts of Australia following the 2026 oil crisis, which makes the EV comparison even more favourable today.*
+*Fuel modelled at $1.75/L — petrol has since climbed to around $2.30/L in many parts of Australia (May 2026) following the 2026 oil crisis, which makes the EV comparison even more favourable today.*
 
 ---
 
@@ -79,7 +83,7 @@ The calculator's "NL vs Keeping Current Car" comparison breaks down the five-yea
 | Home loan interest | NL ties up less of your offset cash → **$4,369 better** |
 | **Net outcome** | **NL is $1,216 better** |
 
-To put this in plain terms: yes, the Tesla costs more to lease month-to-month than the Mazda costs to run. But the Mazda is simultaneously losing value (from $25,000 down to an estimated $14,000 in five years), and petrol adds up to over $2,300 per year at the modelled price — over $3,100 at today's pump price. Once you account for those factors, the overall financial position is essentially a wash.
+To put this in plain terms: yes, the Tesla costs more to lease month-to-month than the Mazda costs to run. But the Mazda is simultaneously losing value (from $25,000 down to an estimated $14,000 in five years), and petrol adds up to over $2,300 per year at the modelled price — over $3,100 at the May 2026 pump price. Once you account for those factors, the overall financial position is essentially a wash.
 
 > **Why the cashflow looks worse for NL:** The NL cashflow figure includes the $25,000 you receive from selling the Mazda today, which reduces your net outflow. But even with this credit, the Tesla's lease payments, residual value and running costs exceed what you'd spend just to run the Mazda. The asset value difference at the end is what tips the balance.
 
@@ -99,7 +103,7 @@ The Mazda losing $11,000 in value over five years is a real cost that's easy to 
 
 **3. Fuel has become a significant expense while electricity is cheaper and more stable**
 
-At $1.75/L, petrol already costs over $2,300/year for 15,000 km at 9 L/100 km. At the current pump price of around $2.30/L — with no clear sign of a quick return to pre-crisis levels — that rises to over $3,100/year. Electricity for the Tesla costs around $371/year at a blended $0.15/kWh. In practice, my charging costs are likely lower still, given solar panels at home, free public chargers, and an off-peak tariff of $0.08/kWh when charging at midday.
+At $1.75/L, petrol already costs over $2,300/year for 15,000 km at 9 L/100 km. At $2.30/L it rises to over $3,100/year. Electricity for the Tesla costs around $371/year at a blended $0.15/kWh. In practice, my charging costs are likely lower still, given solar panels at home, free public chargers, and an off-peak tariff of $0.08/kWh when charging at midday.
 
 **4. EVs have very low maintenance costs**
 
@@ -169,6 +173,6 @@ If the numbers come out substantially negative for NL, you have your answer too.
 - Always run the full scenario for your own situation before drawing conclusions.
 - **With fuel prices rising and EV prices falling, this comparison is increasingly worth running. Used EV makes the case of NL even stronger.**
 
-[^1]: 9.0 L/100 km × 15,000 km × $1.75/L = $2,362.50. At the current ~$2.30/L pump price this rises to ~$3,105/year.
+[^1]: 9.0 L/100 km × 15,000 km × $1.75/L = $2,362.50. At $2.30/L this rises to ~$3,105/year.
 
 [^2]: Neither figure includes a tyre replacement budget, which would affect both cars. The net impact is small, and tyre costs within an NL are paid with pre-tax dollars, so the EV's effective cost would remain lower.

@@ -19,7 +19,7 @@ Under a *typical* novated lease arrangement, this GST should **not be a real cos
 
 But that assumption is not universally true.
 
-When GST savings are not passed on, **every running cost becomes about 10% more expensive than it needs to be**, quietly eroding the benefit of the novated lease.
+When GST savings are not passed on, **most running costs (fuel, servicing, tyres and insurance) become about 10% more expensive than they need to be**, quietly eroding the benefit of the novated lease.
 
 ---
 
@@ -81,7 +81,7 @@ That is a **10% increase in effective cost**, purely because the GST credit was 
 
 Failing to pass on GST credits means:
 
-- **all running costs become 10% more expensive** than they should be,
+- **most running costs become 10% more expensive** than they should be (registration and CTP carry no GST),
 - every fuel fill, service, tyre replacement, and insurance premium is affected,
 - the cumulative impact over a multi-year lease can be material.
 

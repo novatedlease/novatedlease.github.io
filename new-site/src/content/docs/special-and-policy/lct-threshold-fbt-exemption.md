@@ -68,7 +68,7 @@ For a car supplied or imported **before 1 July 2025**, the old ≤ 7L/100km defi
 
 This is the critical link: under the [*Treasury Laws Amendment (Electric Car Discount) Act 2022*](https://www.legislation.gov.au/C2022A00086), a car is only eligible for the FBT exemption if — among other conditions — **LCT has never been payable**. 
 
-In plain terms: **if the car costs more than the LCT threshold, it is ineligible for the FBT exemption**, and the entire novated lease pre-tax saving disappears.
+In plain terms: **if the car costs more than the LCT threshold, it is ineligible for the FBT exemption**, and much of the novated lease saving disappears (see [below](#can-i-still-fund-an-ev-above-the-lct-threshold-on-a-novated-lease)).
 
 The relevant "cost" is the car's FBT **base value** — its GST-inclusive purchase price including accessories and delivery charges, but excluding registration and stamp duty. Crucially, the eligibility condition is that **LCT has never been payable** on that car at any point in its history, not merely that its current price sits below the threshold. A used EV that attracted LCT when sold new remains permanently ineligible, even if its resale price has since fallen below the threshold.
 
@@ -180,7 +180,7 @@ The measure is currently expected to take effect from **1 July 2027** at the ear
 
 
 :::warning[EV FBT exemption wind-back: bill introduced]
-On 4 May 2026, the treasurer announced a phased wind-back of the EV FBT exemption. The Tax Reform No. 4 Bill was introduced in October and is **not yet law**. Under the bill, the fuel-efficient LCT threshold remains the eligibility ceiling for the proposed FBT discounts; new commitments from 1 April 2029 no longer receive the full discount. Qualifying earlier commitments retain their earlier treatment under the default rule, subject to any later ministerial instrument.
+On 4 May 2026, the treasurer announced a phased wind-back of the EV FBT exemption. :billstatus Under the bill, the fuel-efficient LCT threshold remains the eligibility ceiling for the proposed FBT discounts; new commitments from 1 April 2029 no longer receive the full discount. Qualifying earlier commitments retain their earlier treatment under the default rule, subject to any later ministerial instrument.
 
 <span class="draft-tag">Proposed</span> The introduced bill ties the ceiling to the *fuel-efficient car* limit for the financial year in which the employer first holds the car as lessee. If a separate $120,000 zero-emission category is legislated, it would not obviously raise this ceiling; that is my reading of the bill rather than something it states.
 
@@ -203,4 +203,4 @@ See the [full announcement breakdown](/special-and-policy/ev-fbt-exemption-phase
 
 ---
 
-*Last updated: July 2026. ABS CPI data source: Catalogue 6401.0, Table 18. Legislative references: [ANTS(LCT)A 1999](https://www.legislation.gov.au/C2004A00463/latest/text) s 25-1; [ITAA 1997](https://www.legislation.gov.au/C2004A05138) Subdivision 960-M.*
+*ABS CPI data source: Catalogue 6401.0, Table 18. Legislative references: [ANTS(LCT)A 1999](https://www.legislation.gov.au/C2004A00463/latest/text) s 25-1; [ITAA 1997](https://www.legislation.gov.au/C2004A05138) Subdivision 960-M.*

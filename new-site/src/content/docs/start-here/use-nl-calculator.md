@@ -210,7 +210,7 @@ While the Summary and Details tabs analyse **one scenario at a time**, the **Com
 
 ## Important Tips and Common Pitfalls
 
-- Lease payments are **not automatically generated** — always enter a real quote or realistic estimate.
+- In Advanced mode, the lease payment is **not generated for you**: enter your quote's figure, or use the effective-rate buttons to set a realistic estimate.
 - The estimated market value at lease end materially affects results — use a realistic assumption.
 - Always include **all income sources and any pre-existing deductions** when entering taxable income.
 

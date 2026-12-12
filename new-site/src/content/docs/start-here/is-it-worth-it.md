@@ -39,8 +39,9 @@ It varies widely with your income, the car and what you compare it against, so t
 
 5. **Fringe Benefits Tax (FBT) exemption for eligible EVs**  
 
-    - No FBT applies to eligible EVs below the luxury car tax threshold ($91,387 for FY 2024‑25 and 2025‑26; rising to $91,661 from 1 July 2026).  
+    - No FBT applies to eligible EVs below the [luxury car tax threshold](/special-and-policy/lct-threshold-fbt-exemption/) ($91,661 for 2026‑27).  
     - Note that PHEV FBT exemption ended on 1 April 2025.
+    - The exemption is [being wound back](/special-and-policy/ev-fbt-exemption-phase-out-budget-2026/) for new leases from 1 April 2027 (the bill is not yet law).
 
 6. **Lease interest offset by other savings**  
 
@@ -102,7 +103,7 @@ A novated lease tends to be more favourable if you:
   avoiding a large upfront cash payment can save substantial home-loan interest at today’s rates
 
 - **do not need to borrow heavily during the lease term**  
-  novated leases significantly reduce borrowing capacity — [modelling through two lender servicing calculators](/special-and-policy/borrowing-capacity/) put the cost of a five-year lease on a ~$61k EV at $105,000 to $130,000 of borrowing power on a $130,000 income
+  novated leases significantly reduce borrowing capacity — [modelling through two lender servicing calculators](/special-and-policy/borrowing-capacity/) put the cost of a five-year lease on a ~$61k EV at $105,000 to $122,000 of borrowing power on a $130,000 income
 
 - **have considered [the impact on government subsidies](/costs-and-savings/fbt-rfba-ati-explained/)**  
   childcare subsidy, HECS/HELP repayments, Division 293 tax, etc, can all be affected via reportable fringe benefits. (This impact is primarily relevant for FBT-exempt EV novated leases; ICE novated leases typically do not worsen eligibility for most government subsidies.)
@@ -243,15 +244,15 @@ Sometimes. They are more likely to be worth it for higher income earners with st
 
 ### Is a novated car lease worth it for an EV?
 
-EV novated leases are often more competitive than petrol or diesel vehicles because of the FBT exemption. That said, reportable fringe benefits can affect HECS/HELP repayments, childcare subsidy, and other income-tested thresholds.
+EV novated leases are often more competitive than petrol or diesel vehicles because of the FBT exemption. Under the proposed [wind-back](/special-and-policy/ev-fbt-exemption-phase-out-budget-2026/), new leases from 1 April 2027 keep the full benefit only for cars up to $75,000, and from April 2029 only a 25% discount. That said, reportable fringe benefits can affect HECS/HELP repayments, childcare subsidy, and other income-tested thresholds.
 
 ### Is novated leasing worth it for low income earners?
 
-Generally less so. The effective tax benefit is smaller at lower marginal tax rates, while the structural risks (job change, early termination, write‑off) remain.
+Not because of the tax maths. Anyone in the 30% bracket, from $45,001 to $135,000, gets the same 32% discount on each pre-tax dollar, so a $70,000 earner saves as much per dollar as a $130,000 earner ([the "$70k is too low" myth](/costs-and-savings/low-income-novated-lease-savings/)). The reasons for extra caution at lower incomes are smaller financial buffers, less job security and less room to pay the residual.
 
 ### Does a novated lease affect borrowing capacity?
 
 Yes. Lenders either enter the lease as a liability (adding the sacrificed salary back as non-taxable income) or assess you on your reduced salary, and either way it can significantly reduce borrowing capacity — often by around twice the car’s purchase price. [A dedicated article](/special-and-policy/borrowing-capacity/) works through modelled figures from two lender servicing calculators, and explains why a five-year lease can cost less borrowing power than a car loan while a short lease can cost far more.
 
 [^1]: Novated lease companies often claim that this full amount of GST is saved; however on closer scrutiny this is not entirely true if one chooses to pay the residual value to own the vehicle outright at the end of the lease. The residual value payable includes GST, and therefore part of the initially "exempted" GST is still payable at this stage. 
-[^2]: If one purchases a car via private sale, as there is no GST component on the car purchase price, one does not get any GST saving when this car is leased.
+[^2]: A car bought by private sale has no GST in its price, so there is normally no GST saving when it is leased, unless a GST-registered dealer acts as middleman. See [the used-car GST secret](/costs-and-savings/used-car-gst-saving/).

@@ -54,6 +54,7 @@ import { NOT_ANSWERED, carText, longDate, residualAsTyped, termText } from "./an
 import { NextSteps } from "../components/NextSteps";
 import { trackEvent, trackOncePerSession } from "../utils/analytics";
 import { copyShareLink } from "../utils/shareLink";
+import { articleForPct } from "../utils/format";
 import { formatForumSummary } from "./forumSummary";
 import { summaryFigures } from "../components/summaryFigures";
 import { SG_RATE, superShortfallOverLease, takeHomeReductionPerFn } from "../components/payImpact";
@@ -3193,7 +3194,7 @@ function ReviewStep({
           [
             "Effective interest rate",
             diag?.rate != null
-              ? `${(diag.rate * 100).toFixed(2)}%${asIfRate != null ? ` (GST not passed on: you pay what a ${(asIfRate * 100).toFixed(2)}% lease costs elsewhere)` : ""}`
+              ? `${(diag.rate * 100).toFixed(2)}%${asIfRate != null ? ` (GST not passed on: you pay what ${articleForPct(asIfRate)} ${(asIfRate * 100).toFixed(2)}% lease costs elsewhere)` : ""}`
               : "Needs the payment and lease answers",
             "payment",
           ],
@@ -3786,7 +3787,7 @@ function ResultHeadline({
           {approx ? "Assumed effective interest rate" : "Effective interest rate"}: {ratePct.toFixed(1)}%
           {!approx && asIfRate !== null && (
             <>
-              {" "}· GST not passed on: you pay what a {(asIfRate * 100).toFixed(1)}% lease costs elsewhere{" "}
+              {" "}· GST not passed on: you pay what {articleForPct(asIfRate)} {(asIfRate * 100).toFixed(1)}% lease costs elsewhere{" "}
               <Tip width={360}>
                 {ratePct.toFixed(1)}% is the rate the lender charges. Your employer doesn’t pass on the GST
                 saving, so you also pay the GST on each finance payment. Someone whose employer does pass

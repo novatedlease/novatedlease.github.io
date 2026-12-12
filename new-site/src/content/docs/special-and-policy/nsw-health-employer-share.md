@@ -135,7 +135,7 @@ What it means in the context of novated lease:
 
 - Employees face **higher effective lease costs**
 - Packaging companies remain profitable
-- The [impact on adjusted taxable income](/special-and-policy/childcare-subsidy/) (and hence subsidy and liability) remains the same as the case without NSW Health taking the benefit!
+- The [impact on adjusted taxable income](/costs-and-savings/fbt-rfba-ati-explained/) (and hence subsidy and liability) remains the same as the case without NSW Health taking the benefit!
 
 While people on higher marginal tax brackets may still potentially derive net profit, for people on 30+2% marginal rate, it is possible for the net economical impact to be near zero once everything is accounted for. 
 

@@ -85,7 +85,6 @@ export const navigation: NavEntry[] = [
     items: [
       { label: 'Overview', href: '/special-and-policy/' },
       { label: 'EV FBT wind-back — 2026 Budget', href: '/special-and-policy/ev-fbt-exemption-phase-out-budget-2026/', heading: 'EV FBT Exemption' },
-      { label: 'EV FBT exemption review timing', href: '/special-and-policy/ev-fbt-exemption-review-timing/' },
       { label: 'LCT threshold & FBT exemption', href: '/special-and-policy/lct-threshold-fbt-exemption/' },
       { label: "Don't double-count the NFP FBT cap", href: '/special-and-policy/fbt-exemption-double-counting/', heading: 'FBT & Salary Packaging Caps' },
       { label: 'NSW Health "Employer Share"', href: '/special-and-policy/nsw-health-employer-share/' },

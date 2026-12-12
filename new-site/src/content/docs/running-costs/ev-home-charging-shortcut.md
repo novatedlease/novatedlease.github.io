@@ -30,7 +30,6 @@ Examples on this page use the updated **5.47c/km** rate unless otherwise noted.
 Under **PCG 2024/2**, the ATO allows EV owners to claim **home charging costs** at a flat rate of:
 
 > **5.47 cents per kilometre driven** (from 1 April 2026)
-> Previously: 4.2 cents per kilometre (to 31 March 2026)
 
 This applies to **home charging**, and it is:
 
@@ -123,7 +122,7 @@ As discussed above, you:
 
 - record odometer readings,
 - calculate the distance driven,
-- claim 5.47c/km for that distance (4.2c/km for FBT years ending before 1 April 2026).
+- claim 5.47c/km for that distance.
 
 If you choose this approach, you can't claim any commercial charger cost that you have incurred. 
 
@@ -153,7 +152,7 @@ You can do this **only if**:
 
 The method works like this:
 
-- home charging distance → claimed at **5.47c/km** (pro-rated based on charging ratio; 4.2c/km for FBT years ending before 1 April 2026),
+- home charging distance → claimed at **5.47c/km** (pro-rated based on charging ratio),
 - commercial charging → claimed using **actual invoices**.
 
 The home charging to commercial charging ratio is derived from the energy split (kWh charged at home as a proportion of total charging).
@@ -185,7 +184,7 @@ The mixed method requires your car (or charger) to reliably report kWh charged a
 
 **Mercedes-EQ (Mercedes me app) — workable, but requires setup.** The app can track home charging kWh if you register a compatible wallbox as "My charging station," and public sessions if you use the MB.CHARGE Public service. Both conditions must be met simultaneously. No CSV export has been confirmed, but session history is viewable in-app.
 
-**Most other brands — not useful on their own:**
+**Most other brands — not useful on their own** (app features checked June 2026):
 
 | Brand | App | Limitation |
 |---|---|---|

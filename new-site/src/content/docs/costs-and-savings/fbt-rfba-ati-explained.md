@@ -60,7 +60,7 @@ For eligible electric vehicles:
 - the **car benefit itself is [exempt from FBT](https://www.ato.gov.au/businesses-and-organisations/hiring-and-paying-your-workers/fringe-benefits-tax/types-of-fringe-benefits/fbt-on-cars-other-vehicles-parking-and-tolls/electric-cars-exemption)**
 
 :::warning[This exemption is being wound back]
-The treasurer announced a staged wind-back on 4 May 2026; the Tax Reform No. 4 Bill was introduced in October and is **not yet law**. Under the bill's default rule, qualifying pre-April-2027 commitments retain their earlier treatment until that commitment ends, subject to any future ministerial instrument. For new commitments from April 2027, the bill proposes a 100% or 25% FBT discount depending on value and date. A car on the 25% tier can still carry a reduced reportable fringe benefits amount; proposed subsection 135Q(4A) also addresses the calculation for employees of certain institutions. See [the 25% tier and reportable fringe benefits](/special-and-policy/ev-fbt-exemption-phase-out-budget-2026/#the-25-tier-and-your-reportable-fringe-benefits).
+The treasurer announced a staged wind-back on 4 May 2026; the bill is **not yet law**. :billstatus Under the bill's default rule, qualifying pre-April-2027 commitments retain their earlier treatment until that commitment ends, subject to any future ministerial instrument. For new commitments from April 2027, the bill proposes a 100% or 25% FBT discount depending on value and date. A car on the 25% tier can still carry a reduced reportable fringe benefits amount; proposed subsection 135Q(4A) also addresses the calculation for employees of certain institutions. See [the 25% tier and reportable fringe benefits](/special-and-policy/ev-fbt-exemption-phase-out-budget-2026/#the-25-tier-and-your-reportable-fringe-benefits).
 :::
 
 This exemption dramatically [reduces the cost](/start-here/ev-vs-ice-compared/) of a novated lease because:
@@ -234,7 +234,7 @@ These are general tendencies rather than universal rules. The actual outcome dep
 
 ## Read more
 
-There is an additional [in-depth article on adjusted taxable income](/special-and-policy/childcare-subsidy/), which includes numerical examples as well as a special rule for childcare subsidy for public hospital or public benevolent institution employees. 
+The [childcare subsidy article](/special-and-policy/childcare-subsidy/) works through a numerical example, including the special rule for public hospital and public benevolent institution employees. 
 
 If you have a HELP/HECS debt, read [novated leases and HECS/HELP](/special-and-policy/hecs-help/): payroll withholds HELP on your reduced salary, so the extra repayment usually arrives as a bill at tax time.
 

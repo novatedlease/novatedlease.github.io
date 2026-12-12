@@ -122,7 +122,7 @@ For a Smart Leasing quote of $600/fortnight on a 5-year lease, this is roughly 2
 
 ## Key takeaway
 
-> Smart Leasing and MillarX quote a regular payment derived across the full lease term, but part of that payment funds a running-cost reserve rather than the financier. Entering the quoted figure directly overstates the finance cost and inflates the effective interest rate. Use the **"Smart / MillarX?"** adjustment tool in the calculator's finance input to scale the figure correctly before comparing rates or modelling outcomes.
+> Smart Leasing and MillarX quote a regular payment derived across the full lease term, but part of that payment funds a running-cost reserve rather than the financier. Entering the quoted figure directly overstates the finance cost and inflates the effective interest rate. Use the **"Smart Leasing / MillarX customer?"** adjustment tool in the calculator's finance input to scale the figure correctly before comparing rates or modelling outcomes.
 
 ---
 

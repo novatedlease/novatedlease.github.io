@@ -47,10 +47,10 @@ The result is that outcomes can differ substantially depending on:
 
 The articles in this section focus on the most important non-obvious interactions:
 
-- **[How a novated lease affects home loan borrowing capacity](/special-and-policy/borrowing-capacity/)** *(New — 22 September 2026)*  
+- **[How a novated lease affects home loan borrowing capacity](/special-and-policy/borrowing-capacity/)**  
   Modelling contributed by a mortgage broker, run through the Bankwest and Macquarie servicing calculators: what an EV lease, an ICE lease and a plain car loan each cost you in borrowing power, and why the *way a lender enters the lease* swings the answer by more than anything the borrower controls.
 
-- **[Novated leases and HECS/HELP](/special-and-policy/hecs-help/)** *(New — 13 October 2026)*  
+- **[Novated leases and HECS/HELP](/special-and-policy/hecs-help/)**  
   With an EV lease, payroll withholds HELP on your reduced salary, but the ATO assesses it on repayment income including RFBA. Why your payslip looks better than your quote, why a bill follows at tax time, and how big it will be.
 
 - **[Adjusted taxable income and childcare subsidy](/special-and-policy/childcare-subsidy/)**  
@@ -65,11 +65,8 @@ The articles in this section focus on the most important non-obvious interaction
 - **[NSW Health's Employer Share policy](/special-and-policy/nsw-health-employer-share/)**  
   For some NSW Health employees (especially doctors and nurses), there is a blanket policy requiring staff to “share” their tax savings from all salary packaging arrangements, including novated leases. This substantially reduces the net benefit they can achieve.
 
-- **[EV FBT exemption wind-back — 2026 Budget announcement explained](/special-and-policy/ev-fbt-exemption-phase-out-budget-2026/)** *(Updated November 2026 for the introduced bill)*
+- **[EV FBT exemption wind-back — 2026 Budget announcement explained](/special-and-policy/ev-fbt-exemption-phase-out-budget-2026/)**  
   The phased wind-back proposed in Schedule 5 of the Tax Reform No. 4 Bill (**not yet law**): default grandfathering and possible ministerial exceptions, the 100% and 25% FBT discounts, used EV eligibility and the financial impact.
-
-- **[EV FBT exemption review timing](/special-and-policy/ev-fbt-exemption-review-timing/)**  
-  The EV FBT exemption was subject to a formal legislative review — which has now concluded with the May 2026 Budget announcement. This article covers the original review clause and the policy risk considerations for different lease structures. See also the [2026 Budget announcement article](/special-and-policy/ev-fbt-exemption-phase-out-budget-2026/) for the confirmed outcome.
 
 - **[LCT threshold & FBT exemption](/special-and-policy/lct-threshold-fbt-exemption/)**  
   The Luxury Car Tax threshold is the hard price ceiling for FBT exemption eligibility — if a car's base value exceeds it, the exemption is lost entirely. This page explains what the threshold is, why it matters, how it is recalculated each year using a legislated CPI formula, and what is changing: a new $120,000 ZEV-only threshold is expected from 1 July 2027 under the Australia–EU Free Trade Agreement.

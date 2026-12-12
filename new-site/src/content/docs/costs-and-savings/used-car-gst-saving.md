@@ -104,7 +104,7 @@ From the buyer's side, the win is just as clean: the lease is now written on **$
 From the seller's side, the win is structural rather than monetary: the same trick brings novated-lease buyers back into your market — to them, your car is now ~9% cheaper in effective terms — while you still net essentially your private-sale price.
 
 :::info[Modelling this in the calculator]
-To model this scenario in the [novated lease calculator](/calculator/), choose **"Used car – dealer sale"** under **"Vehicle condition"** — that switches the lease base to the GST-exclusive figure to reflect the recovered credit.
+To model this scenario in the [novated lease calculator](/calculator/), choose **"Used – dealer sale"** under **"Vehicle condition"** — that switches the lease base to the GST-exclusive figure to reflect the recovered credit.
 :::
 
 ---

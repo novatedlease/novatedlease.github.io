@@ -288,7 +288,7 @@ The reason is the **[Employee Contribution Method](/start-here/glossary/)**: $41
 
 ### 5. Higher incomes dilute the effect, but do not remove it
 
-At $130,000, the 9% EV lease costs 15.5% of Bankwest capacity. At $300,000, the same lease costs 5.7%. Two things are at work. The higher earner's larger tax saving means the same pre-tax deduction takes fewer after-tax dollars out of their pay, and what it does take is a much smaller share of a much larger surplus. This is consistent with [how novated lease benefits generally scale with income](/costs-and-savings/low-income-novated-lease-savings/).
+At $130,000, the 9% EV lease costs 15.5% of Bankwest capacity. At $300,000, the same lease costs 5.7%. Two things are at work. The higher earner's larger tax saving means the same pre-tax deduction takes fewer after-tax dollars out of their pay, and what it does take is a much smaller share of a much larger surplus. The [discount from paying pre-tax](/start-here/what-is-novated-lease/#why-spending-pre-tax-money-is-functionally-a-discount) also steps up with each tax bracket.
 
 ### 6. Paying cash is still best for servicing, but it comes out of your deposit
 

@@ -142,4 +142,4 @@ Rather than advertising tax saving, the calculator aims to show users:
 - what assets and liabilities they hold 
 - how sensitive outcomes are to assumptions such as interest rates, income levels, and impact on subsidy, super etc. 
 
-The web-based version is not an endpoint, but the latest iteration of an ongoing attempt to make novated leasing analysis more transparent and grounded in real financial outcomes. Alongside the calculator, the site now also offers a [pre-signing checklist](/tools/checklist/) and a [BYO employer checker](/tools/byo-employer-check/).
+The web-based version is not an endpoint, but the latest iteration of an ongoing attempt to make novated leasing analysis more transparent and grounded in real financial outcomes. Alongside the calculator, the site now also offers a [pre-signing checklist](/tools/checklist/), a [BYO employer checker](/tools/byo-employer-check/), [provider quote guides](/start-here/provider-quote-guides/), a [study of 833 real quotes](/costs-and-savings/novated-lease-interest-rates-reddit-quotes/) and a [quote lookup](/tools/quote-lookup/) to compare yours with them.

@@ -5,7 +5,7 @@ title: "Novated Lease 'Tax Savings' Exposed: A $21,320 Claim That Was a $5,591 L
 description: "A real novated lease quote advertised $21,320 in savings. Worked through line by line against paying cash and a car loan, it was a $5,591 net loss. How the tax-saved figure is constructed, what it leaves out, and how to check your own quote."
 ---
 
-# Real-life example: How a marketed "$21,320 savings" result in a $5,591 net loss
+# Real-life example: How a marketed "$21,320 savings" results in a $5,591 net loss
 
 ---
 

@@ -25,6 +25,10 @@ All of these strategies involve trade-offs. None of them eliminate risk entirely
 
 If job security is a concern, one practical risk‑mitigation strategy is to avoid committing to a long lease upfront, and instead consider structures such as **1 + 4 years** (or similar).
 
+:::warning[The EV FBT wind-back changes this for EVs]
+Under the proposed [wind-back](/special-and-policy/ev-fbt-exemption-phase-out-budget-2026/), extending a lease counts as a **new commitment**. An EV lease committed before 1 April 2027 and extended after that date moves onto the new rules at the extension: a 100% discount only for cars up to $75,000 until 31 March 2029, and only a 25% discount after that. A single 5-year commitment made before April 2027 keeps the current exemption for its whole term. The bill is not yet law.
+:::
+
 One of the biggest caveats of a novated lease is the **outsized payout** required if the lease has to be terminated prematurely, as discussed earlier.
 
 Understanding why 1 + 4 helps requires understanding how residual values behave.
@@ -103,6 +107,7 @@ In most cases, this means that even in a worst‑case early‑termination scenar
 The downside of shorter initial terms is straightforward:
 
 - higher repayments in the first year
+- often a higher effective interest rate on the 1-year lease, because many providers charge a fixed dollar brokerage that weighs more on a short term ([why](/costs-and-savings/effective-interest-rate-short-leases-cheaper-cars/)), plus a second set of fees at the extension
 
 The upside is:
 
@@ -110,7 +115,7 @@ The upside is:
 
 For people without iron‑clad job security, this could be a sensible trade.
 
-**Important:** This is only one aspect of the broader trade-off between a single long lease and multiple shorter leases, which is discussed in more depth [elsewhere in this guide](/risks/lease-length-and-risk/). Note that the EV FBT exemption review has now concluded — the May 2026 Budget announced a phased wind-back of the exemption for new leases from April 2027. See the [wind-back announcement](/special-and-policy/ev-fbt-exemption-phase-out-budget-2026/) for how this affects the lease structure decision.
+This is only one aspect of the broader trade-off between a single long lease and multiple shorter leases, which is discussed in more depth in [choosing the right lease length](/risks/lease-length-and-risk/).
 
 ---
 

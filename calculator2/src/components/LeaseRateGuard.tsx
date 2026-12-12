@@ -10,6 +10,7 @@ import { InfoTooltip } from "./ui/InfoTooltip";
 import { LeaseAdjustModal } from "./LeaseAdjustModal";
 import { GST_NOT_PASSED_ARTICLE, PAYMENT_TIMING_NOTE, gstNotPassedOn, leaseRates, paymentGstMult } from "../financeRate";
 import { trackEvent, trackOncePerSession } from "../utils/analytics";
+import { articleForPct } from "../utils/format";
 import { noteInputChange } from "../state/engagement";
 import { HIGH_RATE_WARN } from "../assumptions";
 
@@ -376,7 +377,7 @@ export function LeaseRateGuard(props: {
 
         {asIfRate !== null && Number.isFinite(liveRate) && (
           <div style={{ marginTop: 4, display: "flex", alignItems: "center", gap: 6, flexWrap: "wrap" }}>
-            <span>GST not passed on: you pay what a</span>
+            <span>GST not passed on: you pay what {articleForPct(asIfRate)}</span>
             <span style={{ fontWeight: 800 }}>{formatPct(asIfRate)}</span>
             <span>lease costs elsewhere</span>
             <InfoTooltip

@@ -8,7 +8,7 @@ description: "The introduced Tax Reform No. 4 Bill proposes a phased EV FBT wind
 # EV FBT exemption wind-back — 2026 Budget announcement explained
 
 :::warning[Bill before Parliament — not current law]
-The [Treasury Laws Amendment (Tax Reform No. 4) Bill 2026](https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=r7566) was introduced on 27 October, passed the House on 29 October and was introduced in the Senate on 16 November. **As checked on 17 November 2026, it has not become law** ([ATO legislation status](https://www.ato.gov.au/about-ato/new-legislation/in-detail/businesses/electric-car-discount-more-sustainable-fbt-treatment-of-electric-cars)). The proposed rules below could change before passage. The calculator models the bill as introduced, rather than the law that applies today.
+The [Treasury Laws Amendment (Tax Reform No. 4) Bill 2026](https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=r7566) was introduced on 27 October. :billstatus ([ATO legislation status](https://www.ato.gov.au/about-ato/new-legislation/in-detail/businesses/electric-car-discount-more-sustainable-fbt-treatment-of-electric-cars)). The proposed rules below could change before passage. The calculator models the bill as introduced, rather than the law that applies today.
 :::
 
 :::note[What changed since Treasury's September draft?]
@@ -215,6 +215,14 @@ So a 25%-tier car leaves about **9.4% of its base value** on your payment summar
 
 ---
 
+## How we got here: the review clause
+
+The exemption was never meant to be permanent. The 2022 law that created it required a review to be completed, and a report given to the Minister, within 18 months after the end of three years from 1 January 2023: that is, by 1 July 2027 at the latest ([the act as passed](https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;db=LEGISLATION;id=legislation%2Fbills%2Fr6876_aspassed%2F0001;query=Id%3A%22legislation%2Fbills%2Fr6876_aspassed%2F0000%22)). Many summaries read this as "no change before mid-2027", but the review only had to finish by then. The outcome came early, with the 4 May 2026 Budget announcement.
+
+That is why lease structure mattered for policy risk all along: a long commitment locked in the treatment of the day, while each renewal of a short rolling lease could be caught by a change. The bill now confirms that pattern (see [what ends your grandfathering](#what-ends-your-grandfathering)).
+
+---
+
 ## What this means in practice
 
 The financial impact of moving from the exemption to full FBT or the 25% discount is significant — in the thousands of dollars per year for most mid-range EV novated leases. The more expensive the car and the higher your marginal tax rate, the larger the dollar impact.
@@ -233,7 +241,7 @@ For **people planning a lease from April 2029 onward**, the bill would remove th
 
 ## Key takeaways
 
-- The wind-back is in an introduced bill, **not current law**. It passed the House and entered the Senate, where it remained pending as checked on 17 November 2026.
+- The wind-back is in an introduced bill, **not current law**. :billstatus
 - <span class="draft-tag">Proposed</span> Grandfathering depends on when you **commit** to the lease, not simply when the car arrives. A new commitment normally ends earlier treatment; items 12 and 15 allow the Minister to make limited extra exceptions by instrument until 1 April 2032.
 - Under the bill, no new commitment from 1 April 2029 would get the full discount, regardless of vehicle price.
 - For a top-bracket earner driving an $80,000 EV, full FBT instead of the exemption adds over $8,000 in out-of-pocket costs per year.

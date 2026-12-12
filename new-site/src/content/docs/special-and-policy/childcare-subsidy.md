@@ -70,11 +70,11 @@ This is the part most novated lease marketing quietly glosses over.
 
 For most EV novated leases, RFBA is calculated using the statutory formula:
 
-> **RFBA = Vehicle dutiable value × 20% × 1.8868 × proportion of FBT year available for private use**
+> **RFBA = FBT base value × 20% × 1.8868 × proportion of FBT year available for private use**
 
 Where:
 
-- **Vehicle dutiable value** is the car’s GST-inclusive value for FBT purposes  
+- **FBT base value** is the car’s GST-inclusive value for FBT purposes  
 - **20%** is the statutory fraction for car fringe benefits  
 - **1.8868** is the current type-2 gross-up rate  
 - **Proportion of FBT year** is usually close to 1 unless the lease starts mid-year  
@@ -101,7 +101,7 @@ In other words:
 
 Consider the following example:
 
-- Vehicle dutiable value: $75,500  
+- FBT base value: $75,500  
 - Pre-NL taxable income: $100,000  
 - Annual lease payment (pre-tax): $19,065.98  
 
@@ -163,7 +163,7 @@ Specifically:
 2. In practice, this means the CCS-relevant RFBA is calculated as:
 
 RFBA (for CCS)
-= Vehicle dutiable value
+= FBT base value
 × 20%
 × proportion of FBT year available for private use
 

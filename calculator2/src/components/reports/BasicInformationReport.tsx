@@ -5,7 +5,7 @@ import { taxSummaryAUResident } from "@engine/tax_au";
 import { fyForDate, parseISODate } from "@engine/lease_schedule";
 import { financedForRateExGst, effectiveAnnualRateFromFortnightlyLease } from "@engine/effectiveinterest";
 import { estimateAnnualChargingExpense } from "@engine/charging";
-import { aud, aud0, pct } from "../../utils/format";
+import { aud, aud0, pct, articleForPct } from "../../utils/format";
 import { InfoTooltip } from "../ui/InfoTooltip";
 import { Stat, StatGrid, SubHead, KV, NoteBox } from "../ui/shared";
 import { financePaymentExGstPerFn, leaseRates } from "../../financeRate";
@@ -74,7 +74,7 @@ export function BasicInformationReport(props: { inputs: Inputs; taxRateInclMedic
           color="var(--nlc-acc-green)"
           note={
             leaseRates(i).asIfPassedOn != null
-              ? `GST not passed on: you pay what a ${(leaseRates(i).asIfPassedOn! * 100).toFixed(2)}% lease costs elsewhere`
+              ? `GST not passed on: you pay what ${articleForPct(leaseRates(i).asIfPassedOn!)} ${(leaseRates(i).asIfPassedOn! * 100).toFixed(2)}% lease costs elsewhere`
               : "Definition 1 — see Effective Interest Rate section"
           }
         />

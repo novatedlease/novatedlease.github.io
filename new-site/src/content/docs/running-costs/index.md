@@ -24,7 +24,7 @@ Managed poorly — or with an employer who doesn't pass on all the entitlements 
   EV owners can claim 5.47c/km for home charging costs without keeping electricity records. This article explains the three permitted methods, how the shortcut works in the context of a novated lease, and the counter-intuitive finding that you can make extra money by claiming this — even if your charging is free.
 
 - **[Failure to pass on GST savings — an overlooked cost in some novated leases](/running-costs/failure-to-pass-gst-saving/)**
-  When running costs are paid through a novated lease, the employer can claim the GST back as an input tax credit and pass the saving on to you. Not all employers do this — effectively making your running costs 10% more expensive than they should be. This article explains how to tell whether your employer passes on the saving.
+  When running costs are paid through a novated lease, the employer can claim the GST back as an input tax credit and pass the saving on to you. Not all employers do this — effectively making most running costs 10% more expensive than they should be. This article explains how to tell whether your employer passes on the saving.
 
 - **[Insurance premium vs excess in a novated lease](/running-costs/insurance-premium-and-excess/)**
   Insurance is typically included in the running cost budget and paid pre-tax, which changes the premium vs excess trade-off analysis. This article explains the mechanics and how the pre-tax discount affects the decision between a lower premium and a lower excess.

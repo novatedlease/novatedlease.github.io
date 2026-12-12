@@ -7,6 +7,7 @@ import rehypeRaw from 'rehype-raw';
 import rehypeKatex from 'rehype-katex';
 import { remarkAdmonitions } from './src/plugins/remark-admonitions.mjs';
 import { remarkTip } from './src/plugins/remark-tip.mjs';
+import { remarkBillStatus } from './src/plugins/remark-bill-status.mjs';
 import { rehypeByline } from './src/plugins/rehype-byline.mjs';
 import { readdirSync } from 'node:fs';
 import { join, relative, resolve } from 'node:path';
@@ -46,6 +47,7 @@ export default defineConfig({
   site: 'https://novatedlease.guide',
   redirects: {
     '/costs-and-savings/use-nl-spreadsheet': '/calculator/',
+    '/special-and-policy/ev-fbt-exemption-review-timing': '/special-and-policy/ev-fbt-exemption-phase-out-budget-2026/#how-we-got-here-the-review-clause',
   },
   integrations: [
     sitemap({
@@ -62,6 +64,7 @@ export default defineConfig({
     remarkPlugins: [
       remarkGfm,
       remarkDirective,
+      remarkBillStatus,
       [remarkMath, { singleDollarTextMath: false }],
       remarkAdmonitions,
       remarkTip,

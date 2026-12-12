@@ -27,7 +27,7 @@ This section explains the financial mechanics behind novated leases in enough de
   Leasing an $81k Tesla through an FBT-exempt novated lease turned out roughly cost-neutral to keeping a $25k Mazda over five years. A worked example of comparing a lease against the car you already own.
 
 - **[Real-life example: how a calculator check cut a Smartleasing lease by $22,000](/costs-and-savings/real-example-smartleasing-22000-cheaper/)**
-  One reader's first Smartleasing quote financed about $14,700 more than the car needed. Four quotes later, the same car cost $22,265 less over five years. Shows how to tell accessories and add-ons from the interest rate, and how much of the saving was real.
+  One reader's first Smartleasing quote financed about $14,800 more than the car needed. Four quotes later, the same car cost $22,265 less over five years. Shows how to tell accessories and add-ons from the interest rate, and how much of the saving was real.
 
 - **[What are novated leases really charging? 833 real quotes compared](/costs-and-savings/novated-lease-interest-rates-reddit-quotes/)**
   The effective interest rates behind 833 quotes posted on r/NovatedLeasingAU from July 2025 to November 2026: a median of 9.7%, compared by provider, car value and lease term, and measured against a 7% or 8% funding rate.

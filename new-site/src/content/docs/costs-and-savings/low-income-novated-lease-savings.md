@@ -48,7 +48,7 @@ The dollar saving on the lease portion is therefore **identical** for a $70k and
 
 [^1]: There are some edge cases where the two situations can diverge — for instance, if the lease happens to push someone below a HELP repayment threshold, or affects a particular means-tested benefit differently. These are worth checking individually, but they do not change the main conclusion in most cases.
 
-[^2]: One edge case where a $70k earner could derive a lower saving than a $130k earner: if the annual lease payment exceeds $25,000, pushing their taxable income below $45,001. In that scenario, part of the pre-tax spending falls into the lower 16% + 2% Medicare bracket, reducing the average effective discount. 
+[^2]: One edge case where a $70k earner could derive a lower saving than a $130k earner: if the annual lease payment exceeds $25,000, pushing their taxable income below $45,001. In that scenario, part of the pre-tax spending falls into the lower 15% + 2% Medicare bracket (16% before 1 July 2026), reducing the average effective discount. 
 
 ---
 
@@ -62,8 +62,8 @@ If you've read the article on [when a novated lease is worth it](/start-here/is-
 
 - **Saving for a house deposit** — lease payments reduce take-home pay and make it harder to accumulate a deposit, which tends to be a more immediate constraint at lower incomes
 - **Less job security** — earlier-career workers change employers more often, and [early termination of a novated lease](/risks/early-termination/) can carry significant costs
-- **Less capacity to cover the balloon payment** — the [residual value](/costs-and-savings/why-residual-values-matter/) must be settled at lease end. Without sufficient savings, you may be forced into a new lease cycle indefinitely — which becomes far less ideal if the EV FBT exemption is discontinued
-- **Greater relative sensitivity to policy changes** — if FBT exemption for EVs is removed or means-tested benefits are reduced, the same dollar-for-dollar change hurts relatively more on $70k than on $130k, even if the absolute figure is identical
+- **Less capacity to cover the balloon payment** — the [residual value](/costs-and-savings/why-residual-values-matter/) must be settled at lease end. Without sufficient savings, you may be forced into a new lease cycle indefinitely — which becomes far less attractive as the EV FBT exemption is [wound back](/special-and-policy/ev-fbt-exemption-phase-out-budget-2026/)
+- **Greater relative sensitivity to policy changes** — as the EV FBT exemption is wound back, or if means-tested benefits are reduced, the same dollar-for-dollar change hurts relatively more on $70k than on $130k, even if the absolute figure is identical
 
 While each of these factors is independent of tax savings, lower-income earners are collectively more exposed to them. It is reasonable to approach novated leasing with more scrutiny at lower incomes — not because the savings mechanism is less effective, but because the risks and opportunity costs are higher.
 

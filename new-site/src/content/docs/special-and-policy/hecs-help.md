@@ -29,7 +29,7 @@ Compulsory HELP repayments are worked out on your **repayment income**, not your
 
 > taxable income + **reportable fringe benefits amount** + total net investment loss + reportable super contributions + exempt foreign employment income
 
-Elsewhere on this site we call this figure [adjusted taxable income (ATI)](/special-and-policy/childcare-subsidy/), because it is built the same way. For a novated lease, the only component that matters is the RFBA.
+Elsewhere on this site we call this figure [adjusted taxable income (ATI)](/costs-and-savings/fbt-rfba-ati-explained/), because it is built the same way. For a novated lease, the only component that matters is the RFBA.
 
 Since 1 July 2025, repayments use a **marginal** system: you repay a percentage of the income *above* the threshold, not of your whole income. For 2026–27:
 

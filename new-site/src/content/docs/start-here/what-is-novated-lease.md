@@ -128,6 +128,10 @@ For eligible **EVs (and previously PHEVs)** below the luxury car tax threshold (
 
 This was a genuine **game changer**.
 
+:::warning[Being wound back from April 2027]
+A bill before Parliament would phase the exemption down for new leases committed from 1 April 2027: full benefit for cars up to $75,000 until March 2029, then a 25% discount. Leases committed before April 2027 keep the current treatment. See the [wind-back article](/special-and-policy/ev-fbt-exemption-phase-out-budget-2026/).
+:::
+
 ---
 
 ### Magnitude of additional saving in FBT-exempt novated leases
@@ -153,7 +157,7 @@ Most novated lease calculators emphasise:
 while quietly minimising your attention on:
 
 - interest and fees you would not otherwise pay
-- risk from [early termination](/risks/early-termination/) or [policy change](/special-and-policy/ev-fbt-exemption-review-timing/)
+- risk from [early termination](/risks/early-termination/) or [policy change](/special-and-policy/ev-fbt-exemption-phase-out-budget-2026/)
 - [reduced borrowing capacity](/special-and-policy/borrowing-capacity/)
 - potentially reduced [super contribution](/special-and-policy/super-guarantee/)
 - and other drawbacks. 
@@ -184,4 +188,4 @@ Everything else in this guide builds on those foundations.
 
 [^1]: This relationship is slightly altered if the pre-tax dollar spending brings the gross salary amount past the marginal tax threshold. E.g. if the gross salary is $10,000 above 37+2% threshold, then spending $15,000 would mean the first $10,000 portion enjoys 39% effective discount and the subsequent $5,000 portion enjoys 32% effective discount.
 
-[^2]: Within FBT-applicable strucure, there is in fact an additional component where the GST of post-tax contribution has to be paid, though this is funded pre-tax. I have omitted this component in this discussion for simplicity's sake.
+[^2]: Within an FBT-applicable structure, there is in fact an additional component where the GST of post-tax contribution has to be paid, though this is funded pre-tax. I have omitted this component in this discussion for simplicity's sake.
