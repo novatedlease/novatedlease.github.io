@@ -150,7 +150,7 @@ The financed amount in a novated lease *should be*:
 
 Some quotes finance a great deal more than that. In [one documented case](/costs-and-savings/real-example-smartleasing-22000-cheaper/), a first Smartleasing quote financed about $14,800 more than the car needed: the provider's own brokerage, three insurance covers and unpriced accessories.
 
-When brokerage is folded into the financed amount like this, a rate worked out on the inflated figure looks lower than it really is, compared with a provider that charges interest on the car alone. This calculator counts that brokerage as a cost of the finance, so the rates stay comparable.
+When brokerage is folded into the financed amount like this, a rate worked out on the inflated figure may look lower than it really is, compared with a provider that charges interest on the car alone. This calculator counts that brokerage as a cost of the finance, so the rates stay comparable.
 
 ---
 
@@ -199,4 +199,4 @@ Obviously, all else being equal, a quote with a lower effective interest rate wi
 
 ## Key takeaway
 
-> **A high-looking interest rate does not automatically make a novated lease bad, and a low-looking one does not make it good.** Providers' self-reported rates often can't be compared, so judge the lease on your overall net position against a realistic alternative.
+> **A high-looking interest rate does not automatically make a novated lease bad, and a low-looking one does not make it good.** Providers' self-reported rates often can't be compared, so establish the effective interest rate using [our calculator](/calculator/), which uses a standard definition and methodology, compare it against the market (see [833 real quotes compared](/costs-and-savings/novated-lease-interest-rates-reddit-quotes/)), and judge the lease on your net financial position against a realistic alternative.

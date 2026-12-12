@@ -186,17 +186,9 @@ See: [adjusted taxable income explained](/costs-and-savings/fbt-rfba-ati-explain
 
 ---
 
-## A 10-minute sanity checklist
+## Before you accept: the full checklist
 
-For the complete version, with notes and a printable PDF, see the [novated lease checklist](/tools/checklist/). The short version:
-
-Before accepting a quote, ask:
-
-- Can I reproduce the financed amount from first principles?
-- Are insurance and other add-ons bundled into my financed amount, and do I want or need them?
-- Am I being quoted a **“base rate”** or a properly calculated **effective interest rate**?
-- Is the reported effective interest rate calculated using a transparent methodology?
-- Is GST passed on for eligible running costs?
+Reading the quote is only half the job. For a full peace-of-mind check of the caveats (financed amount, add-ons, effective interest rate, GST, super, exit plan and more), work through the [novated lease checklist](/tools/checklist/) before you sign.
 
 ---
 

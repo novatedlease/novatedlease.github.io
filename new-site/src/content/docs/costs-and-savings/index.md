@@ -24,7 +24,7 @@ This section explains the financial mechanics behind novated leases in enough de
   A worked example using an actual quote, showing how a headline saving of $21,320 becomes a net loss of $5,591 once the full cost comparison is done correctly.
 
 - **[Real-life example: $81k Tesla lease vs keeping my $25k Mazda](/costs-and-savings/ev-nl-vs-keeping-petrol-car/)**
-  Leasing an $81k Tesla through an FBT-exempt novated lease turned out roughly cost-neutral to keeping a $25k Mazda over five years.
+  Leasing an $81k Tesla through an FBT-exempt novated lease turned out roughly cost-neutral to keeping a $25k Mazda over five years, for a top-tax-bracket earner.
 
 - **[Real-life example: how a calculator check cut a Smartleasing lease by $22,000](/costs-and-savings/real-example-smartleasing-22000-cheaper/)**
   One reader's first quote financed about $14,800 more than the car needed; four quotes later the same car cost $22,265 less.
@@ -36,7 +36,7 @@ This section explains the financial mechanics behind novated leases in enough de
   Why a lease rate isn't directly comparable to a car loan rate, and why providers' own rates can't be compared with each other.
 
 - **[Why interest rates are higher on short leases and cheaper cars](/costs-and-savings/effective-interest-rate-short-leases-cheaper-cars/)**
-  Financiers often charge brokerage as a fixed dollar amount, so it weighs more on a small loan or a short term.
+  Novated lease providers often add brokerage as a fixed dollar amount, so it weighs more on a small loan or a short term.
 
 - **[GST not passed on: a 7.9% lease that costs you like 11%](/costs-and-savings/gst-not-passed-on-inflates-eir/)**
   When your employer doesn't pass on the GST saving, you pay GST on every finance payment, and a 7.9% lease costs like an 11% one.

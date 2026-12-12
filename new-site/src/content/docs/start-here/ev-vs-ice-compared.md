@@ -50,7 +50,7 @@ The practical consequences are:
 
 This is why many people conclude that “novated leases aren’t worth it”, based largely on their previous experience with ICE vehicles.
 
-ICE novated leases are not *always* irrational, though. A modest net benefit is possible with some combination of a [very short lease term](/risks/lease-length-and-risk/#one-year-is-best-rule-of-thumb-when-fbt-applies) (e.g. 12 or 13 months), a high marginal tax rate and unusually high running costs, such as very high annual mileage. For the same person, an eligible EV of similar value usually does substantially better.
+ICE novated leases are not *always* irrational, though. A modest net benefit is possible with some combination of a [very short lease term](/risks/lease-length-and-risk/#one-year-is-best-rule-of-thumb-when-fbt-applies) (e.g. 12 or 13 months), a high marginal tax rate and high running costs, such as very high annual mileage. For the same person, an eligible EV of similar value usually does substantially better.
 
 ---
 

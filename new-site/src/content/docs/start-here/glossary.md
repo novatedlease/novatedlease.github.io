@@ -27,7 +27,7 @@ A low headline rate some providers advertise, usually before their brokerage and
 ---
 
 **Brokerage**
-The novated lease provider's commission for arranging the finance, built into the lease payment or the amount financed. Many providers charge a fixed dollar amount, which pushes up the effective interest rate on [short leases and cheaper cars](/costs-and-savings/effective-interest-rate-short-leases-cheaper-cars/).
+The novated lease provider's commission for arranging the finance, built into the lease payment or the amount financed. Some providers charge a fixed dollar amount, which pushes up the effective interest rate on [short leases and cheaper cars](/costs-and-savings/effective-interest-rate-short-leases-cheaper-cars/).
 
 ---
 
@@ -42,7 +42,7 @@ The cap on the car value used for GST credits: $69,883 for 2026–27, so the mos
 ---
 
 **Deferral (deferred months)**
-The first month or two of a lease in which no payment is made to the financier, usually two months. Interest still accrues. Some providers collect payments over the whole term anyway and hold the extra as a reserve; see [Smart Leasing and MillarX](/special-and-policy/smart-leasing-millarx-payment-structure/).
+The first month or two of a lease in which no payment is made to the financier, usually two months. Interest still accrues.
 
 ---
 
@@ -147,7 +147,7 @@ Optional insurance that pays some or all of the lease if you lose your job or ca
 ---
 
 **Luxury vehicle adjustment**
-An extra pre-tax deduction some employers apply when the car's value is above the car limit, because GST credits stop at that limit. Shown on some quotes as "LVA".
+An extra pre-tax deduction some employers apply when the car's value is above the car limit, because GST credits stop at that limit. Shown on some quotes as "LVA". See [sgfleet's explainer on the luxury vehicle adjustment](https://www.sgfleet.com/docs/australialibraries/novated/novated-support/7-sgf-oct2024-luxury-vehicle-adjustment.pdf).
 
 ---
 

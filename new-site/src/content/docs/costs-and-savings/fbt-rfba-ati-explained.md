@@ -183,6 +183,23 @@ This is one of the main reasons [headline tax savings can be misleading](/costs-
 
 ---
 
+### Why ICE novated leases usually have zero RFBA
+
+For internal combustion engine (ICE) vehicles:
+
+- the car benefit is **not FBT-exempt**
+- ECM is usually required
+- more of the cost is paid post-tax
+
+As a result:
+
+- RFBA is usually zero (as long as the ECM fully reduces the FBT to zero)
+- but the lease itself is usually more expensive
+
+This is one of the many reasons EV and ICE novated leases should be analysed as **different products**.
+
+---
+
 ### Who is most affected by ATI increases in EV NL
 
 ATI increase (in the case of EV novated lease) matter most if you:
@@ -225,6 +242,6 @@ If you have a HELP/HECS debt, read [novated leases and HECS/HELP](/special-and-p
 
 ## Key takeaway
 
-> **The FBT exemption makes an EV novated lease cheaper but can worsen means-tested payments and liabilities. FBT-applicable (petrol) leases cost more in repayments, but often improve them through ECM.**
+> **The FBT exemption makes an EV novated lease cheaper but can worsen means-tested payments and liabilities. FBT-applicable (petrol) leases cost more in repayments, but often improve these means-tested items through ECM.**
 
 [^1]: This "statutory formula" method is the most common. If you have adequate records, you may opt for the "operating cost method" which is not discussed in this guide.

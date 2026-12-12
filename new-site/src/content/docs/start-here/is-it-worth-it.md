@@ -116,7 +116,7 @@ A novated lease tends to be more favourable if you:
 
 - **have a clear exit strategy at the end of the lease**  
   you should be prepared (and able) to pay out the residual if you want to own the car outright at the end of the lease (and you [don't have to sell above the residual](/costs-and-savings/residual-values-vs-sales-price/) for the lease to have been worth it). 
-  Otherwise, you risk being stuck perpetually leasing, which may no longer be attractive if FBT exemptions change. 
+  Otherwise, you risk being stuck perpetually leasing, which may no longer be attractive once the [EV FBT exemption is wound back](/special-and-policy/ev-fbt-exemption-phase-out-budget-2026/). 
 
 ---
 
