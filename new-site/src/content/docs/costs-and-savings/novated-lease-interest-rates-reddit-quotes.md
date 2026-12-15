@@ -212,7 +212,7 @@ The flow chart shows how the posted images became the 833 quotes used in this st
 
 **Benchmarks.** The 7% and 8% comparisons are reference points, not measured financier rates or a direct measure of provider commission. The cheapest providers' median rates are 7.2–7.8%, while the quotes with disclosed brokerage show a rate before it of 7.4–8.6% ([details](#what-disclosed-commissions-say-about-the-financiers-rate)). The cost above 8% is therefore closer to the provider's commission and fees than the cost above 7%, but neither comparison captures management fees or additional commissions derived from bundled products.
 
-Every quote used, with the figures behind its rate and a calculator link, is in the [CSV file](/data/rate-study-quotes.csv). See also [Corrections](#corrections).
+Every quote used, with the figures behind its rate and a calculator link, is in the [CSV file](/data/rate-study-quotes.csv). You're free to reuse it under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting novatedlease.guide. See also [Corrections](#corrections).
 
 <details class="rate-tech"><summary>Reading and verification details</summary>
 
