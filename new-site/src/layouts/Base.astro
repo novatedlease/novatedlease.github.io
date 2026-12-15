@@ -211,13 +211,19 @@ const breadcrumbSchema = breadcrumbItems.length > 1 ? {
     {profilePageSchema && <script type="application/ld+json" set:html={JSON.stringify(profilePageSchema)} />}
     {extraSchemas.map(schema => <script type="application/ld+json" set:html={JSON.stringify(schema)} />)}
 
-    <!-- Google Analytics 4 -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-52RWVTCGLP"></script>
+    <!-- Google Analytics 4: loaded only on the live site, so dev servers, the Tailscale preview
+         and local test runs don't send data. Elsewhere gtag() still exists but only queues. -->
     <script is:inline>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-52RWVTCGLP', { anonymize_ip: true });
+      if (location.hostname === 'novatedlease.guide') {
+        var ga = document.createElement('script');
+        ga.async = true;
+        ga.src = 'https://www.googletagmanager.com/gtag/js?id=G-52RWVTCGLP';
+        document.head.appendChild(ga);
+        gtag('js', new Date());
+        gtag('config', 'G-52RWVTCGLP', { anonymize_ip: true });
+      }
     </script>
   </head>
   <body>
