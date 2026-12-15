@@ -35,6 +35,11 @@ const faqSchema = {
   mainEntity: [
     {
       '@type': 'Question',
+      name: 'Does this calculator work for electric cars, petrol cars and plug-in hybrids?',
+      acceptedAnswer: { '@type': 'Answer', text: 'Yes. It works for electric cars (Tesla, BYD and others), petrol cars and plug-in hybrids, including the EV FBT exemption and the proposed 2027 changes.' },
+    },
+    {
+      '@type': 'Question',
       name: 'Does this calculator support the EV FBT phase-out from 2027 (the 25% FBT discount)?',
       acceptedAnswer: { '@type': 'Answer', text: 'Yes. The calculator models the proposed EV FBT wind-back in the introduced Tax Reform No. 4 Bill 2026, which is not yet law. It uses lease start date as a proxy for commitment date and applies the proposed 2027–2029 and post-2029 tiers. It does not assume any extra grandfathering that might later be specified by ministerial instrument.' },
     },
@@ -98,9 +103,6 @@ const faqSchema = {
       Independent <strong>Australian novated lease calculator</strong> to compare novated lease vs cash purchase vs car loan vs keeping your current car, focused on your <strong>real net financial outcome</strong> —
       not just headline <InfoTip html={tips.taxSaved} wide>"tax saved" figures that mislead</InfoTip>.
     </p>
-    <p>
-      Works for electric cars (Tesla, BYD and others), petrol cars and plug-in hybrids, including the EV FBT exemption and the proposed 2027 changes.
-    </p>
     <p class="calc2-byline">
       Built by an <a href="/about/about-me/">independent author</a> with a competitive mathematics background (<a href="/about/history/#how-the-maths-is-checked">how the maths is checked</a>). Not affiliated with any financier or novated lease provider.
     </p>
@@ -129,6 +131,13 @@ const faqSchema = {
     <hr style="border:none;border-top:1px solid var(--color-border);margin:2rem 0;" />
 
     <h2>Frequently asked questions</h2>
+
+    <details class="faq-item" id="faq-car-types">
+      <summary><h3>Does this calculator work for electric cars, petrol cars and plug-in hybrids?</h3></summary>
+      <div class="faq-answer">
+      <p>Yes. It works for electric cars (Tesla, BYD and others), petrol cars and plug-in hybrids, including the EV FBT exemption and <a href="#faq-fbt-phase-out">the proposed 2027 changes</a>.</p>
+      </div>
+    </details>
 
     <details class="faq-item" id="faq-fbt-phase-out">
       <summary><h3>Does this calculator support the EV FBT phase-out from 2027 (the 25% FBT discount)?</h3></summary>
