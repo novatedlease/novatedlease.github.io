@@ -439,13 +439,20 @@ export function GuidedMode({
   const [acked, setAcked] = useState<Partial<Record<StepId, string>>>({});
   const topRef = useRef<HTMLDivElement>(null);
 
+  // The first answer counts as starting the calculator, the same GA4 event (and session key) the
+  // Advanced form sends, so calculator_started covers both modes and fires once per session.
+  const started = (field: string) =>
+    trackOncePerSession("calculator_started", "calculator_started", { field, mode: "guided" });
+
   // Every answer goes through here, so it also counts towards the coffee nudge's "distinct fields edited".
   const set = <K extends keyof GuidedDraft>(key: K, value: GuidedDraft[K]) => {
+    started(`guided.${String(key)}`);
     noteInputChange(`guided.${String(key)}`);
     setDraft((p) => ({ ...p, [key]: value }));
   };
 
   const setProvider = (next: ProviderId | null) => {
+    started("guided.provider");
     noteInputChange("guided.provider");
     setDraft((previous) => {
       const updated = { ...previous, provider: next };
