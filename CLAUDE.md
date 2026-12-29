@@ -84,3 +84,17 @@ Related, outside this repo:
   https://claude.ai/code/artifact/2e0d2c20-2767-40df-a048-8f776d11e7b1
 - Facebook keeps its own cache of share previews for up to 30 days. After
   changing OG images, re-scrape shared URLs in the Sharing Debugger.
+
+## Moved to ~/Projects (2026-12-29)
+
+This project moved from `~/novated-lease-guide` to `~/Projects/` on 2026-12-29. A hidden symlink at the old location keeps old paths working until the owner removes it.
+If something fails with a missing file or an old path, suspect the move first. Shared guide and undo
+log: `~/Projects/_move-2026-12-29/README.md`.
+
+- Changed: paths in 11 `scripts/build_*` and `remark_*` files and the provider guide handover (commit
+  `d1fdbb86`), and the scripts in use under `private/`. Dated older copies there (`*.pre_*`) still
+  have old paths.
+- Five extra worktree folders (`novated-lease-guide-*`) were removed after checking that all their
+  commits were in `main`. Their branches remain, with old paths in them.
+- `private/` still links to the same iCloud folder.
+- Checked after the move: site build, 542 `calculator2` tests and the type check.
