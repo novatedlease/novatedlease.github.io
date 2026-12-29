@@ -11,7 +11,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 
 ROOT = Path(__file__).resolve().parents[1]
-PRIVATE = Path.home() / "novated-lease-guide/private/quote-review-2026-11"
+PRIVATE = Path.home() / "Projects/novated-lease-guide/private/quote-review-2026-11"
 OUT = ROOT / "docs/assets/images/quote-guide/remserv"
 
 

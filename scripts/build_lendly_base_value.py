@@ -9,7 +9,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parents[1]
 DIR = ROOT / 'docs/assets/images/quote-guide/lendly'
-SRC = Path('/Users/changyang1230/novated-lease-guide/private/quote-review-2026-11/images-aug-nov-2026/1wus9yl_0.jpg')
+SRC = Path('/Users/changyang1230/Projects/novated-lease-guide/private/quote-review-2026-11/images-aug-nov-2026/1wus9yl_0.jpg')
 W = 1400
 ORANGE = (234, 106, 41)
 BAR = (224, 224, 224)

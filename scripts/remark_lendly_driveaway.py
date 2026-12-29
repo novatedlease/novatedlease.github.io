@@ -33,7 +33,7 @@ a[578:612, 196:229] = 255  # the circle and its white digit
 page = Image.fromarray(a.astype('uint8'))
 
 # Re-copy the printed words "Drive Away^" (source x 600-752, y 470-505; scale 1.236).
-SRC = Path('/Users/changyang1230/novated-lease-guide/private/quote-review-2026-11/templates/lendly/source.png')
+SRC = Path('/Users/changyang1230/Projects/novated-lease-guide/private/quote-review-2026-11/templates/lendly/source.png')
 words = Image.open(SRC).convert('RGB').crop((600, 470, 752, 505))
 k = 173 / 140
 words = words.resize((round(words.width * k), round(words.height * k)), Image.LANCZOS)

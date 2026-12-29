@@ -5,10 +5,10 @@ Earlier context: `PROVIDER_GUIDE_HANDOVER.md`, `TO_REVIEW.md`, `PROVIDER_GUIDE_M
 
 ## Where things stand
 
-- Worktree `/Users/changyang1230/novated-lease-guide-provider-guide`, branch
+- Worktree `/Users/changyang1230/Projects/novated-lease-guide-provider-guide`, branch
   `codex/provider-guide-completion`, 214 commits ahead of `main`, working tree clean. Nothing pushed.
 - The only unticked item in `TO_REVIEW.md` is **Say "merge"**.
-- The main checkout `/Users/changyang1230/novated-lease-guide` (on `main`) has the owner's own
+- The main checkout `/Users/changyang1230/Projects/novated-lease-guide` (on `main`) has the owner's own
   uncommitted work, unrelated to this branch: `new-site/src/styles/global.css` (15 lines of
   `.quote-evidence` styles) and an untracked Smart Leasing $21,000 draft article
   (`new-site/src/content/docs/costs-and-savings/real-example-smartleasing-22000-cheaper.md` plus
@@ -43,7 +43,7 @@ Earlier context: `PROVIDER_GUIDE_HANDOVER.md`, `TO_REVIEW.md`, `PROVIDER_GUIDE_M
 
 ## Private material (git-ignored, outside the repo)
 
-`~/novated-lease-guide/private/quote-review-2026-11/`:
+`~/Projects/novated-lease-guide/private/quote-review-2026-11/`:
 - `images*/<post>_<n>.jpg` original Reddit quote screenshots (unredacted: never publish),
   `ocr/` tesseract text, `data/*.json` post metadata (`data/ocr_byprov.json` is a guess; often wrong).
 - `running-layout/runlines.json` + `runlayout_gen.py`: source of `src/guided/runningLayout.ts`
@@ -221,7 +221,7 @@ Providers:
   116 passed; ESLint clean. Calculator rebuilt and Astro preview restarted on port 4340.
   Nothing pushed or merged.
 10. Parked by the owner: Queensland Government "Summary Table" quotes
-    (`~/novated-lease-guide/private/qld-summary-table/`).
+    (`~/Projects/novated-lease-guide/private/qld-summary-table/`).
 
 ## Walkthrough update, 16 Nov 2026
 
@@ -925,7 +925,7 @@ Open items (not started; raise with the owner):
   is printed after “Effective Interest Rate” and explicitly says “on-road, incl. GST”. The March,
   May and October public examples use the older “Drive away cost” layout.
 - Unredacted source stays private at
-  `~/novated-lease-guide/private/quote-review-2026-11/images-direct/carbon-2026-11-18-new-format.png`.
+  `~/Projects/novated-lease-guide/private/quote-review-2026-11/images-direct/carbon-2026-11-18-new-format.png`.
   Run `python3 scripts/build_carbon_nov2026_template.py` to rebuild the new redacted, numbered
   page and focused drive-away crop. The script removes the quote reference, organisation,
   consultant contact, car photo, vehicle details, salary and all amounts. The older page remains

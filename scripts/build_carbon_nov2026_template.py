@@ -8,7 +8,7 @@ import json
 from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parents[1]
-SOURCE = Path('/Users/changyang1230/novated-lease-guide/private/quote-review-2026-11/images-direct/carbon-2026-11-18-new-format.png')
+SOURCE = Path('/Users/changyang1230/Projects/novated-lease-guide/private/quote-review-2026-11/images-direct/carbon-2026-11-18-new-format.png')
 OUT = ROOT / 'docs/assets/images/quote-guide/carbon'
 MANIFEST = ROOT / 'docs/assets/images/quote-guide/manifest.json'
 PAGE = 'redacted-quote-nov2026.webp'

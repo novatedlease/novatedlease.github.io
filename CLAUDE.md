@@ -17,6 +17,11 @@ affiliation with any leasing company; no commissions, no leads sold.
   rate study handover and the Gerrard rebuttal) are private working notes: never move them back
   into the repo, and don't ask whether to commit them.
 
+## Branches
+
+Work on a branch in this folder. Don't create a git worktree without asking the
+owner first, and remove it once its work is merged.
+
 ## Deploying
 
 Push to `main`. `.github/workflows` builds `new-site` and publishes

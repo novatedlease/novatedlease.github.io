@@ -14,7 +14,7 @@ import json
 from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parents[1]
-SRC = Path('/Users/changyang1230/novated-lease-guide/private/quote-review-2026-11/images-2026-12/statewide-1y9opr0')
+SRC = Path('/Users/changyang1230/Projects/novated-lease-guide/private/quote-review-2026-11/images-2026-12/statewide-1y9opr0')
 OUT = ROOT / 'docs/assets/images/quote-guide/statewide'
 MANIFEST = ROOT / 'docs/assets/images/quote-guide/manifest.json'
 OUT.mkdir(parents=True, exist_ok=True)

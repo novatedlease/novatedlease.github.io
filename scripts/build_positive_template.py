@@ -15,7 +15,7 @@ import pytesseract
 from pytesseract import Output
 
 ROOT = Path(__file__).resolve().parents[1]
-SRC = Path('/Users/changyang1230/novated-lease-guide/private/quote-review-2026-11/images-aug-nov-2026')
+SRC = Path('/Users/changyang1230/Projects/novated-lease-guide/private/quote-review-2026-11/images-aug-nov-2026')
 OUT = ROOT / 'docs/assets/images/quote-guide/positive'
 MANIFEST = ROOT / 'docs/assets/images/quote-guide/manifest.json'
 OUT.mkdir(parents=True, exist_ok=True)
