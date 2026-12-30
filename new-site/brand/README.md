@@ -13,7 +13,7 @@ note behind it) and the images generated from it. The shipped assets live in
 | `og-default.html` | `og-default.png` (1200×630) | Dark editorial share image. |
 | `og-long.html` | `og-long.png` (1600×400) | Same design at the wide share ratio (headline, tagline, chips, mark). |
 | `og-long.dc.html` | — | The Claude Design canvas artboard that design was drafted in. |
-| `bmc-cover.html` | Buy Me a Coffee cover (`bmc-cover-1600x400.png` + `@2x`, in iCloud `novatedlease-brand/`) | Title and mark only — BMaC scales the cover to the viewport and floats its cards over the lower half, so the tagline and chips were cropped or covered and the headline read far too large (2026-09-08). Kept inside the band BMaC actually shows; see the comment in the file. |
+| `bmc-cover.html` | Buy Me a Coffee cover (`bmc-cover-1600x400.png` + `@2x`, in the git-ignored `private/` folder here) | Title and mark only — BMaC scales the cover to the viewport and floats its cards over the lower half, so the tagline and chips were cropped or covered and the headline read far too large (2026-09-08). Kept inside the band BMaC actually shows; see the comment in the file. |
 | `email-logo.svg` | `email-logo.png` (360×170, transparent, shown at 120 px) | The mark with `#3b7fc4` (mid blue) lines on a transparent background, so it reads in light and dark mail clients, for the email signature in `email-signature.html`, which you open in a browser, copy, and paste into the mail client. Email clients don't render SVG, so the signature loads the hosted PNG. |
 
 ## Re-rendering
@@ -30,8 +30,8 @@ IMG=../../docs/assets/images
 "$CHROME" --headless=new --disable-gpu --hide-scrollbars --virtual-time-budget=6000 \
   --window-size=1600,400 --screenshot="$IMG/og-long.png" "file://$PWD/og-long.html"
 
-# Buy Me a Coffee cover (not shipped with the site; upload from iCloud novatedlease-brand/)
-BRAND="$HOME/Library/Mobile Documents/com~apple~CloudDocs/novatedlease-brand"
+# Buy Me a Coffee cover (not shipped with the site; upload from private/)
+BRAND="$HOME/Projects/novated-lease-guide/new-site/brand/private"
 "$CHROME" --headless=new --disable-gpu --hide-scrollbars --virtual-time-budget=6000 \
   --window-size=1600,400 --screenshot="$BRAND/bmc-cover-1600x400.png" "file://$PWD/bmc-cover.html"
 "$CHROME" --headless=new --disable-gpu --hide-scrollbars --virtual-time-budget=6000 --force-device-scale-factor=2 \

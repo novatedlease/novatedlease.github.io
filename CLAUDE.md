@@ -12,7 +12,7 @@ affiliation with any leasing company; no commissions, no leads sold.
 - `calculator/`, `calculator2/` — calculator code; see `CALCULATOR2_NOTES.md`.
 - `private/IN_PROGRESS.md` — every open item in one list. Specs for active work in `notes/`
   (public) or `private/notes/` (private); finished and superseded notes in `notes/archive/`.
-- `private/` is a symlink to iCloud (`novatedlease-private`) and is never committed.
+- `private/` is a symlink to iCloud (`Projects/novatedlease-private`) and is never committed.
   `private/IN_PROGRESS.md` and everything in `private/notes/` (handovers, drafts such as the
   rate study handover and the Gerrard rebuttal) are private working notes: never move them back
   into the repo, and don't ask whether to commit them.
@@ -78,7 +78,7 @@ Related, outside this repo:
   About/Support cards over the lower half — so the tagline and chips were
   cropped or hidden and the headline read enormous (Dr Yang, 2026-09-08). On
   phones it crops toward the centre, so keep essentials away from the edges.
-  Rendered PNGs go to iCloud `novatedlease-brand/`, not the site.
+  Rendered PNGs go to `new-site/brand/private/` (git-ignored), not the site.
 - The design was explored on a Claude Design canvas (four directions; "A · Dark
   editorial" chosen; alternatives kept on a second page):
   https://claude.ai/code/artifact/2e0d2c20-2767-40df-a048-8f776d11e7b1
