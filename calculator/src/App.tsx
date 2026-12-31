@@ -1767,7 +1767,7 @@ useEffect(() => {
             }}
           >
             <div style={{ marginBottom: 6, fontWeight: 700 }}>
-              CC BY-NC-SA 4.0 — © CY YEW 2026
+              CC BY-NC-SA 4.0 — © CY YEW 2026–2027
             </div>
             <ul style={{ paddingLeft: 16, margin: 0 }}>
               <li>
