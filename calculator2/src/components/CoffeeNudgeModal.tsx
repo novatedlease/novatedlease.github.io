@@ -6,7 +6,7 @@ import { type CoffeeNudgeContext } from "../state/engagement";
 
 export const BUY_ME_A_COFFEE_URL = "https://buymeacoffee.com/changyang1230";
 /** Same referral link and offer as the site's support boxes (new-site/src/components/SupportBox.astro). */
-export const TESLA_REFERRAL_URL = "https://ts.la/david51680";
+export const TESLA_REFERRAL_URL = "https://ts.la/chang705436";
 
 /**
  * One-time "buy me a coffee" message, surfaced by useCoffeeNudge after sustained use
@@ -111,7 +111,7 @@ export function CoffeeNudgeModal(props: {
           <p>
             If it has done any of that for you, a coffee is genuinely appreciated.{" "}
             More than 170 readers have already bought one to keep it free.{" "}
-            It helps cover the time and effort it takes to produce new content and keep it fresh. Or if you're ordering a Tesla, this referral link gets you a $350 discount.
+            It helps cover the time and effort it takes to produce new content and keep it fresh. Or if you're ordering a Tesla, my referral link gets you a $350 discount.
           </p>
           <p className="nlc-coffee-fineprint">No pressure, and nothing changes if you say no. This shows once and won't appear again in this browser.</p>
         </div>

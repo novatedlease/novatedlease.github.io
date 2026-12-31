@@ -605,12 +605,12 @@ const description =
         <p>
           It is working. Readers tell me they took the effective interest rate back to their provider, <a href="/costs-and-savings/real-example-smartleasing-22000-cheaper/" target="_blank" rel="noopener">negotiated several percentage points off, and saved thousands</a>. Others understood a quote better, spotted a risk, or talked themselves out of an expensive mistake. <a href="/about/what-readers-say/" target="_blank" rel="noopener">Read what they say.</a>
         </p>
-        <p>If it has done any of that for you, a coffee is genuinely appreciated. More than 170 readers have already bought one to keep it free. It helps cover the time and effort it takes to produce new content and keep it fresh. Or if you're ordering a Tesla, this referral link gets you a $350 discount.</p>
+        <p>If it has done any of that for you, a coffee is genuinely appreciated. More than 170 readers have already bought one to keep it free. It helps cover the time and effort it takes to produce new content and keep it fresh. Or if you're ordering a Tesla, my referral link gets you a $350 discount.</p>
         <p class="ck-coffee-fineprint">No pressure, and nothing changes if you say no. This shows once and won't appear again in this browser.</p>
       </div>
       <div class="ck-coffee-actions">
         <a class="ck-coffee-btn ck-coffee-btn--primary" id="ck-coffee-go" href="https://buymeacoffee.com/changyang1230" target="_blank" rel="noopener noreferrer">Buy me a coffee ☕</a>
-        <a class="ck-coffee-btn ck-coffee-btn--secondary" id="ck-coffee-tesla" href="https://ts.la/david51680" target="_blank" rel="noopener noreferrer">Use the Tesla referral link</a>
+        <a class="ck-coffee-btn ck-coffee-btn--secondary" id="ck-coffee-tesla" href="https://ts.la/chang705436" target="_blank" rel="noopener noreferrer">Use the Tesla referral link</a>
         <button type="button" class="ck-coffee-btn ck-coffee-btn--ghost" data-close>No thanks</button>
       </div>
     </div>
@@ -899,7 +899,7 @@ const description =
   document.getElementById('ck-coffee-tesla')!.addEventListener('click', () => {
     track('coffee_nudge_tesla_clicked', { ui_from: 'final_checklist' });
     track('support_link_click', {
-      link_label: 'tesla_referral', link_url: 'https://ts.la/david51680',
+      link_label: 'tesla_referral', link_url: 'https://ts.la/chang705436',
       page_path: location.pathname, page_title: document.title, ui_from: 'coffee_nudge_checklist',
     });
     closeNudge('tesla_clicked');
